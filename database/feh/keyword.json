@@ -316,7 +316,8 @@
             "A": [
                 "Blessed Bow",
                 "Dragoon Pillar",
-                "Gift of Magic+"
+                "Gift of Magic+",
+                "The Human Heart"
             ],
             "B": [
                 "Preempt Amplify"
@@ -610,6 +611,7 @@
                 "Gift of Magic+",
                 "Obsidian Tactics",
                 "Pure Obsession",
+                "The Human Heart",
                 "Unfledged God"
             ],
             "B": [
@@ -2143,6 +2145,7 @@
             ],
             "B": [],
             "C": [
+                "In Hel's Name",
                 "Just like Mother"
             ],
             "X": [],
@@ -2489,7 +2492,9 @@
                 "Great Aether E",
                 "Royal Resolve"
             ],
-            "A": [],
+            "A": [
+                "The Human Heart"
+            ],
             "B": [],
             "C": [
                 "Atk/Def Liberate"
@@ -2966,7 +2971,8 @@
             ],
             "C": [
                 "Deadly Miasma",
-                "Budding Flower"
+                "Budding Flower",
+                "In Hel's Name"
             ],
             "X": [],
             "S": [],
@@ -3044,7 +3050,8 @@
             ],
             "special": [],
             "A": [
-                "Naga the Eternal"
+                "Naga the Eternal",
+                "The Human Heart"
             ],
             "B": [
                 "Glacial Seal"
@@ -4669,6 +4676,7 @@
             ],
             "C": [
                 "Instruct 4",
+                "In Hel's Name",
                 "Truly Yours"
             ],
             "X": [],
@@ -7314,7 +7322,9 @@
             "special": [
                 "Blazing Lion"
             ],
-            "A": [],
+            "A": [
+                "The Human Heart"
+            ],
             "B": [],
             "C": [],
             "X": [],
@@ -8853,7 +8863,8 @@
             "C": [
                 "Truly Inspired",
                 "Brio",
-                "Heart of Crimea II"
+                "Heart of Crimea II",
+                "In Hel's Name"
             ],
             "X": [],
             "S": [],

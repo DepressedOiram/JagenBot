@@ -10074,7 +10074,16 @@
       "Arcane Blade",
       "Rearmed L\u00edf",
       "Rearm L\u00edf",
-      "Arm L\u00edf"
+      "Arm L\u00edf",
+      "Deadly Miracle",
+      "L\u00edf: Deadly Miracle",
+      "Chosen L\u00edf",
+      "C L\u00edf",
+      "l\u00edf3",
+      "Lif: Deadly Miracle",
+      "Chosen Lif",
+      "C Lif",
+      "lif3"
     ],
     "HARD_ALT_NAME": [
       "klein",
@@ -10147,7 +10156,16 @@
       "R L\u00edf",
       "R\u00edf",
       "Rearm L\u00edf",
-      "Arm L\u00edf"
+      "Arm L\u00edf",
+      "Deadly Miracle",
+      "L\u00edf: Deadly Miracle",
+      "Chosen L\u00edf",
+      "C L\u00edf",
+      "l\u00edf3",
+      "Lif: Deadly Miracle",
+      "Chosen Lif",
+      "C Lif",
+      "lif3"
     ],
     "heroes": {
       "gustav": "<:Green_Axe:1317239517136031897>Valentines Gustav",
@@ -10156,6 +10174,7 @@
       "lif": "<:Red_Sword:1317239717707911188>L\u00edf",
       "lif2": "<:Red_Tome:1317239730714316800>Valentines L\u00edf",
       "lif3": "<:Red_Sword:1317239717707911188>Rearmed L\u00edf",
+      "lif4": "<:Green_Axe:1317239517136031897>Chosen L\u00edf",
       "luke": "<:Red_Sword:1317239717707911188>Luke",
       "veld": "<:Red_Tome:1317239730714316800>Veld"
     },
@@ -17138,7 +17157,11 @@
       "CYL Tsubasa",
       "B Tsubasa",
       "Choose Your Legends Tsubasa",
-      "tsubasa2"
+      "tsubasa2",
+      "Resplendent Thea",
+      "Resp Thea",
+      "R Thea",
+      "Thea (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "thea",
@@ -17230,7 +17253,11 @@
       "CYL Tsubasa",
       "B Tsubasa",
       "Choose Your Legends Tsubasa",
-      "tsubasa2"
+      "tsubasa2",
+      "Resplendent Thea",
+      "Resp Thea",
+      "R Thea",
+      "Thea (Resplendent)"
     ],
     "heroes": {
       "catria4": "<:Green_Axe:1317239517136031897>Bridal Catria",
@@ -17238,6 +17265,7 @@
       "mareeta2": "<:Red_Sword:1317239717707911188>Fallen Mareeta",
       "mareeta3": "<:Red_Sword:1317239717707911188>Ascended Mareeta",
       "thea": "<:Blue_Lance:1317239378208096338>Thea",
+      "theaR": "<:Blue_Lance:1317239378208096338>Thea (Resplendent)",
       "thea2": "<:Red_Sword:1317239717707911188>Ice Thea",
       "tsubasa": "<:Blue_Lance:1317239378208096338>Tsubasa",
       "tsubasa2": "<:Green_Tome:1317239575352971396>Brave Tsubasa"
@@ -37509,6 +37537,32 @@
       "Sterling Silver",
       "Alexandra: Sterling Silver",
       "alexandra"
+    ]
+  },
+  "crystallee": {
+    "heroes": {
+      "fimbulvetr": "<:Colorless_Tome:1317239438602145842>Fimbulvetr"
+    },
+    "name": "Crystal Lee",
+    "ALT_NAME": [
+      "The Bitter End",
+      "Fimbulvetr: The Bitter End",
+      "Base Fimbulvetr",
+      "Normal Fimbulvetr",
+      "Regular Fimbulvetr",
+      "Mythic Fimbulvetr",
+      "M Fimbulvetr",
+      "fimbulvetr"
+    ],
+    "HARD_ALT_NAME": [
+      "The Bitter End",
+      "Fimbulvetr: The Bitter End",
+      "Base Fimbulvetr",
+      "Normal Fimbulvetr",
+      "Regular Fimbulvetr",
+      "Mythic Fimbulvetr",
+      "M Fimbulvetr",
+      "fimbulvetr"
     ]
   }
 }

@@ -6218,7 +6218,8 @@
         "caeda7": "3",
         "lyn12": "3",
         "alexandra": "3",
-        "anna6": "3"
+        "anna6": "3",
+        "fimbulvetr": "3"
       }
     },
     "refine": {},
@@ -6431,7 +6432,8 @@
         "caeda7": "4",
         "lyn12": "4",
         "alexandra": "4",
-        "anna6": "4"
+        "anna6": "4",
+        "fimbulvetr": "4"
       }
     },
     "refine": {},
@@ -7907,7 +7909,8 @@
         "takumi7": "3",
         "edelgard10": "3",
         "hector9": "3",
-        "io": "3"
+        "io": "3",
+        "lif4": "3"
       }
     },
     "refine": {},
@@ -8139,7 +8142,8 @@
         "takumi7": "4",
         "edelgard10": "4",
         "hector9": "4",
-        "io": "4"
+        "io": "4",
+        "lif4": "4"
       }
     },
     "refine": {},
@@ -12424,7 +12428,8 @@
         "altena": "5",
         "validar": "5",
         "caspar": "4",
-        "sigurd7": "4"
+        "sigurd7": "4",
+        "lif4": "4"
       },
       "Brash Assault 2": {},
       "Brash Assault 1": {}
@@ -13348,7 +13353,8 @@
       "Seal Res 2": {},
       "Seal Res 1": {
         "lute2": "4",
-        "nomah": "2"
+        "nomah": "2",
+        "fimbulvetr": "2"
       }
     },
     "refine": {},
@@ -35623,7 +35629,8 @@
         "nidavellir": "5"
       },
       "Seal Def/Res 2": {
-        "ares": "5"
+        "ares": "5",
+        "fimbulvetr": "4"
       },
       "Seal Def/Res 1": {}
     },
@@ -52645,7 +52652,8 @@
     "reference": {
       "AR-O Atk/Def 3": {
         "lukas2": "5",
-        "chrom10": "4"
+        "chrom10": "4",
+        "lif5": "4"
       },
       "AR-O Atk/Def 2": {},
       "AR-O Atk/Def 1": {}
@@ -149317,7 +149325,9 @@
     "reference": {
       "Silence Ward 1": {},
       "Silence Ward 2": {},
-      "Silence Ward 3": {},
+      "Silence Ward 3": {
+        "fimbulvetr": "4"
+      },
       "Silence Ward 4": {
         "micaiah8": "5",
         "claud": "5"
@@ -153879,7 +153889,8 @@
         "canis": "5",
         "ash4": "5",
         "tharja8": "5",
-        "anna6": "5"
+        "anna6": "5",
+        "fimbulvetr": "5"
       }
     },
     "icon": false,
@@ -156878,7 +156889,7 @@
     "skill": [
       {
         "name": "Bitter Winter",
-        "description": "Accelerates Special trigger (cooldown count-1).\nAt start of enemy phase (except for in Pawns of Loki), if there is no\u3010Divine Vein (Ice)\u3011currently applied by unit or allies, applies\u3010Divine Vein (Ice)\u3011 to spaces 2 spaces away from the nearest foe with the lowest Def for 1 turn (excludes spaces occupied by a foe, destructible terrain other than Divine Vein, or warp spaces in Rival Domains).\nFor foes within 5 rows or 5 columns centered on unit, inflicts Atk/Spd/Def/Res-5, neutralizes effects that guarantee foe's follow-up attacks, increases Spd difference necessary for foe to make a follow-up attack by X, and decreases Spd difference necessary for foe's target to make a follow-up attack by X during combat (if target's Def > foe's Def, X = 10 + difference between Def stats \u00d7 2; otherwise, X = 10).\nGrants Atk/Spd/Def/Res+10 to unit, unit deals +25 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), and neutralizes effects that prevent unit's follow-up attacks during combat. If decreasing the Spd difference necessary to make a follow-up attack by 10 would allow unit to trigger a follow-up attack (excluding guaranteed or prevented follow-ups), triggers \u3010Potent Follow 100%\u3011during combat.\n\u3010Divine Vein (Ice)\u3011\nApplies the following status on space: Foes treat space as impassable terrain while status is active, but status is destructible (with 1 HP). Allies can move into and occupy space. If any allies occupy spaces with Divine Vein (Ice) applied, attacks targeting those spaces will hit the ally over destroying the Divine Vein (Ice). (Does not trigger in Pawns of Loki.)\n\u3010Potent Follow X%\u3011\nTriggers an additional follow-up attack immediately after unit's standard follow-up attack and deals damage = 100% of unit's normal attack damage (if unit cannot make a follow-up attack, this effect triggers when the standard follow-up attack would occur; this effect is treated like a follow-up attack, so effects like \"reduce damage by X%\" still apply, but this effect is not affected by effects that prevent follow-ups or \"attacks twice\" effects; only highest value applied; does not stack).",
+        "description": "Accelerates Special trigger (cooldown count-1).\nAt start of enemy phase (except for in Pawns of Loki), if there is no\u3010Divine Vein (Ice)\u3011currently applied by unit or allies, applies\u3010Divine Vein (Ice)\u3011 to spaces 2 spaces away from the nearest foe with the lowest Def for 1 turn (excludes spaces occupied by a foe, destructible terrain other than Divine Vein, or warp spaces in Rival Domains).\nFor foes within 5 rows or 5 columns centered on unit, inflicts Atk/Spd/Def/Res-5, neutralizes effects that guarantee foe's follow-up attacks, increases Spd difference necessary for foe to make a follow-up attack by X, and decreases Spd difference necessary for foe's target to make a follow-up attack by X during combat (if target's Def > foe's Def, X = 10 + difference between Def stats \u00d7 2; otherwise, X = 10).\nGrants Atk/Spd/Def/Res+10 to unit, unit deals +25 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), and neutralizes effects that prevent unit's follow-up attacks during combat. If decreasing the Spd difference necessary to make a follow-up attack by 10 would allow unit to trigger a follow-up attack (excluding guaranteed or prevented follow-ups), triggers \u3010Potent Follow 100%\u3011during combat.",
         "stats": {
           "mt": "14",
           "rng": "2",
@@ -156892,12 +156903,22 @@
       }
     ],
     "reference": {
-      "Bitter Winter": {}
+      "Bitter Winter": {
+        "fimbulvetr": "5"
+      }
     },
     "refine": {},
     "icon": false,
     "HARD_ALT_NAME": [
-      "Bitter Winter"
+      "Bitter Winter",
+      "The Bitter End",
+      "Fimbulvetr: The Bitter End",
+      "Base Fimbulvetr",
+      "Normal Fimbulvetr",
+      "Regular Fimbulvetr",
+      "Mythic Fimbulvetr",
+      "M Fimbulvetr",
+      "fimbulvetr"
     ],
     "ALT_NAME": [],
     "slot": "Weapon",
@@ -168441,7 +168462,8 @@
     ],
     "reference": {
       "A/D Foresight Nix": {
-        "chrom10": "5"
+        "chrom10": "5",
+        "lif4": "5"
       }
     },
     "icon": 2756,
@@ -168902,7 +168924,8 @@
     ],
     "reference": {
       "No Risk...": {
-        "sigurd7": "5"
+        "sigurd7": "5",
+        "lif4": "5"
       }
     },
     "icon": 2763,
@@ -169935,12 +169958,23 @@
       }
     ],
     "reference": {
-      "Chosen Scythe": {}
+      "Chosen Scythe": {
+        "lif4": "5"
+      }
     },
     "refine": false,
     "icon": false,
     "HARD_ALT_NAME": [
-      "Chosen Scythe"
+      "Chosen Scythe",
+      "Deadly Miracle",
+      "L\u00edf: Deadly Miracle",
+      "Chosen L\u00edf",
+      "C L\u00edf",
+      "l\u00edf3",
+      "Lif: Deadly Miracle",
+      "Chosen Lif",
+      "C Lif",
+      "lif3"
     ],
     "ALT_NAME": [],
     "slot": "Weapon",
@@ -170420,7 +170454,8 @@
     ],
     "reference": {
       "Dim Smash": {
-        "seidr4": "5"
+        "seidr4": "5",
+        "fimbulvetr": "5"
       }
     },
     "icon": 2790,
@@ -172743,5 +172778,155 @@
     "ALT_NAME": [],
     "slot": "Weapon",
     "wpn": "wep_mg417"
+  },
+  "thehumanheart": {
+    "name": "The Human Heart",
+    "skill": [
+      {
+        "name": "The Human Heart",
+        "description": "Unit can counterattack regardless of foe's range.\nAt start of player phase or enemy phase, grants \u3010Atk Liberate\u3011,\u3010Def Liberate\u3011, and\u3010Reflex\u3011 to unit and allies within 3 spaces of unit for 1 turn.\nAfter start-of-turn effects trigger on enemy phase, if unit's space has no Divine Vein effect applied by unit's team, applies \u3010Divine Vein (Ice)\u3011to that space for 1 turn (excludes warp spaces in Rival Domains).\nIf foe initiates combat against an ally on the map and the ally is defeated in combat, applies \u3010Divine Vein (Ice)\u3011to unit's space and that ally's space after combat for 1 turn (excludes warp spaces in Rival Domains).\nGrants Atk/Spd/Def/Res+10 to unit, unit deals +7 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 7 (excluding area-of-effect Specials), and neutralizes effects that inflict \"Special cooldown charge -X\" on unit during combat.\nIf unit's space has a Divine Vein effect applied by unit's team, damage from foe's attacks is reduced to 0 during combat (excluding area-of-effect Specials; Røkkr take at least 1 damage).\nIf unit's space has a Divine Vein effect applied by unit's team after combat, neutralizes that Divine Vein effect. (If a Divine Vein effect is applied, destroyed, and neutralized at the same time, application, destruction, and neutralization of the effect are processed in order.)",
+        "stats": {
+          "sp": "300"
+        },
+        "exclusive": true,
+        "slot": "Passive A",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "The Human Heart": {
+        "fimbulvetr": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2828,
+    "HARD_ALT_NAME": [
+      "The Human Heart"
+    ],
+    "ALT_NAME": [
+      "Human Heart"
+    ],
+    "slot": "Passive A",
+    "wpn": false
+  },
+  "silencewardl": {
+    "name": "Silence Ward L",
+    "skill": [
+      {
+        "name": "Silence Ward L",
+        "stats": {
+          "sp": "300"
+        },
+        "required": [
+          "Silence Ward 3"
+        ],
+        "slot": "Passive B",
+        "exclusive": false,
+        "restriction_weapon": [
+          "**Can only** be used by: ",
+          [
+            "Red_Tome",
+            "Blue_Tome",
+            "Green_Tome",
+            "Colorless_Staff",
+            "Colorless_Tome"
+          ]
+        ],
+        "restriction_movement": [
+          "**Can only** be used by: ",
+          [
+            "Infantry",
+            "Armored",
+            "Flying"
+          ]
+        ],
+        "description": "For unit and allies within 3 rows or 3 columns centered on unit, grants Atk/Spd/Def/Res+4 and neutralizes effects that prevent unit's or ally's counterattacks during combat, and also, if unit's or ally's attack can trigger their Special, grants Special cooldown count-1 before their first attack during combat.\nNeutralizes penalties on unit, unit deals +5 damage (excluding area-of-effect Specials), and reduces damage from foe's first attack by 5 during combat (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes)."
+      }
+    ],
+    "reference": {
+      "Silence Ward L": {
+        "fimbulvetr": "5"
+      }
+    },
+    "icon": 2829,
+    "HARD_ALT_NAME": [
+      "Silence Ward L"
+    ],
+    "ALT_NAME": [],
+    "slot": "Passive B",
+    "wpn": false
+  },
+  "fireedge": {
+    "name": "Fire Edge",
+    "skill": [
+      {
+        "name": "Fire Edge",
+        "stats": {
+          "cooldown": "5",
+          "sp": "500"
+        },
+        "required": [
+          "Ignis"
+        ],
+        "slot": "Special",
+        "exclusive": false,
+        "restriction_weapon": [
+          "**Cannot** be used by: ",
+          [
+            "Colorless_Staff"
+          ]
+        ],
+        "restriction_movement": [
+          "**Can only** be used by: ",
+          [
+            "Cavalry",
+            "Flying"
+          ]
+        ],
+        "description": "When Special triggers, boosts damage by unit's Def.\nReduces damage from foe's first attack by 40% during combat (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes), and if unit has weapon-triangle advantage or if unit and foe are colorless, grants Atk/Spd/Def/Res+5 to unit during combat."
+      }
+    ],
+    "reference": {
+      "Fire Edge": {
+        "lif4": "5"
+      }
+    },
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Fire Edge"
+    ],
+    "ALT_NAME": [],
+    "slot": "Special",
+    "wpn": false
+  },
+  "inhelsname": {
+    "name": "In Hel s Name",
+    "skill": [
+      {
+        "name": "In Hel's Name",
+        "stats": {
+          "sp": 300
+        },
+        "slot": "Passive C",
+        "exclusive": true,
+        "restriction_weapon": false,
+        "restriction_movement": false,
+        "description": "At start of player phase or enemy phase, grants \u3010Truly Incited\u3011and\u3010Creation Pulse\u3011to unit and allies within 2 spaces of unit for 1 turn.\nAt start of turn, applies\u3010Divine Vein (Haze)\u3011on closest foes' spaces and on each space within 2 spaces of those spaces for 1 turn.\nIf unit initiates combat, applies \u3010Divine Vein (Haze)\u3011on target's space and on each space within 2 spaces of target's space for 1 turn after combat.\nAfter Canto (including cases where action is ended due to Canto Control), if unit entered combat on the current turn, grants another action to unit, and re-enables Canto (once per turn; does not trigger when affected by effects of traps in Aether Raids during Canto).\nGrants Atk/Spd/Def/Res+5, deals +7 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 7 (excluding area-of-effect Specials), and grants Special cooldown count-2 to unit before unit's first follow-up attack during combat.\nIf foe does not use magic or staff, inflicts Atk/Spd/Def/Res-X on foe during combat (X = value of foe's\u3010Great Talent\u3011; calculates each stat independently)."
+      }
+    ],
+    "reference": {
+      "In Hel's Name": {
+        "lif4": "5"
+      }
+    },
+    "icon": 2830,
+    "HARD_ALT_NAME": [
+      "In Hel's Name",
+      "In Hels Name"
+    ],
+    "ALT_NAME": [],
+    "slot": "Passive C",
+    "wpn": false
   }
 }

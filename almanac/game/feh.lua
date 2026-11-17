@@ -63,14 +63,12 @@ end
 function Character:setup()
     if self.options.max or self.options.secret then
         self.options.flower = self:flower_limit()
+        self.options.vignette = self:vignette_limit()
         self.options.merge = 10
+        self.options.aide = true
         
         if self:has_resplendent() then
             self.options.resplendent = true
-        end
-
-        if self:has_aide() or self:is_aided() then
-            self.options.aide = true
         end
         
         if self.options.secret then
@@ -447,7 +445,7 @@ function Character:star_level()
     else
         text = text .. " "
     end
-    
+
     if self.flower > 0 then
         text = text .. string.format("%s+%s", self:flower_icon(), self.flower)
     end
@@ -893,10 +891,6 @@ end
 
 function Character:has_resplendent()
     return (self.data.resplendent)
-end
-
-function Character:has_aide()
-    return (self.data.aide)
 end
 
 function Character:flower_icon()

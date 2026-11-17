@@ -14663,7 +14663,16 @@
       "Alfonse: Opening Miracle",
       "Chosen Alfonse",
       "C Alfonse",
-      "alfonse6"
+      "alfonse6",
+      "Deadly Miracle",
+      "L\u00edf: Deadly Miracle",
+      "Chosen L\u00edf",
+      "C L\u00edf",
+      "l\u00edf3",
+      "Lif: Deadly Miracle",
+      "Chosen Lif",
+      "C Lif",
+      "lif3"
     ],
     "HARD_ALT_NAME": [
       "lucy3",
@@ -14999,7 +15008,16 @@
       "Alfonse: Opening Miracle",
       "Chosen Alfonse",
       "C Alfonse",
-      "alfonse6"
+      "alfonse6",
+      "Deadly Miracle",
+      "L\u00edf: Deadly Miracle",
+      "Chosen L\u00edf",
+      "C L\u00edf",
+      "l\u00edf3",
+      "Lif: Deadly Miracle",
+      "Chosen Lif",
+      "C Lif",
+      "lif3"
     ],
     "heroes": {
       "alfonse": "<:Red_Sword:1317239717707911188>Alfonse",
@@ -15027,6 +15045,7 @@
       "letizia": "<:Green_Tome:1317239575352971396>Letizia",
       "lif": "<:Red_Sword:1317239717707911188>L\u00edf",
       "lif3": "<:Red_Sword:1317239717707911188>Rearmed L\u00edf",
+      "lif4": "<:Green_Axe:1317239517136031897>Chosen L\u00edf",
       "lucina4": "<:Blue_Lance:1317239378208096338>Brave Lucina",
       "nidhoggr": "<:Red_Beast:1317239666944114688>N\u00ED\u00F0h\u00F6ggr",
       "nott": "<:Blue_Lance:1317239378208096338>N\u00f3tt",
@@ -29752,7 +29771,15 @@
       "Vista Gullveig",
       "V Gullveig",
       "Vst Gullveig",
-      "gullveig5"
+      "gullveig5",
+      "The Bitter End",
+      "Fimbulvetr: The Bitter End",
+      "Base Fimbulvetr",
+      "Normal Fimbulvetr",
+      "Regular Fimbulvetr",
+      "Mythic Fimbulvetr",
+      "M Fimbulvetr",
+      "fimbulvetr"
     ],
     "HARD_ALT_NAME": [
       "gullveig",
@@ -29945,10 +29972,19 @@
       "Vista Gullveig",
       "V Gullveig",
       "Vst Gullveig",
-      "gullveig5"
+      "gullveig5",
+      "The Bitter End",
+      "Fimbulvetr: The Bitter End",
+      "Base Fimbulvetr",
+      "Normal Fimbulvetr",
+      "Regular Fimbulvetr",
+      "Mythic Fimbulvetr",
+      "M Fimbulvetr",
+      "fimbulvetr"
     ],
     "heroes": {
       "caeda2": "<:Blue_Tome:1317239386491977749>Bridal Caeda",
+      "fimbulvetr": "<:Colorless_Tome:1317239438602145842>Fimbulvetr",
       "freyja": "<:Green_Beast:1317239527953141870>Freyja",
       "freyja2": "<:Colorless_Beast:1317239395534901248>Summer Freyja",
       "freyr": "<:Blue_Beast:1317239339452731402>Freyr",
@@ -34014,6 +34050,18 @@
       "Braver D Edelgard",
       "Braver Edelgard",
       "edelgard10"
+    ]
+  },
+  "yamigawa": {
+    "heroes": {
+      "theaR": "<:Blue_Lance:1317239378208096338>Thea (Resplendent)"
+    },
+    "name": "Yamigawa / Trys Inc.",
+    "ALT_NAME": [
+      "Resplendent Thea",
+      "Resp Thea",
+      "R Thea",
+      "Thea (Resplendent)"
     ]
   }
 }

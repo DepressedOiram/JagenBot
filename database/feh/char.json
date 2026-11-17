@@ -66360,15 +66360,20 @@
     "pool": "global",
     "internal_id": "\u30c6\u30a3\u30c8",
     "voice": "Kayli Mills",
-    "resplendent": false,
-    "resplendent_voice": false,
+    "resplendent": "Yamagiwa / Trys Inc.",
+    "resplendent_voice": "Kayli Mills",
     "images": {
       "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bd/Thea_Stormy_Flier_Face.webp/revision/latest/",
       "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/86/Thea_Stormy_Flier_BtlFace.webp/revision/latest/",
       "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/ce/Thea_Stormy_Flier_BtlFace_C.webp/revision/latest/",
       "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/9/94/Thea_Stormy_Flier_BtlFace_D.webp/revision/latest/"
     },
-    "resplendent_images": false,
+    "resplendent_images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/81/Thea_Stormy_Flier_Resplendent_Face.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/1/11/Thea_Stormy_Flier_Resplendent_BtlFace.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d2/Thea_Stormy_Flier_Resplendent_BtlFace_C.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/42/Thea_Stormy_Flier_Resplendent_BtlFace_D.webp/revision/latest/"
+    },
     "RANDOM_POOL": [
       "elibe"
     ],
@@ -89128,7 +89133,8 @@
     "alt": false,
     "reference": [
       "lif2",
-      "lif3"
+      "lif3",
+      "lif4"
     ],
     "prf": {
       "": "sokkvabekkreff",
@@ -114646,7 +114652,8 @@
     "alt": true,
     "reference": [
       "lif",
-      "lif3"
+      "lif3",
+      "lif4"
     ],
     "prf": {
       "": "pjalfieff",
@@ -119756,12 +119763,12 @@
       "lyon6"
     ],
     "prf": {
-      "": "tomeofgrado",
-      "eff": "tomeofgrado",
-      "atk": "tomeofgrado",
-      "spd": "tomeofgrado",
-      "def": "tomeofgrado",
-      "res": "tomeofgrado"
+      "": "tomeofgradoeff",
+      "eff": "tomeofgradoeff",
+      "atk": "tomeofgradoatk",
+      "spd": "tomeofgradospd",
+      "def": "tomeofgradodef",
+      "res": "tomeofgradores"
     }
   },
   "larachel3": {
@@ -119944,12 +119951,12 @@
       "larachel5"
     ],
     "prf": {
-      "": "staffofrausten",
-      "eff": "staffofrausten",
-      "atk": "staffofrausten",
-      "spd": "staffofrausten",
-      "def": "staffofrausten",
-      "res": "staffofrausten"
+      "": "staffofrausteneff",
+      "eff": "staffofrausteneff",
+      "atk": "staffofraustenatk",
+      "spd": "staffofraustenspd",
+      "def": "staffofraustendef",
+      "res": "staffofraustenres"
     }
   },
   "innes3": {
@@ -131989,12 +131996,12 @@
       "fjorm7"
     ],
     "prf": {
-      "": "niflsbite",
-      "eff": "niflsbite",
-      "atk": "niflsbite",
-      "spd": "niflsbite",
-      "def": "niflsbite",
-      "res": "niflsbite"
+      "": "niflsbiteeff",
+      "eff": "niflsbiteeff",
+      "atk": "niflsbiteatk",
+      "spd": "niflsbitespd",
+      "def": "niflsbitedef",
+      "res": "niflsbiteres"
     }
   },
   "wolf": {
@@ -132313,12 +132320,12 @@
     "alt": false,
     "reference": [],
     "prf": {
-      "": "rearguardlance",
-      "eff": "rearguardlance",
-      "atk": "rearguardlance",
-      "spd": "rearguardlance",
-      "def": "rearguardlance",
-      "res": "rearguardlance"
+      "": "rearguardlanceeff",
+      "eff": "rearguardlanceeff",
+      "atk": "rearguardlanceatk",
+      "spd": "rearguardlancespd",
+      "def": "rearguardlancedef",
+      "res": "rearguardlanceres"
     }
   },
   "malice": {
@@ -134705,12 +134712,12 @@
     "alt": false,
     "reference": [],
     "prf": {
-      "": "damiellbow",
-      "eff": "damiellbow",
-      "atk": "damiellbow",
-      "spd": "damiellbow",
-      "def": "damiellbow",
-      "res": "damiellbow"
+      "": "damiellboweff",
+      "eff": "damiellboweff",
+      "atk": "damiellbowatk",
+      "spd": "damiellbowspd",
+      "def": "damiellbowdef",
+      "res": "damiellbowres"
     }
   },
   "tanith": {
@@ -134873,12 +134880,12 @@
       "tanith2"
     ],
     "prf": {
-      "": "sonicsword",
-      "eff": "sonicsword",
-      "atk": "sonicsword",
-      "spd": "sonicsword",
-      "def": "sonicsword",
-      "res": "sonicsword"
+      "": "sonicswordeff",
+      "eff": "sonicswordeff",
+      "atk": "sonicswordatk",
+      "spd": "sonicswordspd",
+      "def": "sonicsworddef",
+      "res": "sonicswordres"
     }
   },
   "bertram": {
@@ -135771,12 +135778,12 @@
     "alt": false,
     "reference": [],
     "prf": {
-      "": "ancientragnell",
-      "eff": "ancientragnell",
-      "atk": "ancientragnell",
-      "spd": "ancientragnell",
-      "def": "ancientragnell",
-      "res": "ancientragnell"
+      "": "ancientragnelleff",
+      "eff": "ancientragnelleff",
+      "atk": "ancientragnellatk",
+      "spd": "ancientragnellspd",
+      "def": "ancientragnelldef",
+      "res": "ancientragnellres"
     }
   },
   "miriel": {
@@ -136103,12 +136110,12 @@
       "flavia2"
     ],
     "prf": {
-      "": "lionessblade",
-      "eff": "lionessblade",
-      "atk": "lionessblade",
-      "spd": "lionessblade",
-      "def": "lionessblade",
-      "res": "lionessblade"
+      "": "lionessbladeeff",
+      "eff": "lionessbladeeff",
+      "atk": "lionessbladeatk",
+      "spd": "lionessbladespd",
+      "def": "lionessbladedef",
+      "res": "lionessbladeres"
     }
   },
   "basilio": {
@@ -145267,12 +145274,12 @@
       "boyd"
     ],
     "prf": {
-      "": "largewaraxe",
-      "eff": "largewaraxe",
-      "atk": "largewaraxe",
-      "spd": "largewaraxe",
-      "def": "largewaraxe",
-      "res": "largewaraxe"
+      "": "largewaraxeeff",
+      "eff": "largewaraxeeff",
+      "atk": "largewaraxeatk",
+      "spd": "largewaraxespd",
+      "def": "largewaraxedef",
+      "res": "largewaraxeres"
     }
   },
   "ishtar3": {
@@ -146198,12 +146205,12 @@
       "hilda6"
     ],
     "prf": {
-      "": "fierybolganone",
-      "eff": "fierybolganone",
-      "atk": "fierybolganone",
-      "spd": "fierybolganone",
-      "def": "fierybolganone",
-      "res": "fierybolganone"
+      "": "fierybolganoneeff",
+      "eff": "fierybolganoneeff",
+      "atk": "fierybolganoneatk",
+      "spd": "fierybolganonespd",
+      "def": "fierybolganonedef",
+      "res": "fierybolganoneres"
     }
   },
   "medeus": {
@@ -155920,7 +155927,8 @@
     "alt": true,
     "reference": [
       "lif",
-      "lif2"
+      "lif2",
+      "lif4"
     ],
     "prf": {
       "": "arcaneeljudnirdef",
@@ -168979,12 +168987,12 @@
       "mgrima"
     ],
     "prf": {
-      "": "masterstactics",
-      "eff": "masterstactics",
-      "atk": "masterstactics",
-      "spd": "masterstactics",
-      "def": "masterstactics",
-      "res": "masterstactics"
+      "": "masterstacticseff",
+      "eff": "masterstacticseff",
+      "atk": "masterstacticsatk",
+      "spd": "masterstacticsspd",
+      "def": "masterstacticsdef",
+      "res": "masterstacticsres"
     }
   },
   "karla3": {
@@ -175056,12 +175064,12 @@
       "hinoka6"
     ],
     "prf": {
-      "": "fujinraijinyumi",
-      "eff": "fujinraijinyumi",
-      "atk": "fujinraijinyumi",
-      "spd": "fujinraijinyumi",
-      "def": "fujinraijinyumi",
-      "res": "fujinraijinyumi"
+      "": "fujinraijinyumieff",
+      "eff": "fujinraijinyumieff",
+      "atk": "fujinraijinyumiatk",
+      "spd": "fujinraijinyumispd",
+      "def": "fujinraijinyumidef",
+      "res": "fujinraijinyumires"
     }
   },
   "heidr": {
@@ -247351,12 +247359,12 @@
       "sothe3"
     ],
     "prf": {
-      "": "arcaneslicer",
-      "eff": "arcaneslicer",
-      "atk": "arcaneslicer",
-      "spd": "arcaneslicer",
-      "def": "arcaneslicer",
-      "res": "arcaneslicer"
+      "": "arcaneslicerspd",
+      "eff": "arcaneslicerspd",
+      "atk": "arcanesliceratk",
+      "spd": "arcaneslicerspd",
+      "def": "arcaneslicerdef",
+      "res": "arcaneslicerres"
     }
   },
   "thorr3": {
@@ -247708,12 +247716,12 @@
       "dorothea4"
     ],
     "prf": {
-      "": "springhareegg",
-      "eff": "springhareegg",
-      "atk": "springhareegg",
-      "spd": "springhareegg",
-      "def": "springhareegg",
-      "res": "springhareegg"
+      "": "springhareeggres",
+      "eff": "springhareeggres",
+      "atk": "springhareeggatk",
+      "spd": "springhareeggspd",
+      "def": "springhareeggdef",
+      "res": "springhareeggres"
     }
   },
   "eliwood6": {
@@ -248248,12 +248256,12 @@
     "alt": false,
     "reference": [],
     "prf": {
-      "": "meleeblade",
-      "eff": "meleeblade",
-      "atk": "meleeblade",
-      "spd": "meleeblade",
-      "def": "meleeblade",
-      "res": "meleeblade"
+      "": "meleebladeatk",
+      "eff": "meleebladeatk",
+      "atk": "meleebladeatk",
+      "spd": "meleebladespd",
+      "def": "meleebladedef",
+      "res": "meleebladeres"
     }
   },
   "lowen": {
@@ -248582,12 +248590,12 @@
     "alt": false,
     "reference": [],
     "prf": {
-      "": "forgedlance",
-      "eff": "forgedlance",
-      "atk": "forgedlance",
-      "spd": "forgedlance",
-      "def": "forgedlance",
-      "res": "forgedlance"
+      "": "forgedlanceatk",
+      "eff": "forgedlanceatk",
+      "atk": "forgedlanceatk",
+      "spd": "forgedlancespd",
+      "def": "forgedlancedef",
+      "res": "forgedlanceres"
     }
   },
   "lucina10": {
@@ -249215,12 +249223,12 @@
       "ingrid4"
     ],
     "prf": {
-      "": "arcanethorn",
-      "eff": "arcanethorn",
-      "atk": "arcanethorn",
-      "spd": "arcanethorn",
-      "def": "arcanethorn",
-      "res": "arcanethorn"
+      "": "arcanethornspd",
+      "eff": "arcanethornspd",
+      "atk": "arcanethornatk",
+      "spd": "arcanethornspd",
+      "def": "arcanethorndef",
+      "res": "arcanethornres"
     }
   },
   "claude8": {
@@ -250275,12 +250283,12 @@
     "alt": false,
     "reference": [],
     "prf": {
-      "": "shacklelance",
-      "eff": "shacklelance",
-      "atk": "shacklelance",
-      "spd": "shacklelance",
-      "def": "shacklelance",
-      "res": "shacklelance"
+      "": "shacklelancedef",
+      "eff": "shacklelancedef",
+      "atk": "shacklelanceatk",
+      "spd": "shacklelancespd",
+      "def": "shacklelancedef",
+      "res": "shacklelanceres"
     }
   },
   "lamia": {
@@ -250438,12 +250446,12 @@
     "alt": false,
     "reference": [],
     "prf": {
-      "": "forgedsword",
-      "eff": "forgedsword",
-      "atk": "forgedsword",
-      "spd": "forgedsword",
-      "def": "forgedsword",
-      "res": "forgedsword"
+      "": "forgedswordspd",
+      "eff": "forgedswordspd",
+      "atk": "forgedswordatk",
+      "spd": "forgedswordspd",
+      "def": "forgedsworddef",
+      "res": "forgedswordres"
     }
   },
   "sombron": {
@@ -257598,7 +257606,7 @@
         "AR-O Atk/Def 1": "2",
         "AR-O Atk/Def 2": "3",
         "AR-O Atk/Def 3": "4",
-        "A/D Foresight Nix 4": "5"
+        "A/D Foresight Nix": "5"
       },
       "B": {
         "Desperation 1": "2",
@@ -263362,5 +263370,370 @@
       "def": "fullbloomscroll",
       "res": "fullbloomscroll"
     }
+  },
+  "fimbulvetr": {
+    "name": "Fimbulvetr",
+    "title": "The Bitter End",
+    "description": "The first of three stages of Ragnar\u00f6k. She is the winter of annihilation, the disaster that freezes the realms. Unlike humans, she lacks emotion.",
+    "origin": "Heroes",
+    "artist": "Yoshiku (\u56db\u3005\u4e5d)",
+    "move": "Infantry",
+    "weapon": "Tome",
+    "color": "Colorless",
+    "duel": false,
+    "id": "1433",
+    "type": "legendary",
+    "version": "10.11",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 19,
+      "atk": 11,
+      "spd": 10,
+      "def": 10,
+      "res": 5
+    },
+    "growth": {
+      "hp": 50,
+      "atk": 90,
+      "spd": 50,
+      "def": 90,
+      "res": 50
+    },
+    "superboon": [
+      "atk",
+      "def"
+    ],
+    "superbane": [
+      "hp",
+      "spd",
+      "res"
+    ],
+    "weapons": {
+      "Stone": "1",
+      "Elstone": "2",
+      "Atlas": "3",
+      "Bitter Winter": "5"
+    },
+    "assist": {},
+    "special": {
+      "Night Sky": "3",
+      "Astra": "4",
+      "Comet": "5"
+    },
+    "passive": {
+      "A": {
+        "The Human Heart": "5"
+      },
+      "B": {
+        "Seal Res 1": "2",
+        "Seal Def/Res 1": "3",
+        "Seal Def/Res 2": "4",
+        "Dim Smash": "5"
+      },
+      "C": {
+        "Silence Ward 1": "2",
+        "Silence Ward 2": "3",
+        "Silence Ward 3": "4",
+        "Silence Ward L": "5"
+      },
+      "X": {}
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/9/9b/Fimbulvetr_The_Bitter_End_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a6/Fimbulvetr_The_Bitter_End_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f7/Fimbulvetr_The_Bitter_End_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a3/Fimbulvetr_The_Bitter_End_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "The Bitter End",
+      "Fimbulvetr: The Bitter End",
+      "Base Fimbulvetr",
+      "Normal Fimbulvetr",
+      "Regular Fimbulvetr",
+      "Mythic Fimbulvetr",
+      "M Fimbulvetr",
+      "fimbulvetr"
+    ],
+    "HARD_ALT_NAME": [
+      "The Bitter End",
+      "Fimbulvetr: The Bitter End",
+      "Base Fimbulvetr",
+      "Normal Fimbulvetr",
+      "Regular Fimbulvetr",
+      "Mythic Fimbulvetr",
+      "M Fimbulvetr",
+      "fimbulvetr"
+    ],
+    "gender": "F",
+    "rarity": 5,
+    "pool": "focus",
+    "internal_id": "PID_\u30d5\u30a3\u30f3\u30d6\u30eb\u5473\u65b9",
+    "voice": "Crystal Lee",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "askr"
+    ],
+    "chibi": [
+      "heroes"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "Askr is located in the center position among the nine realms.",
+        "The realms I will annihilate are Nifl, M\u00faspell, Hel... This is my directive.",
+        "Nifl, god of ice. I am beginning to comprehend...what a heart is...",
+        "Yes. I am the winter of annihilation. However, now I...",
+        "My reason for destroying the realms? That I do not know."
+      ],
+      "Visit": [
+        "The greetings I bring to you are from [F]."
+      ],
+      "Level": [
+        "Operation exceeds predicted values.",
+        "Functional development in progress...",
+        "Malfunctioning... Output suboptimal."
+      ],
+      "Introduction": false,
+      "Summon": [
+        "Yes. I am Fimbulvetr, the winter of annihilation. Initiating full freeze."
+      ],
+      "Learn Skill": [
+        "Does this...represent the feelings for me contained in your heart?"
+      ],
+      "Confession": [
+        "[S].\nYou possess a heart. I do not possess a heart.\nI am not human. However... I have begun to comprehend.\nThe human heart... Sadness, pain, the desire to live...\nYou are human. So...\nPlease teach me. About your heart."
+      ],
+      "Special": [
+        "Freezing.",
+        "Halting this world.",
+        "Winter begins.",
+        "Your process is void."
+      ],
+      "Status": [
+        "-",
+        "I am Fimbulvetr. I am the winter of annihilation.",
+        "Hm. Touch me and you will be rendered frozen.",
+        "My duty to halt the world is confirmed.",
+        "Mortals are earnest beings to their core. Why?",
+        "Do I not understand because I am not human?",
+        "The human heart is...kind, warm...",
+        "Teach me about your heart, your human heart."
+      ],
+      "Map Select": [
+        "Confirmed.",
+        "Your directive?",
+        "Moving."
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Fimbulvetr",
+    "SEARCH_NAME": "Fimbulvetr",
+    "DISPLAY_NAME": "<:Colorless_Tome:1317239438602145842>Fimbulvetr",
+    "RANDOM_IGNORE": true,
+    "alt": false,
+    "reference": [],
+    "prf": {
+      "": "bitterwinter",
+      "eff": "bitterwinter",
+      "atk": "bitterwinter",
+      "spd": "bitterwinter",
+      "def": "bitterwinter",
+      "res": "bitterwinter"
+    },
+    "blessing": "Dark",
+    "boost": {
+      "hp": 5,
+      "atk": 3
+    }
+  },
+  "lif4": {
+    "name": "L\u00edf",
+    "title": "Deadly Miracle",
+    "description": "Warrior of the realm of the dead who has entered a contract with the heavens. Kills Hel, the ruler of the dead, and usurps her power.",
+    "origin": "Heroes",
+    "artist": "Kozaki Yusuke (\u30b3\u30b6\u30ad\u30e6\u30fc\u30b9\u30b1)",
+    "move": "Cavalry",
+    "weapon": "Axe",
+    "color": "Green",
+    "duel": "220",
+    "id": "1434",
+    "type": "chosen",
+    "version": "10.11",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 18,
+      "atk": 11,
+      "spd": 8,
+      "def": 10,
+      "res": 8
+    },
+    "growth": {
+      "hp": 50,
+      "atk": 90,
+      "spd": 50,
+      "def": 90,
+      "res": 55
+    },
+    "superboon": [
+      "atk",
+      "def"
+    ],
+    "superbane": [
+      "hp",
+      "spd"
+    ],
+    "weapons": {
+      "Iron Axe": "1",
+      "Steel Axe": "2",
+      "Silver Axe": "3",
+      "Chosen Scythe": "5"
+    },
+    "assist": {},
+    "special": {
+      "Glowing Ember": "3",
+      "Ignis": "4",
+      "Fire Edge": "5"
+    },
+    "passive": {
+      "A": {
+        "AR-O Atk/Def 1": "2",
+        "AR-O Atk/Def 2": "3",
+        "AR-O Atk/Def 3": "4",
+        "A/D Foresight Nix": "5"
+      },
+      "B": {
+        "Brash Assault 1": "2",
+        "Brash Assault 2": "3",
+        "Brash Assault 3": "4",
+        "No Risk...": "5"
+      },
+      "C": {
+        "In Hel's Name": "5"
+      },
+      "X": {}
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4d/Lif_Deadly_Miracle_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e0/Lif_Deadly_Miracle_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/80/Lif_Deadly_Miracle_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/1/16/Lif_Deadly_Miracle_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Deadly Miracle",
+      "L\u00edf: Deadly Miracle",
+      "Chosen L\u00edf",
+      "C L\u00edf",
+      "l\u00edf3",
+      "Lif: Deadly Miracle",
+      "Chosen Lif",
+      "C Lif",
+      "lif3"
+    ],
+    "HARD_ALT_NAME": [
+      "Deadly Miracle",
+      "L\u00edf: Deadly Miracle",
+      "Chosen L\u00edf",
+      "C L\u00edf",
+      "l\u00edf3",
+      "Lif: Deadly Miracle",
+      "Chosen Lif",
+      "C Lif",
+      "lif3"
+    ],
+    "gender": "M",
+    "rarity": 5,
+    "pool": "focus",
+    "internal_id": "PID_\u6551\u4e16\u30ea\u30fc\u30f4\u5473\u65b9",
+    "voice": "Edward Bosco",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "askr"
+    ],
+    "chibi": [
+      "heroes"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "I detest the gods. The way they toy with fate is utterly unforgivable.",
+        "Ragnar\u00f6k is but a game to the creator... One where the lives of all the realms' populace are trifled with.",
+        "Our battle is far from over. You should stay by Alfonse's side from now on, [S].",
+        "Humans can overcome any god. Their resilience in the face of annihilation proves the strength of their power.",
+        "At the end, Thrasir... She told me to choose the path I wish to tread."
+      ],
+      "Visit": [
+        "A gift for you... It seems that a continued partnership is desired on [F]'s behalf."
+      ],
+      "Level": [
+        "Humanity will not be annihilated.",
+        "We cannot stop now. The fighting isn't over yet.",
+        "Not yet. This power isn't enough..."
+      ],
+      "Introduction": false,
+      "Summon": [
+        "It seems I've been summoned, just as I'd hoped. You may use my power of death to triumph over the gods."
+      ],
+      "Learn Skill": [
+        "I am but a corpse. However, I can strive to move forward for your sake."
+      ],
+      "Confession": [
+        "According to legend, three stages of calamity will befall us.\nThe winter of annihilation, the wolf of annihilation, and the sword of annihilation...\nEven if we manage to prevent the first from happening, two more stages will remain. And then...\nAt the end of it all, the creator himself will attempt to destroy everything.\nBut I'll have you know, neither Alfonse nor I have any intention of being defeated.\nAs long as humanity remains resilient...\nAnd as long as we have you, Summoner, then a path to the future will reveal itself. I just know it."
+      ],
+      "Special": [
+        "Death to you!",
+        "For the nine realms!",
+        "To lose is to die.",
+        "This is the end."
+      ],
+      "Status": [
+        "-",
+        "So this is the power of death usurped.",
+        "*grunt* You never rest, do you?",
+        "You all must live. For your world did not fall to ruin as mine did.",
+        "I have not forgotten...when we walked side by side.",
+        "I am not the one who should stand beside you... Now then, go.",
+        "I shall bear the responsibility for those I could not save, and take vengeance upon the gods...",
+        "I am a mere husk, incapable of fulfilling past promises. I must ensure at least you survive."
+      ],
+      "Map Select": [
+        "I see.",
+        "Your will?",
+        "Through death's gates."
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Chosen L\u00edf",
+    "SEARCH_NAME": "Chosen L\u00edf",
+    "DISPLAY_NAME": "<:Green_Axe:1317239517136031897>Chosen L\u00edf",
+    "RANDOM_IGNORE": true,
+    "alt": true,
+    "reference": [
+      "lif",
+      "lif2",
+      "lif3"
+    ],
+    "prf": {
+      "": "chosenscythe",
+      "eff": "chosenscythe",
+      "atk": "chosenscythe",
+      "spd": "chosenscythe",
+      "def": "chosenscythe",
+      "res": "chosenscythe"
+    },
+    "blessing": "Earth"
   }
 }
