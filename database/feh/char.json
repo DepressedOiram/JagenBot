@@ -74578,7 +74578,8 @@
       "edelgard7",
       "edelgard8",
       "edelgard9",
-      "edelgard10"
+      "edelgard10",
+      "edelgard11"
     ],
     "prf": {
       "": "victoriousaxeeff",
@@ -74783,7 +74784,8 @@
       "dimitri5",
       "dimitri6",
       "dimitri7",
-      "dimitri8"
+      "dimitri8",
+      "dimitri9"
     ],
     "prf": {
       "": "noblelanceeff",
@@ -95092,7 +95094,8 @@
       "edelgard7",
       "edelgard8",
       "edelgard9",
-      "edelgard10"
+      "edelgard10",
+      "edelgard11"
     ],
     "prf": {
       "": "aymreff",
@@ -102262,7 +102265,8 @@
       "dimitri5",
       "dimitri6",
       "dimitri7",
-      "dimitri8"
+      "dimitri8",
+      "dimitri9"
     ],
     "prf": {
       "": "moongradivuseff",
@@ -102677,7 +102681,8 @@
       "edelgard7",
       "edelgard8",
       "edelgard9",
-      "edelgard10"
+      "edelgard10",
+      "edelgard11"
     ],
     "prf": {
       "": "flowerhauteclereeff",
@@ -107283,7 +107288,8 @@
       "dimitri5",
       "dimitri6",
       "dimitri7",
-      "dimitri8"
+      "dimitri8",
+      "dimitri9"
     ],
     "prf": {
       "": "areadbhareff",
@@ -120517,7 +120523,8 @@
       "dimitri5",
       "dimitri6",
       "dimitri7",
-      "dimitri8"
+      "dimitri8",
+      "dimitri9"
     ],
     "prf": {
       "": "vengefullance",
@@ -120698,7 +120705,8 @@
       "edelgard7",
       "edelgard8",
       "edelgard9",
-      "edelgard10"
+      "edelgard10",
+      "edelgard11"
     ],
     "prf": {
       "": "twincrestpowereff",
@@ -149526,7 +149534,8 @@
       "edelgard7",
       "edelgard8",
       "edelgard9",
-      "edelgard10"
+      "edelgard10",
+      "edelgard11"
     ],
     "prf": {
       "": "regalsunshade",
@@ -149707,7 +149716,8 @@
       "dimitri4",
       "dimitri6",
       "dimitri7",
-      "dimitri8"
+      "dimitri8",
+      "dimitri9"
     ],
     "prf": {
       "": "unyieldingoar",
@@ -189400,7 +189410,8 @@
       "edelgard7",
       "edelgard8",
       "edelgard9",
-      "edelgard10"
+      "edelgard10",
+      "edelgard11"
     ],
     "prf": {
       "": "blackyulelance",
@@ -189579,7 +189590,8 @@
       "dimitri4",
       "dimitri5",
       "dimitri7",
-      "dimitri8"
+      "dimitri8",
+      "dimitri9"
     ],
     "prf": {
       "": "blueyuleaxe",
@@ -219897,7 +219909,8 @@
       "edelgard6",
       "edelgard8",
       "edelgard9",
-      "edelgard10"
+      "edelgard10",
+      "edelgard11"
     ],
     "prf": {
       "": "eaglesheart",
@@ -220073,7 +220086,8 @@
       "dimitri4",
       "dimitri5",
       "dimitri6",
-      "dimitri8"
+      "dimitri8",
+      "dimitri9"
     ],
     "prf": {
       "": "lionsheart",
@@ -236450,9 +236464,9 @@
       "Back Unit Supporting": false,
       "resplendent": {}
     },
-    "short_name": "Mythic Lyn",
-    "SEARCH_NAME": "Mythic Lyn",
-    "DISPLAY_NAME": "<:Green_Beast:1317239527953141870>Mythic Lyn",
+    "short_name": "Beast Lyn",
+    "SEARCH_NAME": "Beast Lyn",
+    "DISPLAY_NAME": "<:Green_Beast:1317239527953141870>Beast Lyn",
     "RANDOM_IGNORE": true,
     "alt": false,
     "reference": [
@@ -242537,7 +242551,8 @@
       "edelgard6",
       "edelgard7",
       "edelgard9",
-      "edelgard10"
+      "edelgard10",
+      "edelgard11"
     ],
     "prf": {
       "": "blackeagleaxe",
@@ -248977,7 +248992,8 @@
       "edelgard6",
       "edelgard7",
       "edelgard8",
-      "edelgard10"
+      "edelgard10",
+      "edelgard11"
     ],
     "prf": {
       "": "oathdagger",
@@ -261993,7 +262009,8 @@
       "dimitri4",
       "dimitri5",
       "dimitri6",
-      "dimitri7"
+      "dimitri7",
+      "dimitri9"
     ],
     "prf": {
       "": "cyangradivus",
@@ -262227,7 +262244,8 @@
       "edelgard6",
       "edelgard7",
       "edelgard8",
-      "edelgard9"
+      "edelgard9",
+      "edelgard11"
     ],
     "prf": {
       "": "deephauteclere",
@@ -263735,5 +263753,662 @@
       "res": "chosenscythe"
     },
     "blessing": "Earth"
+  },
+  "dimitri9": {
+    "name": "Dimitri",
+    "title": "Echoing Roar",
+    "description": "A disciple who supports Fenris, the goddess of shadows. Has lost all memory other than his name. Appears in Fire Emblem: Three Houses / Fire Emblem Shadows.",
+    "origin": "Three Houses + Shadows",
+    "artist": "Fujisaka Kimihiko (\u85e4\u5742\u516c\u5f66)",
+    "move": "Infantry",
+    "weapon": "Beast",
+    "color": "Green",
+    "duel": "225",
+    "id": "1435",
+    "type": "legendary",
+    "version": "10.11",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 19,
+      "atk": 13,
+      "spd": 11,
+      "def": 13,
+      "res": 3
+    },
+    "growth": {
+      "hp": 60,
+      "atk": 85,
+      "spd": 90,
+      "def": 80,
+      "res": 30
+    },
+    "superboon": [
+      "spd"
+    ],
+    "superbane": [
+      "res"
+    ],
+    "weapons": {
+      "Whelp (Infantry)": "1",
+      "Yearling (Infantry)": "2",
+      "Adult (Infantry)": "3",
+      "Blue Lion Fang": "5" 
+    },
+    "assist": {},
+    "special": {
+      "Night Sky": "3",
+      "Astra": "4",
+      "Slashing Wind": "5"
+    },
+    "passive": {
+      "A": {
+        "Vengeful Desire": "5"
+      },
+      "B": {
+        "Speedtaker 1": "2",
+        "Speedtaker 2": "3",
+        "Speedtaker 3": "4",
+        "A/S Taker Burst": "5"
+      },
+      "C": {
+        "C Feud 1": "2",
+        "C Feud 2": "3",
+        "C Feud 3": "4",
+        "Dark Beast Agility": "5"
+      },
+      "X": {}
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/7b/Dimitri_Echoing_Roar_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/46/Dimitri_Echoing_Roar_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/ce/Dimitri_Echoing_Roar_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/40/Dimitri_Echoing_Roar_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Echoing Roar",
+      "Dimitri: Echoing Roar",
+      "Shadows Dimitri",
+      "S Dimitri 2",
+      "Beast Dimitri",
+      "Legendary Dimitri 2",
+      "Leg Dimitri 2",
+      "L Dimitri 2",
+      "Legendary Shadows Dimitri",
+      "Legendary S Dimitri",
+      "Legendary Beast Dimitri",
+      "Leg Shadows Dimitri",
+      "Leg S Dimitri",
+      "Leg Beast Dimitri",
+      "L Shadows Dimitri",
+      "L S Dimitri",
+      "L Beast Dimitri",
+      "Shadows Legendary Dimitri",
+      "S Legendary Dimitri",
+      "Beast Legendary Dimitri",
+      "Shadows Leg Dimitri",
+      "S Leg Dimitri",
+      "Beast Leg Dimitri",
+      "Shadows L Dimitri",
+      "S L Dimitri",
+      "Beast L Dimitri",
+      "dimitri9"
+    ],
+    "HARD_ALT_NAME": [
+      "Echoing Roar",
+      "Dimitri: Echoing Roar",
+      "Shadows Dimitri",
+      "S Dimitri 2",
+      "Beast Dimitri",
+      "Legendary Dimitri 2",
+      "Leg Dimitri 2",
+      "L Dimitri 2",
+      "Legendary Shadows Dimitri",
+      "Legendary S Dimitri",
+      "Legendary Beast Dimitri",
+      "Leg Shadows Dimitri",
+      "Leg S Dimitri",
+      "Leg Beast Dimitri",
+      "L Shadows Dimitri",
+      "L S Dimitri",
+      "L Beast Dimitri",
+      "Shadows Legendary Dimitri",
+      "S Legendary Dimitri",
+      "Beast Legendary Dimitri",
+      "Shadows Leg Dimitri",
+      "S Leg Dimitri",
+      "Beast Leg Dimitri",
+      "Shadows L Dimitri",
+      "S L Dimitri",
+      "Beast L Dimitri",
+      "dimitri9"
+    ],
+    "gender": "M",
+    "rarity": 5,
+    "pool": "focus",
+    "internal_id": "PID_\u7363\u4eba\u30c7\u30a3\u30df\u30c8\u30ea",
+    "voice": "Chris Hackney",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "fodlan"
+    ],
+    "chibi": [
+      "fodlan",
+      "shadows"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "If those weaker than myself are being oppressed...then I will be their fangs.",
+        "It seems I was shaped from the shadows by Fenris, the Demon Wolf.",
+        "I haven't lost my memory. I just never had a past to forget.",
+        "Lie to me all you like, but I'll see through the charade. Actions speak louder than words.",
+        "It seems there are others in this world who bear my name, but I care not. All I require is more prey."
+      ],
+      "Visit": [
+        "I'm Dimitri. You can decide if you trust my sender, [F]."
+      ],
+      "Level": [
+        "I advance through battle.",
+        "Not yet! No foe gets away!",
+        "Grr, I couldn't finish them all off..."
+      ],
+      "Introduction": false,
+      "Summon": [
+        "Is this my new hunting ground? My name is Dimitri. That is the only thing I can recall."
+      ],
+      "Learn Skill": [
+        "Not bad. I'll make good use of this power on my next hunt."
+      ],
+      "Confession": [
+        "I am a being created by the goddess of shadows. As her disciple, I am fated to fight the servants of light.\nBut none of that matters to me. I have only one goal...\nTo create a world where the weak are not oppressed.\nWhen I say \"weak,\" I don't mean those who rely on, deceive, or curry favor with others.\nI mean those who oppose a greater power, who spare no effort to survive, only to find their strength insufficient.\nThe shadows have granted me these fangs...so I shall use them to be strong for the weak."
+      ],
+      "Special": [
+        "You're mine!",
+        "Taste the pain!",
+        "I'll tear your head off!",
+        "No escape!"
+      ],
+      "Status": [
+        "-",
+        "I have no history... I am told I was shaped from the shadows.",
+        "You... You caught me off guard.",
+        "This voice... It tells me to tear them all apart...",
+        "This anger in my heart... What is it?",
+        "I will fight for those who live.",
+        "A world where everyone lives freely... Can that be?",
+        "You are...warm."
+      ],
+      "Map Select": [
+        "Yes.",
+        "Stab, break, or smash?",
+        "Let's hunt."
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Beast Dimitri",
+    "SEARCH_NAME": "Beast Dimitri",
+    "DISPLAY_NAME": "<:Green_Beast:1317239527953141870>Beast Dimitri",
+    "RANDOM_IGNORE": true,
+    "alt": true,
+    "reference": [
+      "dimitri",
+      "dimitri2",
+      "dimitri3",
+      "dimitri4",
+      "dimitri5",
+      "dimitri6",
+      "dimitri7",
+      "dimitri8"
+    ],
+    "prf": {
+      "": "bluelionfang",
+      "eff": "bluelionfang",
+      "atk": "bluelionfang",
+      "spd": "bluelionfang",
+      "def": "bluelionfang",
+      "res": "bluelionfang"
+    },
+    "blessing": "Wind",
+    "boost": {
+      "hp": 3,
+      "spd": 3
+    }
+  },
+  "edelgard11": {
+    "name": "Edelgard",
+    "title": "Sharpest Claws",
+    "description": "A disciple of the shadow who wants to reshape the world. Has no memory other than her name. Appears in Fire Emblem: Three Houses / Fire Emblem Shadows.",
+    "origin": "Three Houses + Shadows",
+    "artist": "Clover.K (\u9ed2\u8449.K)",
+    "move": "Armored",
+    "weapon": "Beast",
+    "color": "Blue",
+    "duel": "225",
+    "id": "1436",
+    "type": "legendary",
+    "version": "10.11",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 25,
+      "atk": 11,
+      "spd": 8,
+      "def": 11,
+      "res": 8
+    },
+    "growth": {
+      "hp": 50,
+      "atk": 90,
+      "spd": 50,
+      "def": 90,
+      "res": 75
+    },
+    "superboon": [
+      "atk",
+      "def"
+    ],
+    "superbane": [
+      "hp",
+      "spd",
+      "res"
+    ],
+    "weapons": {
+      "Whelp (Armored)": "1",
+      "Yearling (Arm.)": "2",
+      "Adult (Armored)": "3",
+      "Black Eagle Claw": "5" 
+    },
+    "assist": {},
+    "special": {
+      "Night Sky": "3",
+      "Astra": "4",
+      "Slashing Earth": "5"
+    },
+    "passive": {
+      "A": {
+        "World-Changer": "5"
+      },
+      "B": {
+        "Quick Riposte 1": "2",
+        "Quick Riposte 2": "3",
+        "Quick Riposte 3": "4",
+        "Patience": "5"
+      },
+      "C": {
+        "C Feud 1": "2",
+        "C Feud 2": "3",
+        "C Feud 3": "4",
+        "Dark A/D Rival": "5"
+      },
+      "X": {}
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/6/60/Edelgard_Sharpest_Claws_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/1/1d/Edelgard_Sharpest_Claws_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c6/Edelgard_Sharpest_Claws_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a3/Edelgard_Sharpest_Claws_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Sharpest Claws",
+      "Edelgard: Sharpest Claws",
+      "Shadows Edelgard",
+      "S Edelgard 2",
+      "Beast Edelgard",
+      "Legendary Edelgard 2",
+      "Leg Edelgard 2",
+      "L Edelgard 2",
+      "Legendary Shadows Edelgard",
+      "Legendary S Edelgard",
+      "Legendary Beast Edelgard",
+      "Leg Shadows Edelgard",
+      "Leg S Edelgard",
+      "Leg Beast Edelgard",
+      "L Shadows Edelgard",
+      "L S Edelgard",
+      "L Beast Edelgard",
+      "Shadows Legendary Edelgard",
+      "S Legendary Edelgard",
+      "Beast Legendary Edelgard",
+      "Shadows Leg Edelgard",
+      "S Leg Edelgard",
+      "Beast Leg Edelgard",
+      "Shadows L Edelgard",
+      "S L Edelgard",
+      "Beast L Edelgard",
+      "edelgard11"
+    ],
+    "HARD_ALT_NAME": [
+      "Sharpest Claws",
+      "Edelgard: Sharpest Claws",
+      "Shadows Edelgard",
+      "S Edelgard 2",
+      "Beast Edelgard",
+      "Legendary Edelgard 2",
+      "Leg Edelgard 2",
+      "L Edelgard 2",
+      "Legendary Shadows Edelgard",
+      "Legendary S Edelgard",
+      "Legendary Beast Edelgard",
+      "Leg Shadows Edelgard",
+      "Leg S Edelgard",
+      "Leg Beast Edelgard",
+      "L Shadows Edelgard",
+      "L S Edelgard",
+      "L Beast Edelgard",
+      "Shadows Legendary Edelgard",
+      "S Legendary Edelgard",
+      "Beast Legendary Edelgard",
+      "Shadows Leg Edelgard",
+      "S Leg Edelgard",
+      "Beast Leg Edelgard",
+      "Shadows L Edelgard",
+      "S L Edelgard",
+      "Beast L Edelgard",
+      "edelgard11"
+    ],
+    "gender": "F",
+    "rarity": 5,
+    "pool": "focus",
+    "internal_id": "PID_\u7363\u4eba\u30a8\u30fc\u30c7\u30eb\u30ac\u30eb\u30c8",
+    "voice": "Tara Platt",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "fodlan"
+    ],
+    "chibi": [
+      "fodlan",
+      "shadows"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "My past isn't what concerns me. I only wish to learn what awaits me on my path forward.",
+        "The path of light or the path of shadow... Which do you choose to walk, [S]?",
+        "You have the clear eyes of an honest soul, Summoner\u2014one who knows no mistrust.",
+        "A world where everyone can live the life they desire... I need the power to make that a reality.",
+        "Others bear the same name as mine... All of us strive to bring change to the world."
+      ],
+      "Visit": [
+        "I am Edelgard. It seems you've earned [F]'s trust."
+      ],
+      "Level": [
+        "Victory is the only acceptable outcome. By my own strength, I will change the world!",
+        "The form you see is the power I desired!",
+        "It's not enough!"
+      ],
+      "Introduction": false,
+      "Summon": [
+        "I am Edelgard. I will show no mercy to whoever dares obstruct my path, whether human or beast."
+      ],
+      "Learn Skill": [
+        "I will always stay prepared. Life is a battle, after all."
+      ],
+      "Confession": [
+        "Even gods have no right to decide how we live our lives.\nWe all should be free to live as we are and choose our own futures. Me, you, everyone.\nHowever, that right is something we have to fight to obtain.\nI would see a world where people are rewarded for their efforts.\nAnd I will not let anyone stop me. My future is mine alone to decide. Any opposition will be shown no mercy.\nSummoner... If you see promise in the world I fight for, then come and fight beside me!"
+      ],
+      "Special": [
+        "Bury them all.",
+        "Face your mortality.",
+        "Crumble to ash.",
+        "Obliterate them!"
+      ],
+      "Status": [
+        "-",
+        "I am Edelgard. I remember nothing more than my name.",
+        "*irritated grunt* All things in moderation, including this nonsense.",
+        "It appears I have come here from a different world. That seems to happen more often than one would expect.",
+        "Regardless of where I am, I will walk my own path.",
+        "Light or shadow... Human or beast... The people should be making these choices for themselves.",
+        "If anyone dares to obstruct my path, I will...",
+        "I get the feeling we have met somewhere before... Why is that?"
+      ],
+      "Map Select": [
+        "Consider it done.",
+        "Where to?",
+        "Bury them..."
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Beast Edelgard",
+    "SEARCH_NAME": "Beast Edelgard",
+    "DISPLAY_NAME": "<:Blue_Beast:1317239339452731402>Beast Edelgard",
+    "RANDOM_IGNORE": true,
+    "alt": true,
+    "reference": [
+      "edelgard",
+      "edelgard2",
+      "edelgard3",
+      "edelgard4",
+      "edelgard5",
+      "edelgard6",
+      "edelgard7",
+      "edelgard8",
+      "edelgard9",
+      "edelgard10"
+    ],
+    "prf": {
+      "": "blackeagleclaw",
+      "eff": "blackeagleclaw",
+      "atk": "blackeagleclaw",
+      "spd": "blackeagleclaw",
+      "def": "blackeagleclaw",
+      "res": "blackeagleclaw"
+    },
+    "blessing": "Earth",
+    "boost": {
+      "hp": 3,
+      "def": 4
+    }
+  },
+  "alvig": {
+    "name": "Alv\u00edg",
+    "title": "Past-Trekker",
+    "description": "Sei\u00f0r's daughter who went missing in the future. Gróa's twin sister.",
+    "origin": "Heroes",
+    "artist": "Kousei Horiguchi (\u6052\u661f\u30db\u30ea\u30b0\u30c1)",
+    "move": "Cavalry",
+    "weapon": "Tome",
+    "color": "Red",
+    "duel": false,
+    "id": "1437",
+    "type": "attuned",
+    "version": "10.11",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 16,
+      "atk": 12,
+      "spd": 10,
+      "def": 3,
+      "res": 10
+    },
+    "growth": {
+      "hp": 45,
+      "atk": 80,
+      "spd": 90,
+      "def": 25,
+      "res": 80
+    },
+    "superboon": [
+      "hp",
+      "spd",
+      "def"
+    ],
+    "superbane": [],
+    "weapons": {
+      "Flux": "1",
+      "Ruin": "2",
+      "Fenrir": "3",
+      "Alv\u00edg": "5"
+    },
+    "assist": {
+      "Rally Speed": "3",
+      "Rally Atk/Spd": "4",
+      "Rally Atk/Spd+": "5"
+    },
+    "special": {
+      "Dragon Gaze": "3",
+      "Dragon Fang": "4",
+      "Logic": "5"
+    },
+    "passive": {
+      "A": {
+        "Future's Light": "5"
+      },
+      "B": {
+        "Res Feint 1": "2",
+        "Res Feint 2": "3",
+        "Res Feint 3": "4",
+        "Spd/Res Union": "5"
+      },
+      "C": {
+        "Instruct 1": "2",
+        "Instruct 2": "3",
+        "Instruct 3": "4",
+        "Instruct 4": "5"
+      },
+      "X": {
+        "Favor Echo": "5"
+      }
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/a4/Alvig_Past-Trekker_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b0/Alvig_Past-Trekker_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4c/Alvig_Past-Trekker_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/9/92/Alvig_Past-Trekker_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Past-Trekker",
+      "Past Trekker",
+      "Alv\u00edg: Past-Trekker",
+      "Attuned Alv\u00edg",
+      "A Alv\u00edg",
+      "Normal Alv\u00edg",
+      "Base Alv\u00edg",
+      "Regular Alv\u00edg",
+      "Alv\u00edg: Past Trekker",
+      "Alvig: Past-Trekker",
+      "Attuned Alvig",
+      "A Alvig",
+      "Normal Alvig",
+      "Base Alvig",
+      "Regular Alvig",
+      "Alvig: Past Trekker",
+      "alvig"
+    ],
+    "HARD_ALT_NAME": [
+      "Past-Trekker",
+      "Past Trekker",
+      "Alv\u00edg: Past-Trekker",
+      "Attuned Alv\u00edg",
+      "A Alv\u00edg",
+      "Normal Alv\u00edg",
+      "Base Alv\u00edg",
+      "Regular Alv\u00edg",
+      "Alv\u00edg: Past Trekker",
+      "Alvig: Past-Trekker",
+      "Attuned Alvig",
+      "A Alvig",
+      "Normal Alvig",
+      "Base Alvig",
+      "Regular Alvig",
+      "Alvig: Past Trekker",
+      "alvig"
+    ],
+    "gender": "F",
+    "rarity": 5,
+    "pool": "focus",
+    "internal_id": "PID_\u30a2\u30eb\u30f4\u30a3\u30f3\u30b0\u5473\u65b9",
+    "voice": "Alejandra Reynoso",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "askr"
+    ],
+    "chibi": [
+      "heroes"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "It is surprising how many different kinds of people there are in Askr. It's...interesting.",
+        "The realm of light that is ruled by Mother is so calm and peaceful... I just love it.",
+        "I wonder... Am I intruding on your time spent with Mother?",
+        "I've heard stories about your world... Would you tell me more about it, [S]?",
+        "I...am curious. How did you and Mother meet?"
+      ],
+      "Visit": [
+        "I've been sent to see how you're doing by [F]."
+      ],
+      "Level": [
+        "Am I...amazing? Hehehe...",
+        "As my Mother's child, I must learn from this.",
+        "It seems like that went poorly, huh?"
+      ],
+      "Introduction": false,
+      "Summon": [
+        "I'm Alv\u00edg, daughter of the goddess Sei\u00f0r who rules over Vanaheimr, the realm of light."
+      ],
+      "Learn Skill": [
+        "For me?! Thank you! I am so happy now..."
+      ],
+      "Confession": [
+        "Mother told me not to travel through time, but I...\nI usually don't do this sort of thing. I am a good child, you know. But, I must say, it was exciting when I did it.\nMy heart beat so fast! Just knowing I could adventure to another time... Maybe I am not so good, after all?\nIt is unlike me to be so happy doing something against Mother's will. She would be so angry if she knew...\nYou will...keep it a secret for me, won't you?"
+      ],
+      "Special": [
+        "Stay back!",
+        "I'm a goddess too!",
+        "Like Mother...",
+        "Your punishment!"
+      ],
+      "Status": [
+        "-",
+        "I'm Alv\u00edg, the daughter of Sei\u00f0r.",
+        "*gasp* I won't forget a surprise like that...",
+        "My mother is the ruler of the realm of light. Does that make me a...princess?",
+        "I heard I have a big sister, but...that's all I know.",
+        "Can you tell me about it\u2014the goddess's vow?",
+        "When Mother looks sad, I... It makes me sad, too.",
+        "Do you think I have a fated partner out there somewhere?"
+      ],
+      "Map Select": [
+        "Yes.",
+        "Over there?",
+        "Like a goddess..."
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Attuned Alv\u00edg",
+    "SEARCH_NAME": "Attuned Alv\u00edg",
+    "DISPLAY_NAME": "<:Red_Tome:1317239730714316800>Attuned Alv\u00edg",
+    "RANDOM_IGNORE": true,
+    "alt": false,
+    "reference": [],
+    "prf": {
+      "": "alvig",
+      "eff": "alvig",
+      "atk": "alvig",
+      "spd": "alvig",
+      "def": "alvig",
+      "res": "alvig"
+    }
   }
 }

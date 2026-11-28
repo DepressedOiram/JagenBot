@@ -5594,7 +5594,8 @@
         "heather": "3",
         "lucia2": "3",
         "frobin9": "3",
-        "janaff": "3"
+        "janaff": "3",
+        "alvig": "3"
       }
     },
     "refine": {},
@@ -6219,7 +6220,9 @@
         "lyn12": "3",
         "alexandra": "3",
         "anna6": "3",
-        "fimbulvetr": "3"
+        "fimbulvetr": "3",
+        "dimitri9": "3",
+        "edelgard11": "3"
       }
     },
     "refine": {},
@@ -6433,7 +6436,9 @@
         "lyn12": "4",
         "alexandra": "4",
         "anna6": "4",
-        "fimbulvetr": "4"
+        "fimbulvetr": "4",
+        "dimitri9": "4",
+        "edelgard11": "4"
       }
     },
     "refine": {},
@@ -7488,7 +7493,8 @@
         "kurt": "3",
         "goldmary2": "3",
         "dimitri8": "3",
-        "ivy5": "3"
+        "ivy5": "3",
+        "alvig": "3"
       }
     },
     "refine": {},
@@ -7719,7 +7725,8 @@
         "kurt": "4",
         "goldmary2": "4",
         "dimitri8": "4",
-        "ivy5": "4"
+        "ivy5": "4",
+        "alvig": "4"
       }
     },
     "refine": {},
@@ -12527,7 +12534,8 @@
         "edelgard8": "4",
         "hector8": "4",
         "ike10": "4",
-        "ike7": "4"
+        "ike7": "4",
+        "edelgard11": "4"
       },
       "Quick Riposte 2": {},
       "Quick Riposte 1": {}
@@ -18827,7 +18835,8 @@
         "anna3": "5",
         "inigo3": "5",
         "heather": "5",
-        "sylvain3": "5"
+        "sylvain3": "5",
+        "alvig": "5"
       },
       "Rally Atk/Spd": {
         "ignatz2": "4",
@@ -49103,7 +49112,8 @@
     ],
     "reference": {
       "Res Feint 3": {
-        "mist2": "5"
+        "mist2": "5",
+        "alvig": "4"
       },
       "Res Feint 2": {},
       "Res Feint 1": {}
@@ -97077,7 +97087,9 @@
         "lyn10": "4",
         "nerpuz": "4",
         "tibarn3": "4",
-        "eikthyrnir5": "4"
+        "eikthyrnir5": "4",
+        "dimitri9": "4",
+        "edelgard11": "4"
       },
       "C Feud 2": {},
       "C Feud 1": {}
@@ -141037,7 +141049,8 @@
         "sharena6": "4",
         "falear5": "4",
         "shamir4": "4",
-        "janaff": "4"
+        "janaff": "4",
+        "dimitri9": "4"
       },
       "Speedtaker 4": {
         "lyn9": "5",
@@ -156136,7 +156149,8 @@
         "edelgard8": "5",
         "hector8": "5",
         "ike10": "5",
-        "ike7": "5"
+        "ike7": "5",
+        "edelgard11": "5"
       }
     },
     "icon": 2568,
@@ -156685,7 +156699,8 @@
         "frobin9": "5",
         "tsubasa2": "5",
         "kurt": "5",
-        "ivy5": "5"
+        "ivy5": "5",
+        "alvig": "5"
       }
     },
     "icon": false,
@@ -159367,7 +159382,8 @@
       "Instruct 2": {},
       "Instruct 3": {},
       "Instruct 4": {
-        "mbyleth6": "5"
+        "mbyleth6": "5",
+        "alvig": "5"
       }
     },
     "icon": 2617,
@@ -163910,7 +163926,8 @@
     ],
     "reference": {
       "Dark Beast Agility": {
-        "tibarn3": "5"
+        "tibarn3": "5",
+        "dimitri9": "5"
       }
     },
     "refine": {},
@@ -165899,7 +165916,8 @@
       "A/S Taker Burst": {
         "sharena6": "5",
         "falear5": "5",
-        "shamir4": "5"
+        "shamir4": "5",
+        "dimitri9": "5"
       }
     },
     "icon": 2720,
@@ -172767,13 +172785,32 @@
       }
     ],
     "reference": {
-      "Alv\u00edg": {}
+      "Alv\u00edg": {
+        "alvig": "5"
+      }
     },
     "refine": {},
     "icon": false,
     "HARD_ALT_NAME": [
       "Alv\u00edg",
-      "Alvig"
+      "Alvig",
+      "Past-Trekker",
+      "Past Trekker",
+      "Alv\u00edg: Past-Trekker",
+      "Attuned Alv\u00edg",
+      "A Alv\u00edg",
+      "Normal Alv\u00edg",
+      "Base Alv\u00edg",
+      "Regular Alv\u00edg",
+      "Alv\u00edg: Past Trekker",
+      "Alvig: Past-Trekker",
+      "Attuned Alvig",
+      "A Alvig",
+      "Normal Alvig",
+      "Base Alvig",
+      "Regular Alvig",
+      "Alvig: Past Trekker",
+      "alvig"
     ],
     "ALT_NAME": [],
     "slot": "Weapon",
@@ -172927,6 +172964,412 @@
     ],
     "ALT_NAME": [],
     "slot": "Passive C",
+    "wpn": false
+  },
+  "bluelionfang": {
+    "name": "Blue Lion Fang",
+    "skill": [
+      {
+        "name": "Blue Lion Fang",
+        "description": "Enables Canto (Dist.+1; Max 4). Accelerates Special trigger (cooldown count-1).\nAt start of turn, if unit's conditions for transforming are met, grants\u3010Gallop\u3011to unit.\nAt start of turn, and after unit acts (if Canto triggers, after Canto), inflicts\u3010Spd Shackle\u3011, \u3010Def Shackle\u3011, and\u3010Frozen\u3011on closest foes and foes within 2 spaces of those foes through their next actions.\nIf unit initiates combat, inflicts\u3010Spd Shackle\u3011, \u3010Def Shackle\u3011, and\u3010Frozen\u3011on target and foes within 2 spaces of target through their next actions and neutralizes two Bonus effects active on those foes after combat (excluding stat bonuses; does not apply to Bonus effects being applied at the same time; neutralizes the first applicable Bonus effects on foe's list of active effects).\nGrants Atk/Spd/Def/Res+15 to unit, unit deals +25 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), and reduces damage from foe's Specials by an additional 15 during combat (excluding area-of-effect Specials), and also, if decreasing the Spd difference necessary to make a follow-up attack by 10 would allow unit to trigger a follow-up attack (excluding guaranteed or prevented follow-ups), triggers \u3010Potent Follow 100%\u3011during combat.\nAt start of turn, if unit is adjacent to only beast or dragon allies or if unit is not adjacent to any ally, unit transforms (otherwise, unit reverts). If unit transforms, grants Atk+2, deals +7 damage when Special triggers, and neutralizes effects that grant \"Special cooldown charge +X\" to foe or inflict \"Special cooldown charge -X\" on unit.",
+        "stats": {
+          "mt": "14",
+          "rng": "1",
+          "sp": "400"
+        },
+        "exclusive": true,
+        "slot": "Weapon",
+        "weapon_type": "Green_Beast",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Blue Lion Fang": {
+        "dimitri9": "5"
+      }
+    },
+    "refine": {},
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Blue Lion Fang",
+      "Echoing Roar",
+      "Dimitri: Echoing Roar",
+      "Shadows Dimitri",
+      "S Dimitri 2",
+      "Beast Dimitri",
+      "Legendary Dimitri 2",
+      "Leg Dimitri 2",
+      "L Dimitri 2",
+      "Legendary Shadows Dimitri",
+      "Legendary S Dimitri",
+      "Legendary Beast Dimitri",
+      "Leg Shadows Dimitri",
+      "Leg S Dimitri",
+      "Leg Beast Dimitri",
+      "L Shadows Dimitri",
+      "L S Dimitri",
+      "L Beast Dimitri",
+      "Shadows Legendary Dimitri",
+      "S Legendary Dimitri",
+      "Beast Legendary Dimitri",
+      "Shadows Leg Dimitri",
+      "S Leg Dimitri",
+      "Beast Leg Dimitri",
+      "Shadows L Dimitri",
+      "S L Dimitri",
+      "Beast L Dimitri",
+      "dimitri9"
+    ],
+    "ALT_NAME": [],
+    "slot": "Weapon",
+    "wpn": false
+  },
+  "slashingwind": {
+    "name": "Slashing Wind",
+    "skill": [
+      {
+        "name": "Slashing Wind",
+        "stats": {
+          "cooldown": "5",
+          "sp": "500"
+        },
+        "required": [
+          "Astra"
+        ],
+        "slot": "Special",
+        "exclusive": false,
+        "restriction_weapon": [
+          "**Can only** be used by: ",
+          [
+            "Red_Beast",
+            "Blue_Beast",
+            "Green_Beast",
+            "Colorless_Beast"
+          ]
+        ],
+        "restriction_movement": false,
+        "description": "Boosts damage by X% of unit's Spd when Special triggers (if transformed, X = 80; otherwise, X = 70).\nReduces damage from foe's first attack by 40% during combat (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes).\nIf unit's Special triggers during combat initiated by unit, and if unit is transformed, grants another action to unit after combat (once per turn)."
+      }
+    ],
+    "reference": {
+      "Slashing Wind": {
+        "dimitri9": "5"
+      }
+    },
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Slashing Wind"
+    ],
+    "ALT_NAME": [],
+    "slot": "Special",
+    "wpn": false
+  },
+  "vengefuldesire": {
+    "name": "Vengeful Desire",
+    "skill": [
+      {
+        "name": "Vengeful Desire",
+        "description": "If unit can transform, transformation effects gain \"if unit is within 2 spaces of a beast or dragon ally, or if number of adjacent allies other than beast or dragon allies \u2264 2\" as a trigger condition (in addition to existing conditions).\nIf defending in Aether Raids, at the start of enemy turn 1, if conditions for transforming are met, unit transforms.\nAt start of player phase or enemy phase, grants\u3010Truly Incited\u3011and \"neutralizes foe's bonuses during combat\" to unit and allies within 2 spaces of unit for 1 turn.\nGrants Atk/Spd/Def/Res+10 to unit, unit deals +7 damage (excluding area-of-effect Specials), and reduces damage from foe's attacks by 7 during combat (excluding area-of-effect Specials).\nIf unit initiates combat, enables\u3010Cadenza\u3011 against any foe on target's space and any foe within 2 spaces in cardinal directions of that target's space after combat (excluding after \u3010Cadenza\u3011; once per turn).\nUnit can use the following Style:\n\u2014\u2014\u2014\u2014\u2014 Mega Crossthunder EX Style \u2014\u2014\u2014\u2014\u2014\nUnit can attack foes 3 spaces away (unit cannot attack adjacent foes).\nGrants Atk/Spd+7 to unit during combat.\nCannot move through spaces within 3 spaces of foe that has triggered the Bulwark effect (does not apply if unit has a Pass skill). Unit suffers a counterattack if any of the following conditions are met: foe is armored with Range = 1, or foe can counterattack regardless of unit's range.\nAfter-combat movement effects do not occur. Skill effect's Range is treated as 1. Once used, this Style cannot be used for two turns.\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014",
+        "stats": {
+          "sp": "300"
+        },
+        "exclusive": true,
+        "slot": "Passive A",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Vengeful Desire": {
+        "dimitri9": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2831,
+    "HARD_ALT_NAME": [
+      "Vengeful Desire"
+    ],
+    "ALT_NAME": [],
+    "slot": "Passive A",
+    "wpn": false
+  },
+  "blackeagleclaw": {
+    "name": "Black Eagle Claw",
+    "skill": [
+      {
+        "name": "Black Eagle Claw",
+        "description": "Enables\u3010Leap\u3011.\nEnables Canto (Dist.+1; Max 4).\nAccelerates Special trigger (cooldown count-1).\nGrants weapon-triangle advantage against colorless foes and inflicts weapon-triangle disadvantage on colorless foes during combat.\nAt start of turn, if unit's conditions for transforming are met, grants\u3010Gallop\u3011to unit.\nAt start of player phase or enemy phase, grants\u3010Atk Liberate\u3011, \u3010Def Liberate\u3011, and \u3010Anathema\u3011to unit and allies within 2 spaces of unit for 1 turn.\nGrants Atk/Spd/Def/Res+15 to unit, unit deals +25 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), reduces damage from foe's Specials by an additional 15 (excluding area-of-effect Specials), and neutralizes effects that inflict \"Special cooldown charge -X\" on unit during combat. If unit's Def \u2265 foe's Def+5, disables unit's and foe's skills that change attack priority during combat.\nAt start of turn, if unit is adjacent to only beast or dragon allies or if unit is not adjacent to any ally, unit transforms (otherwise, unit reverts). If unit transforms, grants Atk+2, and unit can counterattack regardless of foe's range.",
+        "stats": {
+          "mt": "14",
+          "rng": "1",
+          "sp": "400"
+        },
+        "exclusive": true,
+        "slot": "Weapon",
+        "weapon_type": "Blue_Beast",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Black Eagle Claw": {
+        "edelgard11": "5"
+      }
+    },
+    "refine": {},
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Black Eagle Claw",
+      "Sharpest Claws",
+      "Edelgard: Sharpest Claws",
+      "Shadows Edelgard",
+      "S Edelgard 2",
+      "Beast Edelgard",
+      "Legendary Edelgard 2",
+      "Leg Edelgard 2",
+      "L Edelgard 2",
+      "Legendary Shadows Edelgard",
+      "Legendary S Edelgard",
+      "Legendary Beast Edelgard",
+      "Leg Shadows Edelgard",
+      "Leg S Edelgard",
+      "Leg Beast Edelgard",
+      "L Shadows Edelgard",
+      "L S Edelgard",
+      "L Beast Edelgard",
+      "Shadows Legendary Edelgard",
+      "S Legendary Edelgard",
+      "Beast Legendary Edelgard",
+      "Shadows Leg Edelgard",
+      "S Leg Edelgard",
+      "Beast Leg Edelgard",
+      "Shadows L Edelgard",
+      "S L Edelgard",
+      "Beast L Edelgard",
+      "edelgard11"
+    ],
+    "ALT_NAME": [],
+    "slot": "Weapon",
+    "wpn": false
+  },
+  "slashingearth": {
+    "name": "Slashing Earth",
+    "skill": [
+      {
+        "name": "Slashing Earth",
+        "stats": {
+          "cooldown": "5",
+          "sp": "500"
+        },
+        "required": [
+          "Astra"
+        ],
+        "slot": "Special",
+        "exclusive": false,
+        "restriction_weapon": [
+          "**Can only** be used by: ",
+          [
+            "Red_Beast",
+            "Blue_Beast",
+            "Green_Beast",
+            "Colorless_Beast"
+          ]
+        ],
+        "restriction_movement": false,
+        "description": "Boosts damage by X% of unit's Def when Special triggers (if transformed, X = 80; otherwise, X = 70).\nReduces damage from foe's first attack by 40% during combat (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes).\nIf unit's Special triggers during combat initiated by unit, and if unit is transformed, grants another action to unit after combat (once per turn)."
+      }
+    ],
+    "reference": {
+      "Slashing Earth": {
+        "edelgard11": "5"
+      }
+    },
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Slashing Earth"
+    ],
+    "ALT_NAME": [],
+    "slot": "Special",
+    "wpn": false
+  },
+  "worldchanger": {
+    "name": "World-Changer",
+    "skill": [
+      {
+        "name": "World-Changer",
+        "description": "If unit can transform, transformation effects gain \"if unit is within 2 spaces of a beast or dragon ally, or if number of adjacent allies other than beast or dragon allies \u2264 2\" as a trigger condition (in addition to existing conditions).\nIf defending in Aether Raids, at the start of enemy turn 1, if conditions for transforming are met, unit transforms.\nFor unit and allies within 3 rows or 3 columns centered on unit, grants Atk/Spd/Def/Res+X (for unit, X = 10; for allies, X = 5) and grants Special cooldown count-2 before unit's or ally's first follow-up during combat, and also, if unit or ally initiates combat and has weapon-triangle advantage, boosts unit's or ally's Atk by 20% and reduces foe's Atk by 20% during combat.\nUnit deals +7 damage (excluding area-of-effect Specials) and reduces damage from foe's attacks by 7 during combat (excluding area-of-effect Specials).\nIf unit initiates combat, enables\u3010Cadenza\u3011 against any foe within 3 rows and 3 columns centered on target after combat (excluding after\u3010Cadenza\u3011; once per turn).\nUnit can use the following Style:\n\u2014\u2014\u2014\u2014\u2014 Tetrawind Trilemma EX Style \u2014\u2014\u2014\u2014\u2014\nUnit can attack foes 2 spaces away (unit cannot attack adjacent foes).\nGrants Atk/Def/Res+7 to unit during combat.\nCannot move through spaces within 2 spaces of foe that has triggered the Bulwark effect (does not apply if unit has a Pass skill). Unit suffers a counterattack if any of the following conditions are met: foe is armored with Range = 1, foe can counterattack regardless of unit's range, or foe's Range is the same as the distance between unit and foe.\nAfter-combat movement effects do not occur. Skill effect's Range is treated as 1. This Style can be used only once per turn.\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014",
+        "stats": {
+          "sp": "300"
+        },
+        "exclusive": true,
+        "slot": "Passive A",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "World-Changer": {
+        "edelgard11": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2832,
+    "HARD_ALT_NAME": [
+      "World-Changer"
+    ],
+    "ALT_NAME": [
+      "World Changer"
+    ],
+    "slot": "Passive A",
+    "wpn": false
+  },
+  "darkadrival": {
+    "name": "Dark A D Rival",
+    "skill": [
+      {
+        "name": "Dark A/D Rival",
+        "description": "Grants Atk/Def+5 and an additional Atk/Def+X to unit (X = highest bonus on each stat between target and foes within 2 spaces of target; calculates each stat bonus independently), unit deals +5 damage (excluding area-of-effect Specials), reduces damage from foe's first attack by 5 (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes), and disables skills of all foes excluding foe in combat during combat.",
+        "stats": {
+          "sp": "300"
+        },
+        "required": [
+          "C Feud 3"
+        ],
+        "exclusive": false,
+        "slot": "Passive C",
+        "restriction_weapon": [
+          "**Can only** be used by: ",
+          [
+            "Red_Beast",
+            "Blue_Beast",
+            "Green_Beast",
+            "Colorless_Beast"
+          ]
+        ],
+        "restriction_movement": false
+      }   
+    ],
+    "reference": {
+      "Dark A/D Rival": {
+        "edelgard11": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2833,
+    "HARD_ALT_NAME": [
+      "Dark A/D Rival"
+    ],
+    "ALT_NAME": [
+      "Dark Atk/Def Rival",
+      "Dark Attack/Defense Rival"
+    ],
+    "slot": "Passive C",
+    "wpn": false
+  },
+  "futureslight": {
+    "name": "Future s Light",
+    "skill": [
+      {
+        "name": "Future's Light",
+        "description": "For unit and allies within 3 rows or 3 columns centered on unit, grants Atk/Spd/Def/Res+X (for unit, X = 10; for allies, X = 5), deals +10 damage (excluding area-of-effect Specials), and grants Special cooldown charge +1 per attack during combat (only highest value applied; does not stack).\nReduces damage from foe's attacks by 7 (excluding area-of-effect Specials), neutralizes effects that guarantee foe's follow-up attacks and effects that prevent unit's follow-up attacks, and foe cannot counterattack during combat.\nUnit can use the following Style:\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014 Future's Light Style \u2014\u2014\u2014\u2014\u2014\u2014\u2014\nUnit can attack foes within 6 spaces of unit and 3 rows or 3 columns centered on unit regardless of unit's range. (Damage dealt by unit's attacks and damage from foe's attacks during that combat are reduced to 0, and foes' Savior effects will not trigger (Røkkr take at least 1 damage).)\nInflicts\u3010Gravity\u3011,\u3010Time's Grip\u3011, and \"after start-of-turn skills trigger, action ends immediately\" on foe through their next action (for foes who have not yet taken an action in Summoner Duels, instead of inflicting this effect, ends their action immediately) and grants another action to unit after combat.\nUnit cannot move or attack structures, after-combat movement effects do not occur, unit's area-of-effect Specials cannot be triggered, and remaining movement granted from Canto is treated as 0. Unit suffers a counterattack if any of the following conditions are met: foe is armored with Range = 2, foe can counterattack regardless of unit's range, or foe's Range is the same as the distance between unit and foe. Skill effect's Range is treated as 2. Once used, this Style cannot be used for two turns.\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014",
+        "stats": {
+          "sp": "300"
+        },
+        "exclusive": true,
+        "slot": "Passive A",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Future's Light": {
+        "alvig": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2834,
+    "HARD_ALT_NAME": [
+      "Future's Light"
+    ],
+    "ALT_NAME": [
+      "Futures Light"
+    ],
+    "slot": "Passive A",
+    "wpn": false
+  },
+  "spdresunion": {
+    "name": "Spd Res Union",
+    "skill": [
+      {
+        "name": "Spd/Res Union",
+        "stats": {
+          "sp": "400"
+        },
+        "required": [
+          "Spd Feint 3",
+          "Res Feint 3"
+        ],
+        "slot": "Passive B",
+        "exclusive": false,
+        "restriction_weapon": [
+          "**Cannot** be used by: ",
+          [
+            "Colorless_Staff"
+          ]
+        ],
+        "restriction_movement": false,
+        "description": "At start of player phase or enemy phase, grants\u3010Union\u3011to unit for 1 turn.\nFor unit and allies on the map with the \u3010Union\u3011effect active, deals +X damage (excluding area-of-effect Specials; X = number of allies on the map with the\u3010Union\u3011effect active, including unit, \u00d7 3; max 12), neutralizes effects that inflict \"Special cooldown charge -X\" on unit or ally, and reduces the percentage of foe's non-Special \"reduce damage by X%\" skills by 50% during combat (excluding area-of-effect Specials).\nInflicts Spd/Res-4 on foe, unit deals +10 damage (excluding area-of-effect Specials), and reduces damage from foe's attacks by 10 during combat (excluding area-of-effect Specials)."
+      }
+    ],
+    "reference": {
+      "Spd/Res Union": {
+        "alvig": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2835,
+    "HARD_ALT_NAME": [
+      "Spd/Res Union"
+    ],
+    "ALT_NAME": [
+      "S/R Union",
+      "Speed/Resistance Union"
+    ],
+    "slot": "Passive B",
+    "wpn": false
+  },
+  "favorecho": {
+    "name": "Favor Echo",
+    "skill": [
+      {
+        "name": "Favor Echo",
+        "stats": {
+          "sp": "0"
+        },
+        "slot": "Passive X",
+        "exclusive": false,
+        "restriction_weapon": [
+          "**Cannot** be used by: ",
+          [
+            "Colorless_Staff"
+          ]
+        ],
+        "restriction_movement": false,
+        "description": "If a Rally or movement Assist skill is used by unit or targets unit, grants\u3010Empathy\u3011and \"reduces the percentage of foe's non-Special 'reduce damage by X%' skills by 50% during combat (excluding area-of-effect Specials)\" to unit and target ally or unit and targeting ally for 1 turn, and grants Special cooldown-1 to unit and target ally or unit and targeting ally once per turn.\nAllies on the map with\u3010Empathy\u3011active deal +5 damage during combat (excluding area-of-effect Specials).\nIf\u3010Empathy\u3011is active on unit or ally on the map, unit deals +10 damage during combat (excluding area-of-effect Specials)."
+      }
+    ],
+    "reference": {
+      "Favor Echo": {
+        "alvig": "5"
+      }
+    },
+    "icon": 2836,
+    "HARD_ALT_NAME": [
+      "Favor Echo"
+    ],
+    "ALT_NAME": [],
+    "slot": "Passive X",
     "wpn": false
   }
 }

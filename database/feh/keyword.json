@@ -26,6 +26,7 @@
             "assist": [],
             "special": [],
             "A": [
+                "Future's Light",
                 "Gray Illusion",
                 "Slate Illusion"
             ],
@@ -155,7 +156,9 @@
                 ]
             },
             "Breath": [],
-            "Beast": []
+            "Beast": [
+                "Black Eagle Claw"
+            ]
         },
         "reference_skill": {
             "assist": [
@@ -302,6 +305,7 @@
             },
             "Breath": [],
             "Beast": [
+                "Black Eagle Claw",
                 "Fiery Fang"
             ]
         },
@@ -567,6 +571,7 @@
                 "Zephyr Breath"
             ],
             "Beast": [
+                "Black Eagle Claw",
                 "Chiseled Antler",
                 "Fiery Fang"
             ]
@@ -648,6 +653,7 @@
                 "Truly Yours"
             ],
             "X": [
+                "Favor Echo",
                 "Lull Echo",
                 "Sly Echo"
             ],
@@ -840,7 +846,9 @@
                 "Crusader's Heir"
             ],
             "A": [
-                "Pure Obsession"
+                "Pure Obsession",
+                "Vengeful Desire",
+                "World-Changer"
             ],
             "B": [],
             "C": [
@@ -1646,6 +1654,8 @@
                 "Silent Power"
             ],
             "Beast": [
+                "Black Eagle Claw",
+                "Blue Lion Fang",
                 "Brightmare Horn",
                 "Chiseled Antler",
                 "Guardian's Talon",
@@ -2483,6 +2493,7 @@
             },
             "Breath": [],
             "Beast": [
+                "Black Eagle Claw",
                 "Fiery Fang"
             ]
         },
@@ -2543,6 +2554,7 @@
             },
             "Breath": [],
             "Beast": [
+                "Blue Lion Fang",
                 "Winds of Duality"
             ]
         },
@@ -3654,7 +3666,9 @@
                 "Just like Mother",
                 "Truly Yours"
             ],
-            "X": [],
+            "X": [
+                "Favor Echo"
+            ],
             "S": [],
             "captain": []
         },
@@ -4365,6 +4379,7 @@
                 "Frostbite Breath"
             ],
             "Beast": [
+                "Blue Lion Fang",
                 "Sky-Pirate Claw"
             ]
         },
@@ -4460,7 +4475,10 @@
                 "Colorless_Tome": []
             },
             "Breath": [],
-            "Beast": []
+            "Beast": [
+                "Black Eagle Claw",
+                "Blue Lion Fang"
+            ]
         },
         "reference_skill": {
             "assist": [],
@@ -4589,6 +4607,7 @@
                 "Time Is Light"
             ],
             "A": [
+                "Future's Light",
                 "Slate Illusion"
             ],
             "B": [
@@ -4945,7 +4964,9 @@
                 "Connected World",
                 "Order's Restraint+"
             ],
-            "X": [],
+            "X": [
+                "Favor Echo"
+            ],
             "S": [],
             "captain": []
         },
@@ -5323,7 +5344,24 @@
         "description": "Unit can move through spaces that are normally impassable by unit and passable by flying units, as long as those spaces are not contiguous.",
         "color": "Colorless",
         "icon": false,
-        "reference_weapon": false,
+        "reference_weapon": {
+            "Sword": [],
+            "Lance": [],
+            "Axe": [],
+            "Staff": [],
+            "Bow": [],
+            "Dagger": [],
+            "Tome": {
+                "Red_Tome": [],
+                "Blue_Tome": [],
+                "Green_Tome": [],
+                "Colorless_Tome": []
+            },
+            "Breath": [],
+            "Beast": [
+                "Black Eagle Claw"
+            ]
+        },
         "reference_skill": {
             "assist": [],
             "special": [],
@@ -5588,7 +5626,8 @@
             "special": [],
             "A": [
                 "Silver Maiden",
-                "Swift Slice II"
+                "Swift Slice II",
+                "Vengeful Desire"
             ],
             "B": [
                 "Called to Serve"
@@ -6426,7 +6465,10 @@
                 "Faithful Breath",
                 "Lilac-Jade Breath"
             ],
-            "Beast": []
+            "Beast": [
+                "Black Eagle Claw",
+                "Blue Lion Fang"
+            ]
         },
         "reference_skill": {
             "assist": [
@@ -6490,6 +6532,7 @@
                 "Truly Yours"
             ],
             "X": [
+                "Favor Echo",
                 "Sly Echo"
             ],
             "S": [],
@@ -6788,6 +6831,7 @@
             },
             "Breath": [],
             "Beast": [
+                "Blue Lion Fang",
                 "Guardian's Talon",
                 "Winds of Duality"
             ]
@@ -8158,6 +8202,7 @@
             },
             "Breath": [],
             "Beast": [
+                "Blue Lion Fang",
                 "Winds of Duality"
             ]
         },
@@ -8439,7 +8484,9 @@
             ],
             "A": [
                 "Blessed Bow",
-                "Reject Tyranny"
+                "Reject Tyranny",
+                "Vengeful Desire",
+                "World-Changer"
             ],
             "B": [
                 "Distant Breath"
@@ -8458,7 +8505,7 @@
     },
     "timedilation": {
         "name": "Time Dilation",
-        "description": "Grants Atk/Spd/Def/Res+5 to unit and unit deals +10 damage during combat (excluding area-of-effect Specials), and if unit initiated combat, enables【Cadenza】against any foe within X spaces of unit after combat (excluding after\u3010Cadenza\u3011; X = unit's attack range +1; \u3010Cadenza\u3011can only be enabled by this effect once per turn for the entire map).",
+        "description": "Grants Atk/Spd/Def/Res+5 to unit and unit deals +10 damage during combat (excluding area-of-effect Specials), and if unit initiated combat, enables\u3010Cadenza\u3011against any foe within X spaces of unit after combat (excluding after\u3010Cadenza\u3011; X = unit's attack range +1; \u3010Cadenza\u3011can only be enabled by this effect once per turn for the entire map).",
         "color": "Colorless",
         "icon": "timedilation",
         "reference_weapon": {
@@ -8560,7 +8607,9 @@
         "reference_skill": {
             "assist": [],
             "special": [],
-            "A": [],
+            "A": [
+                "Future's Light"
+            ],
             "B": [],
             "C": [
                 "Future-Focused+",
@@ -8857,7 +8906,8 @@
                 "Sei\u00f0r Cannon"
             ],
             "A": [
-                "Silver Maiden"
+                "Silver Maiden",
+                "Vengeful Desire"
             ],
             "B": [],
             "C": [
@@ -8957,6 +9007,7 @@
             "A": [],
             "B": [
                 "Spd/Def Union",
+                "Spd/Res Union",
                 "Blue Lion Reign"
             ],
             "C": [],

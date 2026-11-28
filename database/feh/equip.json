@@ -50820,5 +50820,26 @@
       "atk": 14
     },
     "refine": false
+  },
+  "alvig": {
+    "name": "Alv\u00edg",
+    "bonus": {
+      "atk": 14
+    },
+    "refine": false
+  },
+  "bluelionfang": {
+    "name": "Blue Lion Fang",
+    "bonus": {
+      "atk": 14
+    },
+    "refine": false
+  },
+  "blackeagleclaw": {
+    "name": "Black Eagle Claw",
+    "bonus": {
+      "atk": 14
+    },
+    "refine": false
   }
 }

@@ -240,7 +240,7 @@ async def calendar(ctx):
 async def legendary(ctx):
     embed = maji.Embed()
     
-    embed.attach("image", "https://i.redd.it/yr7t91mujy1i1.png")
+    embed.attach("image", "https://i.redd.it/qchv7kyr154i1.png")
     
     await embed.send(ctx)
 
@@ -248,7 +248,7 @@ async def legendary(ctx):
 async def mythic(ctx):
     embed = maji.Embed()
     
-    embed.attach("image", "https://i.redd.it/yr7t91mujy1i1.png")
+    embed.attach("image", "https://i.redd.it/qchv7kyr154i1.png")
     
     await embed.send(ctx)
 
@@ -256,7 +256,7 @@ async def mythic(ctx):
 async def mythic(ctx):
     embed = maji.Embed()
     
-    embed.attach("image", "https://i.redd.it/yr7t91mujy1i1.png")
+    embed.attach("image", "https://i.redd.it/qchv7kyr154i1.png")
     
     await embed.send(ctx)
 
@@ -264,7 +264,7 @@ async def mythic(ctx):
 async def remix(ctx):
     embed = maji.Embed()
     
-    embed.attach("image", "https://i.redd.it/xiopz6mujy1i1.png")
+    embed.attach("image", "https://i.redd.it/lzcy4myr154i1.png")
     
     await embed.send(ctx)
 
@@ -272,7 +272,7 @@ async def remix(ctx):
 async def remix(ctx):
     embed = maji.Embed()
     
-    embed.attach("image", "https://i.redd.it/7dxkc2nujy1i1.png")
+    embed.attach("image", "https://i.redd.it/zdxmkmyr154i1.png")
     
     await embed.send(ctx)
 
