@@ -14817,7 +14817,12 @@
       "Lif: Deadly Miracle",
       "Chosen Lif",
       "C Lif",
-      "lif3"
+      "lif3",
+      "Closing Miracle",
+      "Veronica: Closing Miracle",
+      "Chosen Veronica",
+      "C Veronica",
+      "veronica7"
     ],
     "HARD_ALT_NAME": [
       "lucy3",
@@ -15162,7 +15167,12 @@
       "Lif: Deadly Miracle",
       "Chosen Lif",
       "C Lif",
-      "lif3"
+      "lif3",
+      "Closing Miracle",
+      "Veronica: Closing Miracle",
+      "Chosen Veronica",
+      "C Veronica",
+      "veronica7"
     ],
     "heroes": {
       "alfonse": "<:Red_Sword:1317239717707911188>Alfonse",
@@ -15202,7 +15212,8 @@
       "sharena5": "<:Blue_Lance:1317239378208096338>Entwined Sharena",
       "thrasir": "<:Green_Tome:1317239575352971396>Thrasir",
       "veronica": "<:Colorless_Staff:1317239426866483261>Brave Veronica",
-      "veronica5": "<:Red_Tome:1317239730714316800>Legendary Veronica"
+      "veronica5": "<:Red_Tome:1317239730714316800>Legendary Veronica",
+      "veronica7": "<:Blue_Tome:1317239386491977749>Chosen Veronica"
     },
     "name": "Kozaki Yusuke (\u30b3\u30b6\u30ad\u30e6\u30fc\u30b9\u30b1)"
   },
@@ -16968,7 +16979,15 @@
       "CYL Baldr",
       "B Baldr",
       "Choose Your Legends Baldr",
-      "baldr2"
+      "baldr2",
+      "Bluest of Roses",
+      "Olympia: Bluest of Roses",
+      "Attuned Olympia",
+      "A Olympia",
+      "Normal Olympia",
+      "Base Olympia",
+      "Regular Olympia",
+      "olympia"
     ],
     "HARD_ALT_NAME": [
       "Timerra: Trick or Meat",
@@ -16993,11 +17012,20 @@
       "CYL Baldr",
       "B Baldr",
       "Choose Your Legends Baldr",
-      "baldr2"
+      "baldr2",
+      "Bluest of Roses",
+      "Olympia: Bluest of Roses",
+      "Attuned Olympia",
+      "A Olympia",
+      "Normal Olympia",
+      "Base Olympia",
+      "Regular Olympia",
+      "olympia"
     ],
     "heroes": {
       "baldr2": "<:Blue_Bow:1317239347577356328>Brave Baldr",
       "fogado": "<:Green_Bow:1317239539936268340>Fogado",
+      "olympia": "<:Colorless_Tome:1317239438602145842>Attuned Olympia",
       "sorenR": "<:Green_Tome:1317239575352971396>Soren (Resplendent)",
       "timerra2": "<:Blue_Lance:1317239378208096338>Halloween Timerra"
     },
@@ -24647,6 +24675,7 @@
   "sotaro": {
     "heroes": {
       "basilio": "<:Green_Axe:1317239517136031897>Basilio",
+      "buccar": "<:Green_Axe:1317239517136031897>Buccar",
       "dedue3": "<:Blue_Beast:1317239339452731402>Rearmed Dedue",
       "hawkeye2": "<:Blue_Lance:1317239378208096338>Nabata Hawkeye",
       "mycen": "<:Blue_Lance:1317239378208096338>Mycen",
@@ -24716,7 +24745,13 @@
       "Arm Vanitas",
       "Base Vanitas",
       "Normal Vanitas",
-      "vanitas"
+      "vanitas",
+      "Demon Bear",
+      "Buccar: Demon Bear",
+      "Normal Buccar",
+      "Base Buccar",
+      "Regular Buccar",
+      "buccar"
     ],
     "HARD_ALT_NAME": [
       "Surtr: Pirate of Red Sky",
@@ -24778,7 +24813,13 @@
       "Arm Vanitas",
       "Base Vanitas",
       "Normal Vanitas",
-      "vanitas"
+      "vanitas",
+      "Demon Bear",
+      "Buccar: Demon Bear",
+      "Normal Buccar",
+      "Base Buccar",
+      "Regular Buccar",
+      "buccar"
     ]
   },
   "sudaayaka": {
@@ -31359,6 +31400,7 @@
   "takubon": {
     "heroes": {
       "lumera3": "<:Red_Breath:1317239692189630504>Rearmed Lumera",
+      "marianne2R": "<:Colorless_Tome:1317239438602145842>Brave Marianne (Resplendent)",
       "fshez4": "<:Green_Dagger:1317239563697127456>Winter Shez"
     },
     "name": "TAKUBON",
@@ -31385,7 +31427,11 @@
       "Christmas F Shez",
       "Winter Shez F",
       "Christmas Shez F",
-      "shez7"
+      "shez7",
+      "Resplendent Brave Marianne",
+      "Resp Brave Marianne",
+      "R Brave Marianne",
+      "Brave Marianne (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "Corrupted Dragon",
@@ -31409,7 +31455,11 @@
       "Christmas F Shez",
       "Winter Shez F",
       "Christmas Shez F",
-      "shez7"
+      "shez7",
+      "Resplendent Brave Marianne",
+      "Resp Brave Marianne",
+      "R Brave Marianne",
+      "Brave Marianne (Resplendent)"
     ]
   },
   "shibayamawankuro": {
@@ -31463,6 +31513,7 @@
     "heroes": {
       "canis": "<:Red_Tome:1317239730714316800>Rearmed Canis",
       "embla2": "<:Colorless_Beast:1317239395534901248>Bridal Embla",
+      "mu": "<:Green_Axe:1317239517136031897>Mu",
       "vaida": "<:Blue_Lance:1317239378208096338>Vaida"
     },
     "name": "\u2200ir",
@@ -31490,7 +31541,13 @@
       "Arm Canis",
       "Fallen Canis",
       "F Canis",
-      "canis"
+      "canis",
+      "Young Seeker",
+      "Mu: Young Seeker",
+      "Normal Mu",
+      "Base Mu",
+      "Regular Mu",
+      "mu"
     ],
     "HARD_ALT_NAME": [
       "Closed-Off Bride",
@@ -31516,7 +31573,13 @@
       "Arm Canis",
       "Fallen Canis",
       "F Canis",
-      "canis"
+      "canis",
+      "Young Seeker",
+      "Mu: Young Seeker",
+      "Normal Mu",
+      "Base Mu",
+      "Regular Mu",
+      "mu"
     ]
   },
   "namakawa": {
@@ -33671,7 +33734,8 @@
   "otton": {
     "heroes": {
       "excellus": "<:Red_Tome:1317239730714316800>Excellus",
-      "hrid4": "<:Green_Axe:1317239517136031897>Ninja Hr\u00edd"
+      "hrid4": "<:Green_Axe:1317239517136031897>Ninja Hr\u00edd",
+      "sirocco": "<:Blue_Tome:1317239386491977749>Rearmed Sirocco"
     },
     "name": "otton (\u30aa\u30c3\u30c8\u30f3)",
     "ALT_NAME": [
@@ -33689,7 +33753,17 @@
       "Hrid: Frigid Ninja",
       "Ninja Hrid",
       "N Hrid",
-      "hrid4"
+      "hrid4",
+      "The Fiery Wind",
+      "Sirocco: The Fiery Wind",
+      "Rearmed Sirocco",
+      "Rearm Sirocco",
+      "R Sirocco",
+      "Arm Sirocco",
+      "Normal Sirocco",
+      "Base Sirocco",
+      "Regular Sirocco",
+      "sirocco"
     ]
   },
   "fuwaomu": {

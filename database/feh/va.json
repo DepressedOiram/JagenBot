@@ -6285,7 +6285,13 @@
       "V Vigarde",
       "vigarde2",
       "Vigarde: Warmhearted Sire",
-      "Normal Vigarde"
+      "Normal Vigarde",
+      "Demon Bear",
+      "Buccar: Demon Bear",
+      "Normal Buccar",
+      "Base Buccar",
+      "Regular Buccar",
+      "buccar"
     ],
     "HARD_ALT_NAME": [
       "Silent Emperor",
@@ -6299,9 +6305,16 @@
       "Normal Vigarde",
       "vigarde",
       "Vigarde",
-      "vigarde1"
+      "vigarde1",
+      "Demon Bear",
+      "Buccar: Demon Bear",
+      "Normal Buccar",
+      "Base Buccar",
+      "Regular Buccar",
+      "buccar"
     ],
     "heroes": {
+      "buccar": "<:Green_Axe:1317239517136031897>Buccar",
       "vigarde": "<:Blue_Lance:1317239378208096338>Vigarde",
       "vigarde2": "<:Green_Axe:1317239517136031897>Valentines Vigarde"
     },
@@ -8307,7 +8320,17 @@
       "Base Gale",
       "Normal Gale",
       "Base Gayle",
-      "Normal Gayle"
+      "Normal Gayle",
+      "The Fiery Wind",
+      "Sirocco: The Fiery Wind",
+      "Rearmed Sirocco",
+      "Rearm Sirocco",
+      "R Sirocco",
+      "Arm Sirocco",
+      "Normal Sirocco",
+      "Base Sirocco",
+      "Regular Sirocco",
+      "sirocco"
     ],
     "HARD_ALT_NAME": [
       "galle",
@@ -8323,10 +8346,21 @@
       "Base Gale",
       "Normal Gale",
       "Base Gayle",
-      "Normal Gayle"
+      "Normal Gayle",
+      "The Fiery Wind",
+      "Sirocco: The Fiery Wind",
+      "Rearmed Sirocco",
+      "Rearm Sirocco",
+      "R Sirocco",
+      "Arm Sirocco",
+      "Normal Sirocco",
+      "Base Sirocco",
+      "Regular Sirocco",
+      "sirocco"
     ],
     "heroes": {
-      "galle": "<:Blue_Lance:1317239378208096338>Galle"
+      "galle": "<:Blue_Lance:1317239378208096338>Galle",
+      "sirocco": "<:Blue_Tome:1317239386491977749>Rearmed Sirocco"
     },
     "name": "Daman Mills"
   },
@@ -21929,7 +21963,15 @@
       "New years Heidrun",
       "Kimono Heidrun",
       "Duo Heidrun",
-      "Duo Hei\u00f0r\u00fan"
+      "Duo Hei\u00f0r\u00fan",
+      "Bluest of Roses",
+      "Olympia: Bluest of Roses",
+      "Attuned Olympia",
+      "A Olympia",
+      "Normal Olympia",
+      "Base Olympia",
+      "Regular Olympia",
+      "olympia"
     ],
     "HARD_ALT_NAME": [
       "ratatouille",
@@ -21959,11 +22001,20 @@
       "New years Heidrun",
       "Kimono Heidrun",
       "Duo Heidrun",
-      "Duo Hei\u00f0r\u00fan"
+      "Duo Hei\u00f0r\u00fan",
+      "Bluest of Roses",
+      "Olympia: Bluest of Roses",
+      "Attuned Olympia",
+      "A Olympia",
+      "Normal Olympia",
+      "Base Olympia",
+      "Regular Olympia",
+      "olympia"
     ],
     "heroes": {
       "heidrun2": "<:Colorless_Tome:1317239438602145842>New Year Hei\u00f0r\u00fan",
       "lara": "<:Red_Dagger:1317239717707911188>Lara",
+      "olympia": "<:Colorless_Tome:1317239438602145842>Attuned Olympia",
       "ratatoskr": "<:Blue_Beast:1317239339452731402>Ratatoskr"
     },
     "name": "Madeline Dorroh"
@@ -33525,7 +33576,12 @@
       "Sacaen Lyn",
       "S Lyn 3",
       "Sa Lyn",
-      "lyn12"
+      "lyn12",
+      "Closing Miracle",
+      "Veronica: Closing Miracle",
+      "Chosen Veronica",
+      "C Veronica",
+      "veronica7"
     ],
     "HARD_ALT_NAME": [
       "Bride of the Plains",
@@ -33962,7 +34018,12 @@
       "Sacaen Lyn",
       "S Lyn 3",
       "Sa Lyn",
-      "lyn12"
+      "lyn12",
+      "Closing Miracle",
+      "Veronica: Closing Miracle",
+      "Chosen Veronica",
+      "C Veronica",
+      "veronica7"
     ],
     "heroes": {
       "bramimond": "<:Colorless_Tome:1317239438602145842>Bramimond",
@@ -33997,7 +34058,8 @@
       "veronica3": "<:Green_Axe:1317239517136031897>Pirate Veronica",
       "veronica4": "<:Blue_Tome:1317239386491977749>Valentines Veronica",
       "veronica5": "<:Red_Tome:1317239730714316800>Legendary Veronica",
-      "veronica6": "<:Colorless_Tome:1317239438602145842>Maid Veronica"
+      "veronica6": "<:Colorless_Tome:1317239438602145842>Maid Veronica",
+      "veronica7": "<:Blue_Tome:1317239386491977749>Chosen Veronica"
     },
     "name": "Wendee Lee"
   },
@@ -34228,7 +34290,11 @@
       "W Eir",
       "Bride Eir",
       "Bridal Eir",
-      "eir4"
+      "eir4",
+      "Resplendent Brave Marianne",
+      "Resp Brave Marianne",
+      "R Brave Marianne",
+      "Brave Marianne (Resplendent)"
     ],
     "HARD_ALT_NAME": [
       "eir",
@@ -34307,7 +34373,11 @@
       "W Eir",
       "Bride Eir",
       "Bridal Eir",
-      "eir4"
+      "eir4",
+      "Resplendent Brave Marianne",
+      "Resp Brave Marianne",
+      "R Brave Marianne",
+      "Brave Marianne (Resplendent)"
     ],
     "heroes": {
       "eir": "<:Colorless_Dagger:1317239418943438869>Eir",
@@ -34317,6 +34387,7 @@
       "hilda3": "<:Colorless_Staff:1317239426866483261>Summer Fodlan Hilda",
       "marianne": "<:Blue_Tome:1317239386491977749>Marianne",
       "marianne2": "<:Colorless_Tome:1317239438602145842>Brave Marianne",
+      "marianne2R": "<:Colorless_Tome:1317239438602145842>Brave Marianne (Resplendent)",
       "marianne3": "<:Red_Tome:1317239730714316800>Rearmed Marianne",
       "ymir2": "<:Colorless_Tome:1317239438602145842>Summer Ymir"
     },
@@ -37717,6 +37788,28 @@
       "Regular Alvig",
       "Alvig: Past Trekker",
       "alvig"
+    ]
+  },
+  "asantemango": {
+    "heroes": {
+      "mu": "<:Green_Axe:1317239517136031897>Mu"
+    },
+    "name": "Asante Mango",
+    "ALT_NAME": [
+      "Young Seeker",
+      "Mu: Young Seeker",
+      "Normal Mu",
+      "Base Mu",
+      "Regular Mu",
+      "mu"
+    ],
+    "HARD_ALT_NAME": [
+      "Young Seeker",
+      "Mu: Young Seeker",
+      "Normal Mu",
+      "Base Mu",
+      "Regular Mu",
+      "mu"
     ]
   }
 }

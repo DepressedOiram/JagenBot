@@ -96,7 +96,7 @@
   },
   "cancel": {
     "name": "Cancel",
-    "desc": "(Skill)% chance to block all damage done to the user.",
+    "desc": "If unit initiates combat, (Skill)% chance to nullify any further attacks from foe for the rest of combat.",
     "cost": 10,
     "emoji":"<:fe10_cancel:1317297671475691561>",
     "reference": {

@@ -29175,9 +29175,52 @@
     "refine": false
   },
   "raydreamhorn": {
-    "name": "Raydream Horn",
+    "name": "Raydream Horn (Unrefined)",
     "bonus": {
       "atk": 17
+    },
+    "refine": "Raydream Horn"
+  },
+  "raydreamhorneff": {
+    "name": "Raydream Horn (Eff)",
+    "bonus": {
+      "hp": 3,
+      "atk": 17
+    },
+    "refine": false
+  },
+  "raydreamhornatk": {
+    "name": "Raydream Horn (Atk)",
+    "bonus": {
+      "atk": 19,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "raydreamhornspd": {
+    "name": "Raydream Horn (Spd)",
+    "bonus": {
+      "atk": 17,
+      "spd": 3,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "raydreamhorndef": {
+    "name": "Raydream Horn (Def)",
+    "bonus": {
+      "atk": 17,
+      "def": 4,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "raydreamhornres": {
+    "name": "Raydream Horn (Res)",
+    "bonus": {
+      "atk": 17,
+      "res": 4,
+      "hp": 5
     },
     "refine": false
   },
@@ -33229,9 +33272,51 @@
     "refine": false
   },
   "diplomacystaff": {
-    "name": "Diplomacy Staff",
+    "name": "Diplomacy Staff (Unrefined)",
     "bonus": {
       "atk": 14
+    },
+    "refine": "Diplomacy Staff"
+  },
+  "diplomacystaffeff": {
+    "name": "Diplomacy Staff (Eff)",
+    "bonus": {
+      "atk": 14
+    },
+    "refine": false
+  },
+  "diplomacystaffatk": {
+    "name": "Diplomacy Staff (Atk)",
+    "bonus": {
+      "hp": 2,
+      "atk": 15
+    },
+    "refine": false
+  },
+  "diplomacystaffspd": {
+    "name": "Diplomacy Staff (Spd)",
+    "bonus": {
+      "hp": 2,
+      "atk": 14,
+      "spd": 2
+    },
+    "refine": false
+  },
+  "diplomacystaffdef": {
+    "name": "Diplomacy Staff (Def)",
+    "bonus": {
+      "hp": 2,
+      "atk": 14,
+      "def": 3
+    },
+    "refine": false
+  },
+  "diplomacystaffres": {
+    "name": "Diplomacy Staff (Res)",
+    "bonus": {
+      "hp": 2,
+      "atk": 14,
+      "res": 3
     },
     "refine": false
   },
@@ -33461,9 +33546,51 @@
     "refine": false
   },
   "thundersmjolnir": {
-    "name": "Thunder's Mj\u00f6lnir",
+    "name": "Thunder's Mj\u00f6lnir (Unrefined)",
     "bonus": {
       "atk": 14
+    },
+    "refine": "Thunder's Mj\u00f6lnir"
+  },
+  "thundersmjolnireff": {
+    "name": "Thunder's Mj\u00f6lnir (Eff)",
+    "bonus": {
+      "atk": 14
+    },
+    "refine": false
+  },
+  "thundersmjolniratk": {
+    "name": "Thunder's Mj\u00f6lnir (Atk)",
+    "bonus": {
+      "hp": 2,
+      "atk": 15
+    },
+    "refine": false
+  },
+  "thundersmjolnirspd": {
+    "name": "Thunder's Mj\u00f6lnir (Spd)",
+    "bonus": {
+      "hp": 2,
+      "atk": 14,
+      "spd": 2
+    },
+    "refine": false
+  },
+  "thundersmjolnirdef": {
+    "name": "Thunder's Mj\u00f6lnir (Def)",
+    "bonus": {
+      "hp": 2,
+      "atk": 14,
+      "def": 3
+    },
+    "refine": false
+  },
+  "thundersmjolnirres": {
+    "name": "Thunder's Mj\u00f6lnir (Res)",
+    "bonus": {
+      "hp": 2,
+      "atk": 14,
+      "res": 3
     },
     "refine": false
   },
@@ -33659,9 +33786,52 @@
     "refine": false
   },
   "headsmanglitnir": {
-    "name": "Headsman Glitnir",
+    "name": "Headsman Glitnir (Unrefined)",
     "bonus": {
       "atk": 16
+    },
+    "refine": "Headsman Glitnir"
+  },
+  "headsmanglitnireff": {
+    "name": "Headsman Glitnir (Eff)",
+    "bonus": {
+      "hp": 3,
+      "atk": 16
+    },
+    "refine": false
+  },
+  "headsmanglitniratk": {
+    "name": "Headsman Glitnir (Atk)",
+    "bonus": {
+      "atk": 18,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "headsmanglitnirspd": {
+    "name": "Headsman Glitnir (Spd)",
+    "bonus": {
+      "atk": 16,
+      "spd": 3,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "headsmanglitnirdef": {
+    "name": "Headsman Glitnir (Def)",
+    "bonus": {
+      "atk": 16,
+      "def": 4,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "headsmanglitnirres": {
+    "name": "Headsman Glitnir (Res)",
+    "bonus": {
+      "atk": 16,
+      "res": 4,
+      "hp": 5
     },
     "refine": false
   },
@@ -50837,6 +51007,133 @@
   },
   "blackeagleclaw": {
     "name": "Black Eagle Claw",
+    "bonus": {
+      "atk": 14
+    },
+    "refine": false
+  },
+  "caringlance": {
+    "name": "Caring Lance (Unrefined)",
+    "bonus": {
+      "atk": 16
+    },
+    "refine": "Caring Lance"
+  },
+  "caringlanceeff": {
+    "name": "Caring Lance (Eff)",
+    "bonus": {
+      "hp": 3,
+      "atk": 16
+    },
+    "refine": false
+  },
+  "caringlanceatk": {
+    "name": "Caring Lance (Atk)",
+    "bonus": {
+      "atk": 18,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "caringlancespd": {
+    "name": "Caring Lance (Spd)",
+    "bonus": {
+      "atk": 16,
+      "spd": 3,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "caringlancedef": {
+    "name": "Caring Lance (Def)",
+    "bonus": {
+      "atk": 16,
+      "def": 4,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "caringlanceres": {
+    "name": "Caring Lance (Res)",
+    "bonus": {
+      "atk": 16,
+      "res": 4,
+      "hp": 5
+    },
+    "refine": false
+  },
+  "chosentome": {
+    "name": "Chosen Tome",
+    "bonus": {
+      "atk": 14
+    },
+    "refine": false
+  },
+  "bluestvihuela": {
+    "name": "Bluest Vihuela",
+    "bonus": {
+      "atk": 14
+    },
+    "refine": false
+  },
+  "arcanesilverhail": {
+    "name": "Arcane Silverhail (Unrefined)",
+    "bonus": {
+      "atk": 14
+    },
+    "refine": "Arcane Silverhail"
+  },
+  "arcanesilverhailatk": {
+    "name": "Arcane Silverhail (Atk)",
+    "bonus": {
+      "hp": 2,
+      "atk": 15
+    },
+    "refine": false
+  },
+  "arcanesilverhailspd": {
+    "name": "Arcane Silverhail (Spd)",
+    "bonus": {
+      "hp": 2,
+      "atk": 14,
+      "spd": 2
+    },
+    "refine": false
+  },
+  "arcanesilverhaildef": {
+    "name": "Arcane Silverhail (Def)",
+    "bonus": {
+      "hp": 2,
+      "atk": 14,
+      "def": 3
+    },
+    "refine": false
+  },
+  "arcanesilverhailres": {
+    "name": "Arcane Silverhail (Res)",
+    "bonus": {
+      "hp": 2,
+      "atk": 14,
+      "res": 3
+    },
+    "refine": false
+  },
+  "disguiseaxe": {
+    "name": "Disguise Axe",
+    "bonus": {
+      "atk": 16
+    },
+    "refine": false
+  },
+  "veteransaxe": {
+    "name": "Veteran's Axe",
+    "bonus": {
+      "atk": 16
+    },
+    "refine": false
+  },
+  "apexmaw": {
+    "name": "Apex Maw",
     "bonus": {
       "atk": 14
     },

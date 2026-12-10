@@ -14,14 +14,30 @@ local Item = {}
 ---------------------------------------------------
 -- Inventory --
 ---------------------------------------------------
-local inventory = fe15.Character.inventory:use_as_base()
+local inventory = util.math.Inventory:new()
+
 inventory.eff_might = 3
-inventory:get_calc("hit").func = function(data, unit, item)
-if item:is_magic() then
-    return item.stats.hit
-else
-    return item.stats.hit + unit.stats.skl
-end end
+
+local function inventory_atk(data, unit, item)
+    return unit.stats.atk + item.stats.mt
+end
+
+local function inventory_as(data, unit, item)
+    return unit.stats.spd - item.stats.wt
+end
+
+local function inventory_hit(data, unit, item)
+    if item:is_magic() then
+        return item.stats.hit
+    else
+        return item.stats.hit + unit.stats.skl
+    end
+end
+
+inventory:item_calc("atk", inventory_atk)
+inventory:item_calc("as", inventory_as)
+inventory:item_calc("hit", inventory_hit)
+inventory:item_calc("crit", function(data, unit, item) return util.floor(item.stats.crit / 2) + util.floor((unit.stats.skl + unit.stats.lck) / 2) end)
 
 ---------------------------------------------------
 -- Character --

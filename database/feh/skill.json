@@ -1481,7 +1481,8 @@
         "marni": "3",
         "gromell": "3",
         "hrid4": "3",
-        "minerva4": "3"
+        "minerva4": "3",
+        "buccar": "3"
       }
     },
     "refine": {
@@ -5595,7 +5596,8 @@
         "lucia2": "3",
         "frobin9": "3",
         "janaff": "3",
-        "alvig": "3"
+        "alvig": "3",
+        "sirocco": "3"
       }
     },
     "refine": {},
@@ -6222,7 +6224,8 @@
         "anna6": "3",
         "fimbulvetr": "3",
         "dimitri9": "3",
-        "edelgard11": "3"
+        "edelgard11": "3",
+        "olympia": "3"
       }
     },
     "refine": {},
@@ -6438,7 +6441,8 @@
         "anna6": "4",
         "fimbulvetr": "4",
         "dimitri9": "4",
-        "edelgard11": "4"
+        "edelgard11": "4",
+        "olympia": "4"
       }
     },
     "refine": {},
@@ -7204,7 +7208,8 @@
         "gullveig3": "3",
         "veronica6": "3",
         "gullveig4": "3",
-        "gullveig5": "3"
+        "gullveig5": "3",
+        "veronica7": "3"
       }
     },
     "refine": {},
@@ -7252,7 +7257,8 @@
         "veronica5": "5",
         "kvasir": "4",
         "kvasir2": "4",
-        "veronica6": "4"
+        "veronica6": "4",
+        "veronica7": "4"
       }
     },
     "refine": {},
@@ -7494,7 +7500,8 @@
         "goldmary2": "3",
         "dimitri8": "3",
         "ivy5": "3",
-        "alvig": "3"
+        "alvig": "3",
+        "mu": "3"
       }
     },
     "refine": {},
@@ -7726,7 +7733,8 @@
         "goldmary2": "4",
         "dimitri8": "4",
         "ivy5": "4",
-        "alvig": "4"
+        "alvig": "4",
+        "mu": "4"
       }
     },
     "refine": {},
@@ -7917,7 +7925,8 @@
         "edelgard10": "3",
         "hector9": "3",
         "io": "3",
-        "lif4": "3"
+        "lif4": "3",
+        "buccar": "3"
       }
     },
     "refine": {},
@@ -8150,7 +8159,8 @@
         "edelgard10": "4",
         "hector9": "4",
         "io": "4",
-        "lif4": "4"
+        "lif4": "4",
+        "buccar": "4"
       }
     },
     "refine": {},
@@ -26671,7 +26681,8 @@
         "alfador": "4",
         "heimdallr2": "4",
         "veyle4": "4",
-        "rodrigue": "4"
+        "rodrigue": "4",
+        "olympia": "4"
       },
       "Atk/Res Bond 2": {},
       "Atk/Res Bond 1": {}
@@ -31753,7 +31764,8 @@
         "canis": "4",
         "mbyleth7": "4",
         "groa": "4",
-        "gullveig5": "4"
+        "gullveig5": "4",
+        "veronica7": "4"
       },
       "Atk/Spd Bond 2": {},
       "Atk/Spd Bond 1": {}
@@ -36300,7 +36312,8 @@
     "reference": {
       "Spd Feint 3": {
         "tharja3": "5",
-        "soren2": "5"
+        "soren2": "5",
+        "sirocco": "4"
       },
       "Spd Feint 2": {},
       "Spd Feint 1": {}
@@ -57637,7 +57650,9 @@
         "tharja8": "4",
         "marth9": "4",
         "takumi7": "4",
-        "feshmel": "4"
+        "feshmel": "4",
+        "olympia": "4",
+        "buccar": "5"
       },
       "Time's Pulse 2": {},
       "Time's Pulse 1": {}
@@ -58368,7 +58383,8 @@
       "Inf. Hexblade 3": {
         "xane": "4",
         "hubert": "5",
-        "marla": "4"
+        "marla": "4",
+        "sirocco": "4"
       },
       "Inf. Hexblade 2": {},
       "Inf. Hexblade 1": {}
@@ -77406,7 +77422,8 @@
         "ytiki5": "5",
         "lucia2": "5",
         "frobin9": "5",
-        "janaff": "5"
+        "janaff": "5",
+        "sirocco": "5"
       },
       "Rally Up Spd": {
         "seth2": "4"
@@ -83050,7 +83067,8 @@
         "sigurd3": "4",
         "freyja2": "5",
         "shamir3": "5",
-        "leo5": "5"
+        "leo5": "5",
+        "veronica7": "4"
       },
       "Fatal Smoke 2": {},
       "Fatal Smoke 1": {}
@@ -84718,7 +84736,8 @@
         "diamant3": "4",
         "stefan": "4",
         "ike9": "4",
-        "falear5": "4"
+        "falear5": "4",
+        "mu": "4"
       },
       "Even Tempest 2": {},
       "Even Tempest 1": {}
@@ -85152,7 +85171,8 @@
         "falear5": "4",
         "dietrich": "4",
         "falear2": "4",
-        "kurt": "4"
+        "kurt": "4",
+        "mu": "4"
       },
       "Atk/Spd Ideal 2": {},
       "Atk/Spd Ideal 1": {}
@@ -89717,8 +89737,13 @@
         "freyr2": "5"
       }
     },
-    "refine": {},
-    "icon": false,
+    "refine": {
+      "special": [
+        "Grants Atk+11 to unit, inflicts Atk-11 on foe, unit deals +25 damage (excluding area-of-effect Specials), and grants Special cooldown count-2 to unit before foe's first attack during combat."
+      ],
+      "description": "Grants Atk+3.\nEnables\u3010Canto (Dist. +1; Max \uff14)\u3011.\nEffect:\u3010Beast (Cavalry 2)\u3011\nAt start of player phase or enemy phase, grants \u3010Drain Cancel\u3011,\u3010Bulwark\u3011, and \u3010Resonance: Shields\u3011to unit and allies within 2 spaces of unit for 1 turn, and neutralizes any Penalty that takes effect on unit or those allies at this time.\nGrants Atk+6 to unit, inflicts Atk-6 on foe, unit makes a guaranteed follow-up attack, reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), and reduces damage from foe's Specials by an additional 15 during combat (excluding area-of-effect Specials)."
+    },
+    "icon": 2837,
     "HARD_ALT_NAME": [
       "freyr2",
       "Freyr: Estival Dreams",
@@ -100612,8 +100637,13 @@
         "august": "5"
       }
     },
-    "refine": {},
-    "icon": false,
+    "refine": {
+      "special": [
+        "For foes on the map whose Res < unit's Res at start of combat, inflicts Atk/Def/Res-X (X = number of types of Bonus effects, excluding stat bonuses, and Penalty effects, excluding stat penalties, active on player team and enemy team; max 7) and reduces the percentage of foe's non-Special \"reduce damage by X%\" skills by 50% during combat (excluding area-of-effect Specials), and those foes cannot recover HP during or after combat (when an effect such as \u3010Feud\u3011is triggered for allies, excluding unit, that effect will also neutralize this skill's \"cannot recover HP after combat\" effect on their foes).\nGrants Atk/Spd/Def/Res+10 to unit and unit deals +25 damage during combat (excluding area-of-effect Specials)."
+      ],
+      "description": "Calculates damage from staff like other weapons.\nAt start of turn, grants Special cooldown count-2 to unit and certain target ally.\nFor unit and certain target ally, at start of player phase or enemy phase, grants Atk/Def/Res+6,\u3010Rally Spectrum\u3011, and \"unit makes a guaranteed follow-up attack during combat\" for 1 turn, and also, if at least one ally has been defeated, grants\u3010Vantage\u3011,\u3010Union\u3011, and \"foe cannot make a follow-up attack\" for 1 turn.\n(If support partner is on player team, targets any support partner; otherwise, targets ally with the highest Def at start of battle, excluding unit.)\nGrants Atk/Spd/Def/Res+5 to unit, reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), and grants Special cooldown count-1 to unit before unit's first attack during combat."
+    },
+    "icon": 2840,
     "HARD_ALT_NAME": [
       "august",
       "August: Astute Tactician",
@@ -101372,8 +101402,13 @@
         "ishtar3": "5"
       }
     },
-    "refine": {},
-    "icon": false,
+    "refine": {
+      "special": [
+        "For unit and allies within 3 rows or 3 columns centered on unit, grants Atk/Spd/Def/Res+X (for unit, X = 10; for allies, X = 5) and decreases Spd difference necessary to make a follow-up attack by 10 during combat, and also, if unit or ally initiates combat, unit or ally can make a follow-up attack before foe's next attack.\nReduces damage from foe's attacks by 15 during combat (excluding area-of-effect Specials)."
+      ],
+      "description": "Accelerates Special trigger (cooldown count-1).\nGrants Atk/Spd+6 and Def/Res+5 to unit, unit deals +25 damage (excluding area-of-effect Specials), and neutralizes effects that grant \"Special cooldown charge +X\" to foe or inflict \"Special cooldown charge -X\" on unit during combat. If unit's Spd \u2265 foe's Spd-7, unit attacks twice during combat."
+    },
+    "icon": 2838,
     "HARD_ALT_NAME": [
       "ishtar3",
       "Ishtar: Echoing Thunder",
@@ -101999,8 +102034,13 @@
         "gustav2": "5"
       }
     },
-    "refine": {},
-    "icon": false,
+    "refine": {
+      "special": [
+        "At start of player phase or enemy phase, grants Atk/Def+6,\u3010Truly Incited\u3011, and \"neutralizes foe's bonuses during combat\" to unit and allies within 2 spaces of unit for 1 turn.\nInflicts Atk/Spd/Def-5 on foe, unit deals +25 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), and reduces damage from foe's Specials by an additional 15 during combat (excluding area-of-effect Specials)."
+      ],
+      "description": "Accelerates Special trigger (cooldown count-1).\nInflicts Atk/Spd/Def-10 on foe, grants Special cooldown charge +1 to unit per attack and inflicts Special cooldown charge -1 on foe per attack (only highest value applied; does not stack), and unit makes a guaranteed follow-up attack during combat. If foe can counter, if foe initiates combat, or if unit's Def > foe's Def, triggers\u3010Potent Follow X%\u3011during combat (if unit cannot perform follow-up and attack twice, X = 100; otherwise, X = 50)."
+    },
+    "icon": 2839,
     "HARD_ALT_NAME": [
       "gustav2",
       "Gustav: Sovereign Slain",
@@ -110446,18 +110486,7 @@
     },
     "icon": false,
     "HARD_ALT_NAME": [
-      "vulturelance+",
-      "matthis",
-      "Matthis: Brother to Lena",
-      "Brother to Lena",
-      "Base Matthis",
-      "Normal Matthis",
-      "Base Machis",
-      "Normal Machis",
-      "matthis1",
-      "machis1",
-      "Matthis",
-      "Machis"
+      "vulturelance+"
     ],
     "ALT_NAME": [],
     "slot": "Weapon",
@@ -125497,7 +125526,8 @@
       "Atk/Def Prime 2": {},
       "Atk/Def Prime 3": {
         "marni": "5",
-        "edelgard9": "4"
+        "edelgard9": "4",
+        "buccar": "4"
       },
       "Atk/Def Prime 4": {
         "edelgard6": "5"
@@ -129519,7 +129549,8 @@
         "baldr4": "4",
         "tsubasa2": "4",
         "rodrigue": "5",
-        "gullveig5": "4"
+        "gullveig5": "4",
+        "veronica7": "4"
       },
       "Magic Gambit 4": {
         "mrobin8": "5"
@@ -151651,7 +151682,8 @@
         "sharena6": "5",
         "cai": "5",
         "goldmary2": "5",
-        "dimitri8": "5"
+        "dimitri8": "5",
+        "mu": "5"
       }
     },
     "icon": false,
@@ -153903,7 +153935,8 @@
         "ash4": "5",
         "tharja8": "5",
         "anna6": "5",
-        "fimbulvetr": "5"
+        "fimbulvetr": "5",
+        "olympia": "5"
       }
     },
     "icon": false,
@@ -160302,7 +160335,8 @@
         "sharena6": "5",
         "fbyleth6": "5",
         "dietrich": "5",
-        "falear2": "5"
+        "falear2": "5",
+        "mu": "5"
       }
     },
     "refine": {},
@@ -166608,7 +166642,8 @@
     ],
     "reference": {
       "Pulse Follow Con": {
-        "tharja8": "5"
+        "tharja8": "5",
+        "olympia": "5"
       }
     },
     "icon": 2737,
@@ -168654,7 +168689,8 @@
     "reference": {
       "Demonic Shackle": {
         "tsubasa2": "5",
-        "gullveig5": "5"
+        "gullveig5": "5",
+        "veronica7": "5"
       }
     },
     "refine": {},
@@ -171718,7 +171754,8 @@
     ],
     "reference": {
       "Atk/Spd Aria": {
-        "gullveig5": "5"
+        "gullveig5": "5",
+        "veronica7": "5"
       }
     },
     "icon": 2808,
@@ -173324,7 +173361,8 @@
     ],
     "reference": {
       "Spd/Res Union": {
-        "alvig": "5"
+        "alvig": "5",
+        "sirocco": "5"
       }
     },
     "refine": {},
@@ -173370,6 +173408,657 @@
     ],
     "ALT_NAME": [],
     "slot": "Passive X",
+    "wpn": false
+  },
+  "squadacedi": {
+    "name": "Squad Ace DI",
+    "skill": [
+      {
+        "name": "Squad Ace DI 1",
+        "description": "Grants HP+4, Atk/Res+2.",
+        "stats": {},
+        "exclusive": false,
+        "slot": "Sacred Seal",
+        "restriction_weapon": false,
+        "restriction_movement": false,
+        "bonus": {
+          "hp": 4,
+          "atk": 2,
+          "res": 2
+        }
+      },
+      {
+        "name": "Squad Ace DI 2",
+        "description": "Grants HP+5, Atk/Res+3.",
+        "stats": {},
+        "required": [
+          "Squad Ace DI 1"
+        ],
+        "exclusive": false,
+        "slot": "Sacred Seal",
+        "restriction_weapon": false,
+        "restriction_movement": false,
+        "bonus": {
+          "hp": 5,
+          "atk": 3,
+          "res": 3
+        }
+      },
+      {
+        "name": "Squad Ace DI 3",
+        "description": "Grants HP+6, Atk/Res+4.",
+        "stats": {},
+        "required": [
+          "Squad Ace DI 2"
+        ],
+        "exclusive": false,
+        "slot": "Sacred Seal",
+        "restriction_weapon": false,
+        "restriction_movement": false,
+        "bonus": {
+          "hp": 6,
+          "atk": 4,
+          "res": 4
+        }
+      }
+    ],
+    "reference": {
+      "Squad Ace DI 3": {},
+      "Squad Ace DI 2": {},
+      "Squad Ace DI 1": {}
+    },
+    "refine": {},
+    "icon": 2203,
+    "HARD_ALT_NAME": [
+      "Squad Ace DI 1",
+      "Squad Ace DI 2",
+      "Squad Ace DI 3"
+    ],
+    "ALT_NAME": [],
+    "slot": "Sacred Seal",
+    "wpn": false
+  },
+  "caringlance": {
+    "name": "Caring Lance",
+    "skill": [
+      {
+        "name": "Caring Lance",
+        "description": "At start of turn, and after unit acts (if Canto triggers, after Canto), inflicts Atk/Def-7, \u3010Sabotage\u3011, and status preventing counterattacks on closest foes and any foe within 2 spaces of those foes through their next actions.\nGrants Atk/Spd/Def/Res+10 to unit, reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), reduces damage from foe's Specials by an additional 15 (excluding area-of-effect Specials), and restores 7 HP to unit when unit deals damage to foe during combat.",
+        "stats": {
+          "mt": "16",
+          "rng": "1",
+          "sp": "400"
+        },
+        "exclusive": true,
+        "slot": "Weapon",
+        "weapon_type": "Blue_Lance",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Caring Lance": {
+        "matthis": "5"
+      }
+    },
+    "refine": {
+      "special": [
+        "Enables\u3010Canto (Dist. +1; Max \uff14)\u3011.\nGrants Atk/Spd/Def/Res+5 to unit, unit deals +25 damage (excluding area-of-effect Specials), and unit makes a guaranteed follow-up attack during combat."
+      ],
+      "description": "At start of turn, and after unit acts (if Canto triggers, after Canto), inflicts Atk/Def-7, \u3010Sabotage\u3011, and status preventing counterattacks on closest foes and any foe within 2 spaces of those foes through their next actions.\nGrants Atk/Spd/Def/Res+10 to unit, reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), reduces damage from foe's Specials by an additional 15 (excluding area-of-effect Specials), and restores 7 HP to unit when unit deals damage to foe during combat."
+    },
+    "icon": 2841,
+    "HARD_ALT_NAME": [
+      "Caring Lance",
+      "matthis",
+      "Matthis: Brother to Lena",
+      "Brother to Lena",
+      "Base Matthis",
+      "Normal Matthis",
+      "Base Machis",
+      "Normal Machis",
+      "matthis1",
+      "machis1",
+      "Matthis",
+      "Machis"
+    ],
+    "ALT_NAME": [],
+    "slot": "Weapon",
+    "wpn": "wep_lc224"
+  },
+  "chosentome": {
+    "name": "Chosen Tome",
+    "skill": [
+      {
+        "name": "Chosen Tome",
+        "description": "Enables\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011. Accelerates Special trigger (cooldown count-1).\nAt start of player phase or enemy phase, grants\u3010Resonance: Blades\u3011,\u3010Anathema\u3011, and\u3010Preempt Pulse\u3011to unit and allies within 2 spaces of unit for 1 turn.\nGrants Atk/Spd/Def/Res+15 to unit, unit deals +25 damage (excluding area-of-effect Specials), and reduces damage from foe's attacks by 15 during combat (excluding area-of-effect Specials).\nUnit can use the following\u3010Range+ Style\u3011:\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014 Chosen Tome Style \u2014\u2014\u2014\u2014\u2014\u2014\u2014\nUnit can attack foes 3 spaces away (unit cannot attack foes 2 spaces away).\nDecreases Spd difference necessary for unit to make a follow-up attack by 10 during combat. This Style can be used only once per turn.\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014",
+        "stats": {
+          "mt": "14",
+          "rng": "2",
+          "sp": "400"
+        },
+        "exclusive": true,
+        "slot": "Weapon",
+        "weapon_type": "Blue_Tome",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Chosen Tome": {
+        "veronica7": "5"
+      }
+    },
+    "refine": {},
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Chosen Tome",
+      "Closing Miracle",
+      "Veronica: Closing Miracle",
+      "Chosen Veronica",
+      "C Veronica",
+      "veronica7"
+    ],
+    "ALT_NAME": [],
+    "slot": "Weapon",
+    "wpn": "wep_mg519"
+  },
+  "entombment": {
+    "name": "Entombment",
+    "skill": [
+      {
+        "name": "Entombment",
+        "description": "Boosts damage by X% of unit's Atk when Special triggers (if Penalty effects are active on foe, X = 80; otherwise, X = 70).\nAt start of turn and after unit acts (if Canto triggers, after Canto), inflicts Spd/Res-7, \u3010Feud\u3011, and\u3010Sabotage\u3011on closest foes and any foes within 2 spaces of those foes through their next actions.\nReduces damage from foe's attacks by Y% (if unit initiates combat, Y = number of foes within 2 spaces of target with\u3010Feud\u3011active, including target, \u00d7 10, + 40, max 80; otherwise, Y = 40; excluding area-of-effect Specials) and disables skills of all foes excluding foe in combat during combat. If decreasing the Spd difference necessary to make a follow-up attack by 10 would allow unit to trigger a follow-up attack (excluding guaranteed or prevented follow-ups), triggers\u3010Potent Follow 100%\u3011 during combat.\nIf unit or ally on the map initiates combat and the Feud effect triggers on foe during that combat, enables\u3010Cadenza\u3011against any foe within Z spaces of unit or ally after combat (excluding after\u3010Cadenza\u3011; Z = attack range of unit or ally who triggers Cadenza +1; once per turn for whole team; the \"Feud effect\" applies to both the\u3010Feud\u3011status effect and other effects that disable the skills of all foes except foe in combat, but not to effects that disable skills of all foes of a certain color).",
+        "stats": {
+          "cooldown": "5",
+          "sp": "500"
+        },
+        "required": [
+          "Reprisal"
+        ],
+        "exclusive": true,
+        "slot": "Special",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Entombment": {
+        "veronica7": "5"
+      }
+    },
+    "refine": {},
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Entombment"
+    ],
+    "ALT_NAME": [],
+    "slot": "Special",
+    "wpn": false
+  },
+  "trulyinstigated": {
+    "name": "Truly Instigated",
+    "skill": [
+      {
+        "name": "Truly Instigated",
+        "description": "Foe cannot recover HP during or after combat.\nAt start of player phase or enemy phase, grants \u3010Truly Incited\u3011to unit for 1 turn.\nGrants Atk/Spd/Def/Res+4 to unit, unit deals +5 damage (excluding area-of-effect Specials), reduces damage from foe's first attack by 5 (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes), reduces the percentage of foe's non-Special \"reduce damage by X%\" skills by 50% (excluding area-of-effect Specials), and neutralizes foe's non-Special \"if foe would reduce unit's HP to 0, unit survives with 1 HP\" effects during combat.\nAfter combat, for target and foes within 2 spaces of target, inflicts\u3010Deep Wounds\u3011 and a penalty that neutralizes non-Special \"if foe would reduce unit's HP to 0, unit survives with 1 HP\" effects through their next actions, and neutralizes\u3010Imbue\u3011on target and those foes.",
+        "stats": {
+          "sp": "300"
+        },
+        "required": [
+          "Fatal Smoke 3"
+        ],
+        "exclusive": false,
+        "slot": "Passive C",
+        "restriction_weapon": false,
+        "restriction_movement": [
+          "**Can only** be used by: ",
+          [
+            "Cavalry",
+            "Flying"
+          ]
+        ]
+      }   
+    ],
+    "reference": {
+      "Truly Instigated": {
+        "veronica7": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2842,
+    "HARD_ALT_NAME": [
+      "Truly Instigated"
+    ],
+    "ALT_NAME": [],
+    "slot": "Passive C",
+    "wpn": false
+  },
+  "bluestvihuela": {
+    "name": "Bluest Vihuela",
+    "skill": [
+      {
+        "name": "Bluest Vihuela",
+        "description": "Accelerates Special trigger (cooldown count-1).\nAt start of player phase or enemy phase, grants Atk/Res+6,\u3010Empathy\u3011, and\u3010Treachery\u3011 to unit and allies within 2 spaces of unit for 1 turn.\nGrants Atk/Spd/Def/Res+15 to unit, unit deals +25 damage (excluding area-of-effect Specials), and reduces damage from foe's attacks by 15 during combat (excluding area-of-effect Specials). If unit's HP > 1 and foe would reduce unit's HP to 0, unit survives with 1 HP (once per combat; does not stack with non-Special effects that allow unit to survive with 1 HP if foe's attack would reduce HP to 0).\nUnit can use the following\u3010Range+ Style\u3011:\n\u2014\u2014\u2014\u2014\u2014\u2014 Ardent Nosferatu Style \u2014\u2014\u2014\u2014\u2014\u2014\nUnit can attack foes 3 spaces away (unit cannot attack foes 2 spaces away).\nGrants Atk+7 to unit, neutralizes\u3010Deep Wounds\u3011, and restores 10 HP to unit when unit deals damage to foe during combat. This Style can be used only once per turn.\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014",
+        "stats": {
+          "mt": "14",
+          "rng": "2",
+          "sp": "400"
+        },
+        "exclusive": true,
+        "slot": "Weapon",
+        "weapon_type": "Colorless_Tome",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Bluest Vihuela": {
+        "olympia": "5"
+      }
+    },
+    "refine": {},
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Bluest Vihuela",
+      "Bluest of Roses",
+      "Olympia: Bluest of Roses",
+      "Attuned Olympia",
+      "A Olympia",
+      "Normal Olympia",
+      "Base Olympia",
+      "Regular Olympia",
+      "olympia"
+    ],
+    "ALT_NAME": [],
+    "slot": "Weapon",
+    "wpn": "wep_mg351"
+  },
+  "atkresverse": {
+    "name": "Atk Res Verse",
+    "skill": [
+      {
+        "name": "Atk/Res Verse",
+        "stats": {
+          "sp": "300"
+        },
+        "required": [
+          "Atk/Res Bond 3"
+        ],
+        "slot": "Passive A",
+        "exclusive": false,
+        "restriction_weapon": [
+          "**Can only** be used by: ",
+          [
+            "Red_Tome",
+            "Blue_Tome",
+            "Green_Tome",
+            "Colorless_Staff",
+            "Colorless_Tome"
+          ]
+        ],
+        "restriction_movement": false,
+        "description": "If unit initiates combat or is within 3 spaces of an ally, grants bonus to unit's Atk/Res = unit's maximum Special cooldown count value + 8, unit deals damage = unit's maximum Special cooldown count value \u00d7 X (excluding area-of-effect Specials; when Special triggers, X = 5; otherwise, X = 3), reduces damage from foe's first attack by 7 (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes), and neutralizes effects that inflict \"Special cooldown charge -X\" on unit during combat."
+      }
+    ],
+    "reference": {
+      "Atk/Res Aria": {
+        "olympia": "5"
+      }
+    },
+    "icon": 2843,
+    "HARD_ALT_NAME": [
+      "Atk/Res Verse"
+    ],
+    "ALT_NAME": [
+      "Attack/Resistance Verse",
+      "A/R Verse"
+    ],
+    "slot": "Passive A",
+    "wpn": false
+  },
+  "competitivezeal": {
+    "name": "Competitive Zeal",
+    "skill": [
+      {
+        "name": "Competitive Zeal",
+        "description": "Enables\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011.\nIf a skill compares unit's Res to a foe's or ally's Res, treats unit's Res as if granted +5.\nFor foes on the map whose Res < unit's Res at start of combat, inflicts Atk/Spd/Def/Res-Y (Y = number of types of Bonus effects, excluding stat bonuses, and Penalty effects, excluding stat penalties, active on player team and enemy team; max 7), reduces the percentage of foe's non-Special \"reduce damage by X%\" skills by 50% (excluding area-of-effect Specials), and foe suffers +10 damage during combat (excluding area-of-effect Specials).\nGrants Atk+Z to unit (Z = unit's max Special cooldown count value \u00d7 4), inflicts Atk/Spd/Res-5 on foe, reduces damage from foe's attacks by 20% of unit's Res (excluding area-of-effect Specials), grants Special cooldown count-2 to unit before unit's first attack, and grants Special cooldown count-2 to unit before unit's first follow-up attack during combat. If unit's Spd + Res \u2265 foe's Spd + Res - 10, triggers\u3010Potent Follow X%\u3011 during combat (if unit cannot perform follow-up and attack twice, X = 100; otherwise, X = 50).",
+        "stats": {
+          "sp": "400"
+        },
+        "exclusive": true,
+        "slot": "Passive B",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Competitive Zeal": {
+        "olympia": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2844,
+    "HARD_ALT_NAME": [
+      "Competitive Zeal"
+    ],
+    "ALT_NAME": [
+      "Competitive Zeal"
+    ],
+    "slot": "Passive B",
+    "wpn": false
+  },
+  "demonicecho": {
+    "name": "Demonic Echo",
+    "skill": [
+      {
+        "name": "Demonic Echo",
+        "stats": {
+          "sp": "0"
+        },
+        "slot": "Passive X",
+        "exclusive": false,
+        "restriction_weapon": [
+          "**Cannot** be used by: ",
+          [
+            "Colorless_Staff"
+          ]
+        ],
+        "restriction_movement": false,
+        "description": "At start of turn and after unit acts (if Canto triggers, after Canto), inflicts\u3010Res Shackle\u3011 on closest foes and foes within 2 spaces of those foes through their next actions.\nUnit deals damage = unit's max Special cooldown count value \u00d7 2 (excluding area-of-effect Specials), reduces damage from foe's attacks by unit's max Special cooldown count value (excluding area-of-effect Specials), and grants Special cooldown count-1 to unit before unit's first attack during combat."
+      }
+    ],
+    "reference": {
+      "Demonic Echo": {
+        "olympia": "5"
+      }
+    },
+    "icon": 2845,
+    "HARD_ALT_NAME": [
+      "Demonic Echo"
+    ],
+    "ALT_NAME": [],
+    "slot": "Passive X",
+    "wpn": false
+  },
+  "arcanesilverhail": {
+    "name": "Arcane Silverhail",
+    "skill": [
+      {
+        "name": "Arcane Silverhail",
+        "description": "Accelerates Special trigger (cooldown count-1).\nUnit can counterattack regardless of foe's range.\nAt start of turn, and after unit acts (if Canto triggers, after Canto), inflicts Spd/Res-7, \u3010Exposure\u3011, and\u3010Sabotage\u3011on closest foes and any foes within 2 spaces of those foes through their next actions.\nGrants Atk/Spd/Def/Res+16 to unit, unit deals +25 damage (excluding area-of-effect Specials), and reduces damage from foe's attacks by 15 during combat (excluding area-of-effect Specials), and restores 10 HP to unit after combat.\nUnit can use the following\u3010Range+ Arcane Style\u3011:\n\u2014\u2014\u2014\u2014\u2014\u2014 Arcane Silverhail Style \u2014\u2014\u2014\u2014\u2014\u2014\nUnit can attack foes 3 spaces away (unit cannot attack foes 2 spaces away).\nUnit deals +10 damage during combat (excluding area-of-effect Specials).\nThis Style can be used only once per turn.\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014",
+        "stats": {
+          "mt": "14",
+          "rng": "2",
+          "sp": "300"
+        },
+        "exclusive": false,
+        "slot": "Weapon",
+        "weapon_type": "Blue_Tome",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Arcane Silverhail": {
+        "sirocco": "5"
+      }
+    },
+    "refine": {},
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Arcane Silverhail",
+      "The Fiery Wind",
+      "Sirocco: The Fiery Wind",
+      "Rearmed Sirocco",
+      "Rearm Sirocco",
+      "R Sirocco",
+      "Arm Sirocco",
+      "Normal Sirocco",
+      "Base Sirocco",
+      "Regular Sirocco",
+      "sirocco"
+    ],
+    "ALT_NAME": [],
+    "slot": "Weapon",
+    "wpn": "wep_mg520"
+  },
+  "windscaprice": {
+    "name": "Wind s Caprice",
+    "skill": [
+      {
+        "name": "Wind's Caprice",
+        "description": "Enables\u3010Canto (Dist.; Max \uff13, Min \uff11)\u3011.\nIf a Rally or movement Assist skill is used by unit or targets unit, grants\u3010Drain Cancel\u3011and \"neutralizes foe's bonuses during combat\" to unit, target or targeting ally, and allies within 2 spaces of unit and target or targeting ally after movement for 1 turn.\nAfter Canto (including cases where action is ended due to Canto Control), if unit has used an Assist skill on the current turn, grants another action to unit and re-enables Canto (once per turn; does not trigger when affected by effects of traps in Aether Raids during Canto).\nGrants Atk/Spd/Def/Res+10 to unit, unit deals +7 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 7 (excluding area-of-effect Specials), and neutralizes effects that guarantee foe's follow-up attacks and effects that prevent unit's follow-up attacks during combat. If decreasing the Spd difference necessary to make a follow-up attack by 10 would allow unit to trigger a follow-up attack (excluding guaranteed or prevented follow-ups), triggers \u3010Potent Follow 100%\u3011during combat.\nAt start of combat, if unit's and foe's HP are both odd or both even numbers, reduces damage from foe's attacks to a maximum of 1 during combat (this effect triggers if unit initiates combat or it is unit's first or second combat this turn initiated by foe where the HP conditional is met; excluding area-of-effect Specials).",
+        "stats": {
+          "sp": "300"
+        },
+        "exclusive": true,
+        "slot": "Passive A",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Wind's Caprice": {
+        "sirocco": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2846,
+    "HARD_ALT_NAME": [
+      "Wind's Caprice"
+    ],
+    "ALT_NAME": [
+      "Winds Caprice"
+    ],
+    "slot": "Passive A",
+    "wpn": false
+  },
+  "hexbladepulsef": {
+    "name": "Hexblade Pulse F",
+    "skill": [
+      {
+        "name": "Hexblade Pulse F",
+        "description": "At start of player phase or enemy phase, grants \u3010Hexblade\u3011and\u3010Atk Liberate\u3011to unit and sword, lance, axe, bow, dagger, or beast allies within 2 spaces of unit for 1 turn.\nGrants Atk/Spd/Def/Res+4 to unit, unit deals +5 damage (excluding area-of-effect Specials), reduces damage from foe's first attack by 5 (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes), and grants Special cooldown count-2 to unit before unit's first follow-up attack during combat.",
+        "stats": {
+          "sp": "300"
+        },
+        "required": [
+          "Inf. Hexblade 3"
+        ],
+        "exclusive": false,
+        "slot": "Passive C",
+        "restriction_weapon": [
+          "**Can only** be used by: ",
+          [
+            "Red_Tome",
+            "Blue_Tome",
+            "Green_Tome",
+            "Colorless_Tome"
+          ]
+        ],
+        "restriction_movement": [
+          "**Can only** be used by: ",
+          [
+            "Infantry"
+          ]
+        ]
+      }   
+    ],
+    "reference": {
+      "Hexblade Pulse F": {
+        "sirocco": "5"
+      }
+    },
+    "refine": {},
+    "icon": 2847,
+    "HARD_ALT_NAME": [
+      "Hexblade Pulse F"
+    ],
+    "ALT_NAME": [
+      "Hexblade Pulse Far"
+    ],
+    "slot": "Passive C",
+    "wpn": false
+  },
+  "disguiseaxe": {
+    "name": "Disguise Axe",
+    "skill": [
+      {
+        "name": "Disguise Axe",
+        "description": "Accelerates Special trigger (cooldown count-1).\nAt start of turn, grants Atk/Spd \u3010Great Talent\u3011+2 to unit and allies within 3 rows or 3 columns centered on unit.\nAfter combat, if unit attacked, grants Atk/Spd\u3010Great Talent\u3011+4 to unit and allies within 3 rows or 3 columns centered on unit.\nGrants Atk/Spd/Def/Res+15 to unit, neutralizes foe's bonuses, and unit deals damage = 25 + total value of Atk/Spd\u3010Great Talent\u3011(excluding area-of-effect Specials), reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), reduces damage from foe's Specials by an additional 15 (excluding area-of-effect Specials), and reduces the percentage of foe's non-Special \"reduce damage by X%\" skills by 50% during combat (excluding area-of-effect Specials).\n(This skill grants max of\u3010Great Talent\u3011+20 for unit and\u3010Great Talent\u3011+10 for allies.)",
+        "stats": {
+          "mt": "16",
+          "rng": "1",
+          "sp": "400"
+        },
+        "exclusive": true,
+        "slot": "Weapon",
+        "weapon_type": "Green_Axe",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Disguise Axe": {
+        "mu": "5"
+      }
+    },
+    "refine": false,
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Disguise Axe",
+      "Young Seeker",
+      "Mu: Young Seeker",
+      "Normal Mu",
+      "Base Mu",
+      "Regular Mu",
+      "mu"
+    ],
+    "ALT_NAME": [],
+    "slot": "Weapon",
+    "wpn": "wep_ax205"
+  },
+  "thunderpulsef": {
+    "name": "Thunder Pulse F",
+    "skill": [
+      {
+        "name": "Thunder Pulse F",
+        "stats": {
+          "sp": "300"
+        },
+        "required": [
+          "Odd Tempest 3",
+          "Even Tempest 3"
+        ],
+        "slot": "Passive C",
+        "exclusive": false,
+        "restriction_weapon": [
+          "**Can only** be used by: ",
+          [
+            "Red_Sword",
+            "Red_Breath",
+            "Red_Beast",
+            "Blue_Lance",
+            "Blue_Breath",
+            "Blue_Beast",
+            "Green_Axe",
+            "Green_Breath",
+            "Green_Beast",
+            "Colorless_Breath",
+            "Colorless_Beast"
+          ]
+        ],
+        "restriction_movement": [
+          "**Can only** be used by: ",
+          [
+            "Infantry"
+          ]
+        ],
+        "description": "At start of turn, unit can move 1 extra space (that turn only; does not stack).\nGrants Atk/Spd/Def/Res+X to unit (X = 2 \u00d7 number of spaces from start position to end position of whoever initiated combat; max 6), unit deals +5 damage (excluding area-of-effect Specials), reduces damage from foe's first attack by 5 (\"first attack\" normally means only the first strike; for effects that grant \"unit attacks twice,\" it means the first and second strikes), and grants Special cooldown count-2 to unit before unit's first follow-up attack during combat."
+      }
+    ],
+    "reference": {
+      "Thunder Pulse F": {
+        "mu": "5"
+      }
+    },
+    "icon": 2848,
+    "HARD_ALT_NAME": [
+      "Thunder Pulse F"
+    ],
+    "ALT_NAME": [],
+    "slot": "Passive C",
+    "wpn": false
+  },
+  "veteransaxe": {
+    "name": "Veteran s Axe",
+    "skill": [
+      {
+        "name": "Veteran's Axe",
+        "description": "Accelerates Special trigger (cooldown count-1).\nAt start of player phase or enemy phase, grants Atk/Def+6,\u3010Fringe Bonus\u3011, and \"Special cooldown charge +1 per attack during combat (only highest value applied; does not stack)\" to unit and allies within 2 spaces of unit for 1 turn.\nAt start of enemy phase, grants \u3010Physical Twin Save\u3011to unit for 1 turn.\nGrants Atk/Spd/Def/Res+15 to unit, unit deals +25 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), reduces damage from foe's Specials by an additional 15 (excluding area-of-effect Specials), and unit makes a guaranteed follow-up attack during combat. If foe initiates combat, calculates damage from unit's attacks at 150% and calculates damage from foe's attacks at 80% during combat (excluding area-of-effect Specials; this calculation stacks with other effects that calculate damage at X% such as Potent Follow).",
+        "stats": {
+          "mt": "16",
+          "rng": "1",
+          "sp": "400"
+        },
+        "exclusive": true,
+        "slot": "Weapon",
+        "weapon_type": "Green_Axe",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Veteran's Axe": {
+        "buccar": "5"
+      }
+    },
+    "refine": false,
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Veteran's Axe",
+      "Demon Bear",
+      "Buccar: Demon Bear",
+      "Normal Buccar",
+      "Base Buccar",
+      "Regular Buccar",
+      "buccar"
+    ],
+    "ALT_NAME": [
+      "Veterans Axe"
+    ],
+    "slot": "Weapon",
+    "wpn": "wep_ax206"
+  },
+  "apexmaw": {
+    "name": "Apex Maw",
+    "skill": [
+      {
+        "name": "Apex Maw",
+        "description": "Effect:\u3010Beast (Armored)\u3011\nAccelerates Special trigger (cooldown count-1).\nAt start of turn, grants Atk/Def/Res \u3010Great Talent\u3011+2 to unit and allies within 3 rows or 3 columns centered on unit.\nAfter combat, if unit attacked, grants Atk/Def/Res\u3010Great Talent\u3011+4 to unit and allies within 3 rows or 3 columns centered on unit.\nAt start of player phase or enemy phase, grants Def/Res+6,\u3010Fringe Bonus\u3011, and\u3010Drain Cancel\u3011 to unit and allies within 2 spaces of unit for 1 turn.\nGrants Atk/Spd/Def/Res+15 to unit, unit deals +25 damage (excluding area-of-effect Specials), reduces damage from foe's attacks by 15 (excluding area-of-effect Specials), and reduces damage from foe's Specials by an additional 15 during combat (excluding area-of-effect Specials).\nIf unit initiates combat, if foe initiates combat and the number of spaces from unit's space to foe's space \u2265 4, or if it is unit's first or second combat this turn initiated by foe where the number of spaces from unit's space to foe's space \u2264 3, reduces damage from foe's follow-up attack to a maximum of 1 during combat.\n(This skill grants max of\u3010Great Talent\u3011+20 for unit and\u3010Great Talent\u3011+10 for allies.)",
+        "stats": {
+          "mt": "14",
+          "rng": "1",
+          "sp": "400"
+        },
+        "exclusive": true,
+        "slot": "Weapon",
+        "weapon_type": "Red_Beast",
+        "restriction_weapon": false,
+        "restriction_movement": false
+      }
+    ],
+    "reference": {
+      "Apex Maw": {}
+    },
+    "refine": {},
+    "icon": false,
+    "HARD_ALT_NAME": [
+      "Apex Maw"
+    ],
+    "ALT_NAME": [],
+    "slot": "Weapon",
     "wpn": false
   }
 }

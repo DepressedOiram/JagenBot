@@ -405,8 +405,8 @@ function Character:get_mod()
     if self.vignette then
         local id = tonumber(self.data.id)
 
-        -- Heroes released after or during 8.11.0
-        if id <= 1173 then
+        -- Heroes released after or during 9.0.0
+        if id <= 1190 then
             add = add .. string.format("%s+4 ", heroes_pack:get("vignette", "💠"))
         else
             add = add .. string.format("%s+2 ", heroes_pack:get("vignette", "💠"))
@@ -503,8 +503,8 @@ function Character:final_base()
         
         local id = tonumber(self.data.id)
 
-        -- Heroes released after or during 8.11.0
-        if id <= 1173 then
+        -- Heroes released after or during 9.0.0
+        if id <= 1190 then
             base = base + 4
         else 
             base = base + 2
@@ -746,8 +746,8 @@ function Character:vignette_limit()
     local id = tonumber(self.data.id)
     local vignette = 1
 
-    -- Heroes released after or during 8.11.0
-    if id <= 1173 then
+    -- Heroes released after or during 9.0.0
+    if id <= 1190 then
         vignette = vignette + 1
     end
 

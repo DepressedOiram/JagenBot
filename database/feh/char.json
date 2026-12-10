@@ -53548,7 +53548,8 @@
       "veronica3",
       "veronica4",
       "veronica5",
-      "veronica6"
+      "veronica6",
+      "veronica7"
     ],
     "prf": {
       "": "hlidskjalfeff",
@@ -67296,7 +67297,8 @@
       "veronica3",
       "veronica4",
       "veronica5",
-      "veronica6"
+      "veronica6",
+      "veronica7"
     ],
     "prf": {
       "": "vedrfolnirseggeff",
@@ -101388,7 +101390,8 @@
       "veronica2",
       "veronica4",
       "veronica5",
-      "veronica6"
+      "veronica6",
+      "veronica7"
     ],
     "prf": {
       "": "gateanchoraxeeff",
@@ -115350,7 +115353,8 @@
       "veronica2",
       "veronica3",
       "veronica5",
-      "veronica6"
+      "veronica6",
+      "veronica7"
     ],
     "prf": {
       "": "pactbloomsspd",
@@ -125071,12 +125075,12 @@
     "alt": true,
     "reference": [],
     "prf": {
-      "": "raydreamhorn",
-      "eff": "raydreamhorn",
-      "atk": "raydreamhorn",
-      "spd": "raydreamhorn",
-      "def": "raydreamhorn",
-      "res": "raydreamhorn"
+      "": "raydreamhorneff",
+      "eff": "raydreamhorneff",
+      "atk": "raydreamhornatk",
+      "spd": "raydreamhornspd",
+      "def": "raydreamhorndef",
+      "res": "raydreamhornres"
     }
   },
   "freyja2": {
@@ -126979,7 +126983,7 @@
     "title": "Pirate of Red Sky",
     "description": "King of M\u00faspell, the Kingdom of Flame, attending the pirate festival with intent to consume everything in a reign of fire.",
     "origin": "Heroes",
-    "artist": "so-taro (\u5275-taro)",
+    "artist": "So-taro (\u5275-taro)",
     "move": "Armored",
     "weapon": "Lance",
     "color": "Blue",
@@ -128109,15 +128113,20 @@
     "pool": "special",
     "internal_id": "\u7dcf\u9078\u6319\u30de\u30ea\u30a2\u30f3\u30cc",
     "voice": "Xanthe Huynh",
-    "resplendent": false,
-    "resplendent_voice": false,
+    "resplendent": "TAKUBON (\u305f\u304f\u307c\u3093)",
+    "resplendent_voice": "Xanthe Huynh",
     "images": {
       "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/1/14/Marianne_Serene_Adherent_Face.webp/revision/latest/",
       "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/7/76/Marianne_Serene_Adherent_BtlFace.webp/revision/latest/",
       "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/0e/Marianne_Serene_Adherent_BtlFace_C.webp/revision/latest/",
       "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/1/14/Marianne_Serene_Adherent_BtlFace_D.webp/revision/latest/"
     },
-    "resplendent_images": false,
+    "resplendent_images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/aa/Marianne_Serene_Adherent_Resplendent_Face.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e3/Marianne_Serene_Adherent_Resplendent_BtlFace.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/b4/Marianne_Serene_Adherent_Resplendent_BtlFace_C.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2f/Marianne_Serene_Adherent_Resplendent_BtlFace_D.webp/revision/latest/"
+    },
     "RANDOM_POOL": [
       "fodlan"
     ],
@@ -128176,7 +128185,38 @@
       "Conversation": false,
       "Duo Skill": false,
       "Back Unit Supporting": false,
-      "resplendent": false
+      "resplendent": {
+        "Castle Hall": false,
+        "Visit": false,
+        "Level": false,
+        "Summon": false,
+        "Learn Skill": false,
+        "Confession": false,
+        "Special": [
+          "Guiding light...",
+          "I cannot fail them...",
+          "Be courageous...",
+          "I can do this!"
+        ],
+        "Status": [
+          "-",
+          "I'm grateful for these new clothes. Thank you very much!",
+          "*react noise* Y\u2014you're always so energetic, aren't you?",
+          "I want to become someone who can guide others, like the goddess of light.",
+          "I must have more confidence in myself, so that I can do more, and be there for everyone.",
+          "This Order of Heroes is so very lively... It feels just like Garreg Mach.",
+          "Goddess... My prayers are for you alone. No matter where I may be.",
+          "When it's for the sake of protecting you...I feel courage inside."
+        ],
+        "Map Select": [
+          "That way, yes?",
+          "Unsure...",
+          "With caution..."
+        ],
+        "Conversation": false,
+        "Duo Skill": false,
+        "Back Unit Supporting": false
+      }
     },
     "short_name": "Brave Marianne",
     "SEARCH_NAME": "Brave Marianne",
@@ -136131,7 +136171,7 @@
     "title": "Feroxi West-Khan",
     "description": "West-Khan of Regna Ferox, a country led by its preference for battle over politics. A simple warrior who has nothing to hide. Appears in Fire Emblem Awakening.",
     "origin": "Awakening",
-    "artist": "so-taro (\u5275-taro)",
+    "artist": "So-taro (\u5275-taro)",
     "move": "Infantry",
     "weapon": "Axe",
     "color": "Green",
@@ -143671,12 +143711,12 @@
     "alt": false,
     "reference": [],
     "prf": {
-      "": "diplomacystaff",
-      "eff": "diplomacystaff",
-      "atk": "diplomacystaff",
-      "spd": "diplomacystaff",
-      "def": "diplomacystaff",
-      "res": "diplomacystaff"
+      "": "diplomacystaffeff",
+      "eff": "diplomacystaffeff",
+      "atk": "diplomacystaffatk",
+      "spd": "diplomacystaffspd",
+      "def": "diplomacystaffdef",
+      "res": "diplomacystaffres"
     }
   },
   "galzus": {
@@ -145452,12 +145492,12 @@
       "ishtar2"
     ],
     "prf": {
-      "": "thundersmjolnir",
-      "eff": "thundersmjolnir",
-      "atk": "thundersmjolnir",
-      "spd": "thundersmjolnir",
-      "def": "thundersmjolnir",
-      "res": "thundersmjolnir"
+      "": "thundersmjolnireff",
+      "eff": "thundersmjolnireff",
+      "atk": "thundersmjolniratk",
+      "spd": "thundersmjolnirspd",
+      "def": "thundersmjolnirdef",
+      "res": "thundersmjolnirres"
     }
   },
   "tine": {
@@ -146896,12 +146936,12 @@
       "gustav"
     ],
     "prf": {
-      "": "headsmanglitnir",
-      "eff": "headsmanglitnir",
-      "atk": "headsmanglitnir",
-      "spd": "headsmanglitnir",
-      "def": "headsmanglitnir",
-      "res": "headsmanglitnir"
+      "": "headsmanglitnireff",
+      "eff": "headsmanglitnireff",
+      "atk": "headsmanglitniratk",
+      "spd": "headsmanglitnirspd",
+      "def": "headsmanglitnirdef",
+      "res": "headsmanglitnirres"
     }
   },
   "ninian3": {
@@ -155219,7 +155259,7 @@
     "title": "Raging Inferno",
     "description": "The god of M\u00faspell, the Kingdom of Flame, has descended upon the festival of flames to put his might on display in the arena of hand-to-hand combat.",
     "origin": "Heroes",
-    "artist": "so-taro (\u5275-taro)",
+    "artist": "So-taro (\u5275-taro)",
     "move": "Cavalry",
     "weapon": "Breath",
     "color": "Colorless",
@@ -160881,7 +160921,8 @@
       "Iron Lance": "1",
       "Steel Lance": "2",
       "Vulture Lance": "3",
-      "Vulture Lance+": "5"
+      "Vulture Lance+": "5",
+      "Caring Lance": "5"
     },
     "assist": {},
     "special": {
@@ -161000,12 +161041,12 @@
     "alt": false,
     "reference": [],
     "prf": {
-      "": "vulturelancedef",
-      "eff": "vulturelancedef",
-      "atk": "vulturelanceatk",
-      "spd": "vulturelancespd",
-      "def": "vulturelancedef",
-      "res": "vulturelanceres"
+      "": "caringlanceeff",
+      "eff": "caringlanceeff",
+      "atk": "caringlanceatk",
+      "spd": "caringlancespd",
+      "def": "caringlancedef",
+      "res": "caringlanceres"
     }
   },
   "embla": {
@@ -161356,7 +161397,8 @@
       "veronica2",
       "veronica3",
       "veronica4",
-      "veronica6"
+      "veronica6",
+      "veronica7"
     ],
     "prf": {
       "": "enclosingdark",
@@ -192653,7 +192695,7 @@
     "title": "Taciturn Guardian",
     "description": "Loyal servant of Archsage Athos, one of the Eight Legends. Protects the village of Arcadia in Nabata, his master's paradise. Appears in Fire Emblem: The Blazing Blade.",
     "origin": "The Blazing Blade",
-    "artist": "so-taro (\u5275-taro)",
+    "artist": "So-taro (\u5275-taro)",
     "move": "Infantry",
     "weapon": "Lance",
     "color": "Blue",
@@ -199097,7 +199139,7 @@
     "title": "Corrupted Dragon",
     "description": "The former Divine Dragon Monarch revived by the Fell Dragon. Wishes only for more time with her child. Appears in Fire Emblem Engage.",
     "origin": "Engage",
-    "artist": "\u305f\u304f\u307c\u3093",
+    "artist": "TAKUBON (\u305f\u304f\u307c\u3093)",
     "move": "Infantry",
     "weapon": "Breath",
     "color": "Red",
@@ -215554,7 +215596,7 @@
     "title": "Snowfield Envoy",
     "description": "A mercenary who wandered F\u00f3dlan alone. Her new mission is assuming the role of winter envoy. Appears in Fire Emblem Warriors: Three Hopes.",
     "origin": "Warriors: Three Hopes",
-    "artist": "\u305f\u304f\u307c\u3093",
+    "artist": "TAKUBON (\u305f\u304f\u307c\u3093)",
     "move": "Cavalry",
     "weapon": "Dagger",
     "color": "Green",
@@ -225641,7 +225683,7 @@
     "title": "Dauntless Beast",
     "description": "Uses a Crest Stone to transform into a Demonic Beast in battle, repaying his debt to Dimitri, who saved his life. Appears in Fire Emblem: Three Houses.",
     "origin": "Three Houses",
-    "artist": "so-taro (\u5275-taro)",
+    "artist": "So-taro (\u5275-taro)",
     "move": "Armored",
     "weapon": "Beast",
     "color": "Blue",
@@ -232786,7 +232828,8 @@
       "veronica2",
       "veronica3",
       "veronica4",
-      "veronica5"
+      "veronica5",
+      "veronica7"
     ],
     "prf": {
       "": "princessteapot",
@@ -240434,7 +240477,7 @@
     "title": "Hollow God",
     "description": "A young god who rules an alternate Askran Kingdom. She is hostile toward Askr and any who associate with him.",
     "origin": "Heroes",
-    "artist": "so-taro (\u5275-taro)",
+    "artist": "So-taro (\u5275-taro)",
     "move": "Armored",
     "weapon": "Breath",
     "color": "Green",
@@ -264409,6 +264452,884 @@
       "spd": "alvig",
       "def": "alvig",
       "res": "alvig"
+    }
+  },
+  "veronica7": {
+    "name": "Veronica",
+    "title": "Closing Miracle",
+    "description": "Imperial princess of the Emblian Empire. Fights for the world with power granted by Embla.",
+    "origin": "Heroes",
+    "artist": "Kozaki Yusuke (\u30b3\u30b6\u30ad\u30e6\u30fc\u30b9\u30b1)",
+    "move": "Cavalry",
+    "weapon": "Tome",
+    "color": "Blue",
+    "duel": "225",
+    "id": "1438",
+    "type": "chosen",
+    "version": "11.0",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 17,
+      "atk": 11,
+      "spd": 11,
+      "def": 4,
+      "res": 8
+    },
+    "growth": {
+      "hp": 50,
+      "atk": 85,
+      "spd": 90,
+      "def": 45,
+      "res": 50
+    },
+    "superboon": [
+      "spd",
+      "def"
+    ],
+    "superbane": [
+      "hp",
+      "res"
+    ],
+    "weapons": {
+      "Thunder": "1",
+      "Elthunder": "2",
+      "Thoron": "3",
+      "Chosen Tome": "5"
+    },
+    "assist": {},
+    "special": {
+      "Retribution": "3",
+      "Reprisal": "4",
+      "Entombment": "5"
+    },
+    "passive": {
+      "A": {
+        "Atk/Spd Bond 1": "2",
+        "Atk/Spd Bond 2": "3",
+        "Atk/Spd Bond 3": "4",
+        "Atk/Spd Verse": "5"
+      },
+      "B": {
+        "Magic Gambit 1": "2",
+        "Magic Gambit 2": "3",
+        "Magic Gambit 3": "4",
+        "Demonic Shackle": "5"
+      },
+      "C": {
+        "Fatal Smoke 1": "2",
+        "Fatal Smoke 2": "3",
+        "Fatal Smoke 3": "4",
+        "Truly Instigated": "5"
+      },
+      "X": {}
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c5/Veronica_Closing_Miracle_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/e8/Veronica_Closing_Miracle_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/d/d0/Veronica_Closing_Miracle_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/9/9a/Veronica_Closing_Miracle_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Closing Miracle",
+      "Veronica: Closing Miracle",
+      "Chosen Veronica",
+      "C Veronica",
+      "veronica7"
+    ],
+    "HARD_ALT_NAME": [
+      "Closing Miracle",
+      "Veronica: Closing Miracle",
+      "Chosen Veronica",
+      "C Veronica",
+      "veronica7"
+    ],
+    "gender": "F",
+    "rarity": 5,
+    "pool": "focus",
+    "internal_id": "PID_\u6551\u4e16\u30f4\u30a7\u30ed\u30cb\u30ab",
+    "voice": "Wendee Lee",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "askr"
+    ],
+    "chibi": [
+      "heroes"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "Loki says that the Kingdom of Askr and the Emblian Empire will soon perish. I will not allow that.",
+        "I always thought that Ragnar\u00f6k was just a fairy tale. Unfortunately, it is reality...",
+        "I always see you with Prince Alfonse. Is that because the two of you are friends, [S]?",
+        "It's been a long time since I first met Loki. While she is not my friend, I'd hesitate to call her a foe...",
+        "While Embla and I will never be able to get along well, I'm certain we can work together."
+      ],
+      "Visit": [
+        "I wonder if there are other versions of me in this world as well... Here. This is from [F]."
+      ],
+      "Level": [
+        "I believe the Kingdom of Askr and the Emblian Empire will be friendly nations someday soon. They will not fall.",
+        "So this is the power of Embla, and of our realm...",
+        "It seems I'm not used to this power quite yet."
+      ],
+      "Introduction": false,
+      "Summon": [
+        "Embla, this power must be used to save the people of Askr and Embla..."
+      ],
+      "Learn Skill": [
+        "Thank you. For both your sake and Embla's, I will not lose."
+      ],
+      "Confession": [
+        "Have I changed? Well, compared to when I first met you... Yes, I think that I have.\nHowever, that alone isn't enough for me. I want to change even more.\nI know that is not enough to atone for what I've done. But if I could have just one wish...\nIt would be to protect the people of Embla...and the people of Askr.\nI want to protect everyone. I'll do it with the help of Prince Alfonse...and with you, [S]."
+      ],
+      "Special": [
+        "The end, to a close!",
+        "For the nine realms!",
+        "With Embla's power.",
+        "I will end this."
+      ],
+      "Status": [
+        "-",
+        "This power belongs to Embla...and to our realm.",
+        "Enough. Do not try to startle me.",
+        "I will not allow the Kingdom of Askr or the Emblian Empire to be annihilated.",
+        "When I first met you, I was doing...terrible things.",
+        "Even if it's only a little, both Embla and I only want to help everyone.",
+        "You and I...we really are alike, Embla.",
+        "One day, when the fighting ends and peace returns, I'd like if we could all have tea together."
+      ],
+      "Map Select": [
+        "Indeed.",
+        "What shall we do?",
+        "Everyone together now."
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Chosen Veronica",
+    "SEARCH_NAME": "Chosen Veronica",
+    "DISPLAY_NAME": "<:Blue_Tome:1317239386491977749>Chosen Veronica",
+    "RANDOM_IGNORE": true,
+    "alt": true,
+    "reference": [
+      "veronica",
+      "veronica2",
+      "veronica3",
+      "veronica4",
+      "veronica5",
+      "veronica6"
+    ],
+    "prf": {
+      "": "chosentome",
+      "eff": "chosentome",
+      "atk": "chosentome",
+      "spd": "chosentome",
+      "def": "chosentome",
+      "res": "chosentome"
+    },
+    "blessing": "Wind"
+  },
+  "olympia": {
+    "name": "Olympia",
+    "title": "Bluest of Roses",
+    "description": "A beautiful priest of Kalla's temple. Feels a fiery sense of rivalry with Leda. Appears in Fire Emblem: Fortune's Weave.",
+    "origin": "Fortune's Weave",
+    "artist": "Manabi Okada (\u5ca1\u7530\u5b66\u5f4c)",
+    "move": "Infantry",
+    "weapon": "Tome",
+    "color": "Colorless",
+    "duel": false,
+    "id": "1439",
+    "type": "attuned",
+    "version": "11.0",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 16,
+      "atk": 11,
+      "spd": 13,
+      "def": 3,
+      "res": 12
+    },
+    "growth": {
+      "hp": 50,
+      "atk": 90,
+      "spd": 75,
+      "def": 30,
+      "res": 85
+    },
+    "superboon": [
+      "atk"
+    ],
+    "superbane": [
+      "hp",
+      "def"
+    ],
+    "weapons": {
+      "Stone": "1",
+      "Elstone": "2",
+      "Atlas": "3",
+      "Bluest Vihuela": "5"
+    },
+    "assist": {},
+    "special": {
+      "Night Sky": "3",
+      "Astra": "4",
+      "Comet": "5"
+    },
+    "passive": {
+      "A": {
+        "Atk/Res Bond 1": "2",
+        "Atk/Res Bond 2": "3",
+        "Atk/Res Bond 3": "4",
+        "Atk/Res Verse": "5"
+      },
+      "B": {
+        "Competitive Zeal": "5"
+      },
+      "C": {
+        "Time's Pulse 1": "2",
+        "Time's Pulse 2": "3",
+        "Time's Pulse 3": "4",
+        "Pulse Follow Con": "5"
+      },
+      "X": {
+        "Demonic Echo": "5"
+      }
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/f/f7/Olympia_Bluest_of_Roses_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/e/ea/Olympia_Bluest_of_Roses_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/6/63/Olympia_Bluest_of_Roses_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/2f/Olympia_Bluest_of_Roses_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Bluest of Roses",
+      "Olympia: Bluest of Roses",
+      "Attuned Olympia",
+      "A Olympia",
+      "Normal Olympia",
+      "Base Olympia",
+      "Regular Olympia",
+      "olympia"
+    ],
+    "HARD_ALT_NAME": [
+      "Bluest of Roses",
+      "Olympia: Bluest of Roses",
+      "Attuned Olympia",
+      "A Olympia",
+      "Normal Olympia",
+      "Base Olympia",
+      "Regular Olympia",
+      "olympia"
+    ],
+    "gender": "F",
+    "rarity": 5,
+    "pool": "focus",
+    "internal_id": "PID_\u97ff\u5fc3\u30aa\u30ea\u30f3\u30d4\u30a2",
+    "voice": "Madeline Dorroh",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "dagda"
+    ],
+    "chibi": [
+      "fe18"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "My true talents are song and dance, but I am proficient in all forms of art. Well, save for handicrafts...",
+        "While I am dedicated to my house's prosperity, I absolutely draw the line at marriage. My life is my own.",
+        "Being named Rose of Caelus at the Rose Pageant is the highest honor for those recognized by Kalla.",
+        "Leilidahna is a worthy rival. One day, I shall claim total victory and let her admire me like she would a big sister!",
+        "Life's purpose is not only to create more life. To bloom, then wilt when the time comes, is just as glorious."
+      ],
+      "Visit": [
+        "Olympia Iris has arrived! I come bearing salutations from your friend, [F]!"
+      ],
+      "Level": [
+        "Ohoho! I will never stop!",
+        "Well! I am the Blue Rose of Caelus.",
+        "Please, avert your eyes!"
+      ],
+      "Introduction": false,
+      "Summon": [
+        "I am Olympia Iris. As the Blue Rose of Caelus, I will bloom gloriously in this land as well!"
+      ],
+      "Learn Skill": [
+        "With all this attention, I'll shine even more brilliantly!"
+      ],
+      "Confession": [
+        "Oh, hello. Did thoughts of me bring you here? It's only natural to be drawn to a beautiful flower.\nThe Order has so many captivating flowers, some blooming beautifully, even in adversity.\nIt must be quite the challenge to keep your focus with such a bouquet to distract you.\nThe thought occurs that if I don't put in extra effort, I'll find myself buried and forgotten among those flowers.\nStill, that's precisely what makes it worthwhile to bloom. I shall captivate you with my performance!\nBeware, Summoner\u2014this Blue Rose shall be a flower you'll never forget! Ohohoho!"
+      ],
+      "Special": [
+        "Bewitched, are you?",
+        "Be entranced!",
+        "Behold the Blue Rose!",
+        "Did you think you could win?"
+      ],
+      "Status": [
+        "(big haughty laugh)",
+        "I am the Blue Rose of Caelus.",
+        "How rude! Next time, ask permission before touching me.",
+        "I am accomplished in song and dance. I serve at Kalla's temple, after all.",
+        "Cooking? I'm...not quite as skilled in that arena.",
+        "I believe it is perfectly acceptable to live and blossom in my own way.",
+        "I will best Leilidahna one day, and prove that I am the true Rose!",
+        "Now I am a flower that blooms in Askr. Watch how I shine for you."
+      ],
+      "Map Select": [
+        "Very well.",
+        "I shall bloom!",
+        "Olympia, on stage!"
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Attuned Olympia",
+    "SEARCH_NAME": "Attuned Olympia",
+    "DISPLAY_NAME": "<:Colorless_Tome:1317239438602145842>Attuned Olympia",
+    "RANDOM_IGNORE": true,
+    "alt": false,
+    "reference": [],
+    "prf": {
+      "": "bluestvihuela",
+      "eff": "bluestvihuela",
+      "atk": "bluestvihuela",
+      "spd": "bluestvihuela",
+      "def": "bluestvihuela",
+      "res": "bluestvihuela"
+    }
+  },
+  "sirocco": {
+    "name": "Sirocco",
+    "title": "The Fiery Wind",
+    "description": "A vulkan of Kalla's temple. A philanderer like no other. Easygoing though he is, his reverence for Kalla is real. Appears in Fire Emblem: Fortune's Weave.",
+    "origin": "Fortune's Weave",
+    "artist": "otton (\u30aa\u30c3\u30c8\u30f3)",
+    "move": "Infantry",
+    "weapon": "Tome",
+    "color": "Blue",
+    "duel": false,
+    "id": "1440",
+    "type": "rearmed",
+    "version": "11.0",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 18,
+      "atk": 10,
+      "spd": 10,
+      "def": 8,
+      "res": 9
+    },
+    "growth": {
+      "hp": 50,
+      "atk": 90,
+      "spd": 90,
+      "def": 50,
+      "res": 50
+    },
+    "superboon": [
+      "atk",
+      "spd"
+    ],
+    "superbane": [
+      "hp",
+      "def",
+      "res"
+    ],
+    "weapons": {
+      "Light": "1",
+      "Ellight": "2",
+      "Shine": "3",
+      "Arcane Silverhail": "5"
+    },
+    "assist": {
+      "Rally Speed": "3",
+      "Rally Up Spd": "4",
+      "Rally Up Spd+": "5"
+    },
+    "special": {
+      "Night Sky": "3",
+      "Astra": "4",
+      "Comet": "5"
+    },
+    "passive": {
+      "A": {
+        "Wind's Caprice": "5"
+      },
+      "B": {
+        "Spd Feint 1": "2",
+        "Spd Feint 2": "3",
+        "Spd Feint 3": "4",
+        "Spd/Res Union": "5"
+      },
+      "C": {
+        "Inf. Hexblade 1": "2",
+        "Inf. Hexblade 2": "3",
+        "Inf. Hexblade 3": "4",
+        "Hexblade Pulse F": "5"
+      },
+      "X": {}
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/2/22/Sirocco_The_Fiery_Wind_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/6/69/Sirocco_The_Fiery_Wind_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/c/c3/Sirocco_The_Fiery_Wind_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/0/00/Sirocco_The_Fiery_Wind_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "The Fiery Wind",
+      "Sirocco: The Fiery Wind",
+      "Rearmed Sirocco",
+      "Rearm Sirocco",
+      "R Sirocco",
+      "Arm Sirocco",
+      "Normal Sirocco",
+      "Base Sirocco",
+      "Regular Sirocco",
+      "sirocco"
+    ],
+    "HARD_ALT_NAME": [
+      "The Fiery Wind",
+      "Sirocco: The Fiery Wind",
+      "Rearmed Sirocco",
+      "Rearm Sirocco",
+      "R Sirocco",
+      "Arm Sirocco",
+      "Normal Sirocco",
+      "Base Sirocco",
+      "Regular Sirocco",
+      "sirocco"
+    ],
+    "gender": "M",
+    "rarity": 5,
+    "pool": "focus",
+    "internal_id": "PID_\u9b54\u5668\u30b7\u30ed\u30c3\u30b3",
+    "voice": "Daman Mills",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "dagda"
+    ],
+    "chibi": [
+      "fe18"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "Such bewitching women from these other worlds. The wind could stir up some fierce battles in this flower bed.",
+        "I was abandoned at Kalla's temple as a child. It was hailing that day. No, I'm not seeking sympathy. Just sharing.",
+        "I've finished the tasks. Surprised? Even I have the resolve to bring no shame upon my lady.",
+        "Stop flirting with women? I cannot agree to that. You may as well command the wind not to blow.",
+        "My every breath is an expression of devotion to Kalla, so I always try to be graceful when I recite a poem."
+      ],
+      "Visit": [
+        "Where is the lady of this castle? I do hope she's prepared to let herself be swept away by the wind."
+      ],
+      "Level": [
+        "Don't go falling in love with me. I flow ever forward!",
+        "I've become even stronger. I'll put this to the test in the next battle.",
+        "This never happens to me!"
+      ],
+      "Introduction": false,
+      "Summon": [
+        "My name is Sirocco. Perhaps a fiery wind can stir up the lovely ladies I've seen here."
+      ],
+      "Learn Skill": [
+        "Hm, not bad. I suppose I'll do my best to learn it."
+      ],
+      "Confession": [
+        "On patrol again? Diligence is fine, but take care not to become fatigued.\nYou're surprised I'm so sensible? It's not as if I'm constantly seducing women\u2014certainly not here.\nI swore loyalty to the goddess Kalla, and in her land I was a mighty wind with a tranquil heart.\nIn Askr, I am far from her blessings. Likewise, my nightly whispers have garnered no response from women...\nThese ladies are a tough lot. Just as one should expect from such exceptional Heroes.\nSummoner, could I seek your advice this evening about what wind might stir a beautiful woman's heart?"
+      ],
+      "Special": [
+        "Prepare.",
+        "You underestimated me!",
+        "A storm brews!",
+        "I won't miss."
+      ],
+      "Status": [
+        "(chuckle)",
+        "I am Syracusio of the Silver Hail, vulkan of Kalla's temple.",
+        "You're like a mischievous breeze. I'd expect better from you.",
+        "Miss Leda is as beautiful as a rose. Her thorns, though, may be sharper.",
+        "There are many women in Askr who can stand unwavering in even the strongest breeze.",
+        "I am not obsessed with chasing women. I'm simply gathering intel.",
+        "My feelings for my lady Kalla are more passionate than simple loyalty or faith.",
+        "An invitation from you would not be unwelcome, but I imagine accepting it might invite the other Heroes' jealousy?"
+      ],
+      "Map Select": [
+        "Of course.",
+        "Ah, such beauty...",
+        "I am the wind!"
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Rearmed Sirocco",
+    "SEARCH_NAME": "Rearmed Sirocco",
+    "DISPLAY_NAME": "<:Blue_Tome:1317239386491977749>Rearmed Sirocco",
+    "RANDOM_IGNORE": true,
+    "alt": false,
+    "reference": [],
+    "prf": {
+      "": "arcanesilverhailspd",
+      "eff": "arcanesilverhailspd",
+      "atk": "arcanesilverhailatk",
+      "spd": "arcanesilverhailspd",
+      "def": "arcanesilverhaildef",
+      "res": "arcanesilverhailres"
+    }
+  },
+  "mu": {
+    "name": "Mu",
+    "title": "Young Seeker",
+    "description": "Traveling in search of her mother, whose letters have stopped coming. Has a knack for creating recipes for meals with medicinal qualities. Appears in Fire Emblem: Fortune's Weave.",
+    "origin": "Fortune's Weave",
+    "artist": "\u2200ir",
+    "move": "Infantry",
+    "weapon": "Axe",
+    "color": "Green",
+    "duel": false,
+    "id": "1441",
+    "type": false,
+    "version": "11.0",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 16,
+      "atk": 11,
+      "spd": 12,
+      "def": 7,
+      "res": 5
+    },
+    "growth": {
+      "hp": 65,
+      "atk": 90,
+      "spd": 85,
+      "def": 85,
+      "res": 50
+    },
+    "superboon": [
+      "atk"
+    ],
+    "superbane": [
+      "res"
+    ],
+    "weapons": {
+      "Iron Axe": "1",
+      "Steel Axe": "2",
+      "Silver Axe": "3",
+      "Disguise Axe": "5"
+    },
+    "assist": {},
+    "special": {
+      "Dragon Gaze": "3",
+      "Dragon Fang": "4",
+      "Archrival": "5"
+    },
+    "passive": {
+      "A": {
+        "Atk/Spd Ideal 1": "2",
+        "Atk/Spd Ideal 2": "3",
+        "Atk/Spd Ideal 3": "4",
+        "Swift Specter": "5"
+      },
+      "B": {},
+      "C": {
+        "Even Tempest 1": "2",
+        "Even Tempest 2": "3",
+        "Even Tempest 3": "4",
+        "Thunder Pulse F": "5"
+      },
+      "X": {}
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/b/bd/Mu_Young_Seeker_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/3b/Mu_Young_Seeker_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/8/80/Mu_Young_Seeker_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/5/53/Mu_Young_Seeker_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Young Seeker",
+      "Mu: Young Seeker",
+      "Normal Mu",
+      "Base Mu",
+      "Regular Mu",
+      "mu"
+    ],
+    "HARD_ALT_NAME": [
+      "Young Seeker",
+      "Mu: Young Seeker",
+      "Normal Mu",
+      "Base Mu",
+      "Regular Mu",
+      "mu"
+    ],
+    "gender": "F",
+    "rarity": 5,
+    "pool": "global",
+    "internal_id": "PID_\u30e0\u30a6",
+    "voice": "Asante Mango",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "dagda"
+    ],
+    "chibi": [
+      "fe18"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "I know I can be stubborn. I hate to admit it, but I think I get it from my mom.",
+        "I disobeyed my aunt and ran away to look for my mom. If I ever get back home, I'll need to apologize.",
+        "You always seem so busy\u2014aren't you tired? I'll cook something to help out! It, uh, might taste a bit weird though.",
+        "Leda is so pretty and smells so nice. And she's the best vihuela player ever! I love her so much.",
+        "I experimented with ginji and coffee berries back in Dagda, but I wonder what I can make with this Askr fruit."
+      ],
+      "Visit": [
+        "Were you waiting for this? It's a gift from [F]!"
+      ],
+      "Level": [
+        "I didn't think I'd ever get this strong. Maybe I'm having a growth spurt?",
+        "Looks like I got better! It's all thanks to you, Summoner.",
+        "Eh?! That's not right. I'll do better next time."
+      ],
+      "Introduction": false,
+      "Summon": [
+        "I'm Mu. I'm looking for my mom. Have you seen her here?"
+      ],
+      "Learn Skill": [
+        "Thanks! Maybe now I'll be even more useful."
+      ],
+      "Confession": [
+        "Are you looking for folks to help with the mission? I'll volunteer!\nI'm a strong guy, so I'm ready for anything you need doing.\nWhat's wrong? Oh. You know I'm only wearing a disguise...\nI dressed up like this because it might not be safe traveling alone. But I guess there's no fooling you.\nIt doesn't matter! Even if it's manual labor, I still want to be of use. Just leave it to me!\nI may not look it, but I've been training. I might end up carrying more than the others."
+      ],
+      "Special": [
+        "Let me through!",
+        "I'll show you!",
+        "I'm gonna get fierce!",
+        "I wanna help out!"
+      ],
+      "Status": [
+        "(laugh)",
+        "I hope I can help the Order of Heroes.",
+        "Yeah my clothes are baggy. It's on purpose, so don't worry about it!",
+        "I wonder where my mom is. Do you know?",
+        "(sigh) Parents don't understand their kids at all.",
+        "Leda's great! I want to help her however I can.",
+        "I think if I grind up this plant, I might be able to come up with a new drink flavor.",
+        "I'm so nervous around all of these incredible heroes, but I'm gonna do the very best I can!"
+      ],
+      "Map Select": [
+        "Mhm!",
+        "My turn!",
+        "Let me at 'em!"
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Mu",
+    "SEARCH_NAME": "Mu",
+    "DISPLAY_NAME": "<:Green_Axe:1317239517136031897>Mu",
+    "RANDOM_IGNORE": true,
+    "alt": false,
+    "reference": [],
+    "prf": {
+      "": "disguiseaxe",
+      "eff": "disguiseaxe",
+      "atk": "disguiseaxe",
+      "spd": "disguiseaxe",
+      "def": "disguiseaxe",
+      "res": "disguiseaxe"
+    }
+  },
+  "buccar": {
+    "name": "Mu",
+    "title": "Demon Bear",
+    "description": "An experienced warrior and bodyguard to Leda. Though he is taciturn, he is compassionate. Appears in Fire Emblem: Fortune's Weave.",
+    "origin": "Fortune's Weave",
+    "artist": "So-taro (\u5275-taro)",
+    "move": "Infantry",
+    "weapon": "Axe",
+    "color": "Green",
+    "duel": false,
+    "id": "1442",
+    "type": false,
+    "version": "11.0",
+    "duo": false,
+    "harmonized": false,
+    "emblem": false,
+    "base": {
+      "hp": 22,
+      "atk": 11,
+      "spd": 8,
+      "def": 10,
+      "res": 8
+    },
+    "growth": {
+      "hp": 75,
+      "atk": 90,
+      "spd": 50,
+      "def": 90,
+      "res": 40
+    },
+    "superboon": [
+      "atk",
+      "def"
+    ],
+    "superbane": [
+      "hp",
+      "spd"
+    ],
+    "weapons": {
+      "Iron Axe": "1",
+      "Steel Axe": "2",
+      "Silver Axe": "3",
+      "Veteran's Axe": "5"
+    },
+    "assist": {},
+    "special": {
+      "Glowing Ember": "3",
+      "Ignis": "4"
+    },
+    "passive": {
+      "A": {
+        "Atk/Def Prime 1": "1",
+        "Atk/Def Prime 2": "2",
+        "Atk/Def Prime 3": "4"
+      },
+      "B": {},
+      "C": {
+        "Time's Pulse 1": "3",
+        "Time's Pulse 2": "4",
+        "Time's Pulse 3": "5"
+      },
+      "X": {}
+    },
+    "images": {
+      "portrait": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/4/4b/Buccar_Demon_Bear_Face.webp/revision/latest/",
+      "damage": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/37/Buccar_Demon_Bear_BtlFace_D.webp/revision/latest/",
+      "special": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/3/30/Buccar_Demon_Bear_BtlFace_C.webp/revision/latest/",
+      "attack": "https://static.wikia.nocookie.net/feheroes_gamepedia_en/images/a/ad/Buccar_Demon_Bear_BtlFace.webp/revision/latest/"
+    },
+    "resplendent_images": false,
+    "ALT_NAME": [
+      "Demon Bear",
+      "Buccar: Demon Bear",
+      "Normal Buccar",
+      "Base Buccar",
+      "Regular Buccar",
+      "buccar"
+    ],
+    "HARD_ALT_NAME": [
+      "Demon Bear",
+      "Buccar: Demon Bear",
+      "Normal Buccar",
+      "Base Buccar",
+      "Regular Buccar",
+      "buccar"
+    ],
+    "gender": "M",
+    "rarity": 3,
+    "pool": "grail",
+    "internal_id": "PID_\u30d0\u30c3\u30ab\u30cb\u30a2",
+    "voice": "Chris Okawa",
+    "resplendent": false,
+    "resplendent_voice": false,
+    "RANDOM_POOL": [
+      "dagda"
+    ],
+    "chibi": [
+      "fe18"
+    ],
+    "quotes": {
+      "Castle Hall": [
+        "The way I look, I've always been feared by those around me. But you treat me with such kindness.",
+        "When Cydonia fell, Lord Guillermo's dying wish was that I \"take care of Leilidahna.\"",
+        "I fostered Cydonia's next generation. They called me a demon instructor, but my pupils were all outstanding.",
+        "I know a bit about the culinary arts. I can make tea cakes, but it is a skill I cultivated solely to serve milady.",
+        "I earned my scars by protecting Lady Leda. To me, they are a medal of honor."
+      ],
+      "Visit": [
+        "Do not be suspicious of me. I come with a friendly greeting from [F]."
+      ],
+      "Level": [
+        "This is a warrior's pride. Now, let's keep moving.",
+        "I've certainly grown.",
+        "I'm not advancing as quickly as I once did. I don't want to get old."
+      ],
+      "Introduction": false,
+      "Summon": [
+        "I am Buccar. My martial prowess has earned me the title of \"Demon Bear.\" Tell me, is Lady Leda here?"
+      ],
+      "Learn Skill": [
+        "Thanks. I'll use my new abilities well."
+      ],
+      "Confession": [
+        "You are a leader of so many Heroes, perhaps you have an answer to a question.\nAmong the Heroes from other worlds, have any sought revenge and carried it out? And are they living happily?\nI worry about milady\u2014Lady Leda. She desires revenge and uses her hatred to keep herself going.\nBut there is no peace at the end of that path. I do not believe revenge will grant her happiness.\nYou feel no one else will alter my opinion? Heh. You're right.\nThank you for helping me to think through my feelings. I will repay the favor on the battlefield."
+      ],
+      "Special": [
+        "It ends.",
+        "Make peace with it.",
+        "Power of the Demon Bear!",
+        "Do you think I'm a fool?"
+      ],
+      "Status": [
+        "(laugh)",
+        "I have sworn my loyalty to Lady Leda.",
+        "Why would you do that?! Did I have something stuck to me?",
+        "My liege, Lord Guillermo, lost his life in the Cydonia Massacre.",
+        "I will remain by Lady Leda's side until even my time in the underworld is over.",
+        "I could train you, but I won't go easy.",
+        "I hope she can give up her quest for revenge and find a happy life.",
+        "It was hard to get a read on you at first, but you have what it takes to be a general to countless Heroes."
+      ],
+      "Map Select": [
+        "Yes.",
+        "Understood.",
+        "Ready anytime."
+      ],
+      "Special Map Select": false,
+      "Conversation": false,
+      "Duo Skill": false,
+      "Back Unit Supporting": false,
+      "resplendent": {}
+    },
+    "short_name": "Buccar",
+    "SEARCH_NAME": "Buccar",
+    "DISPLAY_NAME": "<:Green_Axe:1317239517136031897>Buccar",
+    "RANDOM_IGNORE": true,
+    "alt": false,
+    "reference": [],
+    "prf": {
+      "": "veteransaxe",
+      "eff": "veteransaxe",
+      "atk": "veteransaxe",
+      "spd": "veteransaxe",
+      "def": "veteransaxe",
+      "res": "veteransaxe"
     }
   }
 }
